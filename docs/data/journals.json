@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "seq": 15,
- "version": "2026.11.19.2",
- "generated": "2026-11-19T06:12:46+07:00",
+ "seq": 16,
+ "version": "2026.12.14",
+ "generated": "2026-12-14T22:49:41+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -1859,14 +1859,14 @@
    "oa_optional_usd": null,
    "first_decision": "4-8 minggu",
    "accept_months": [
-    4.0,
-    9.0
+    3.9,
+    8.4
    ],
    "acceptance": [
     20,
     35
    ],
-   "review_status": "Terverifikasi otomatis (Crossref: median 177 hari, kuartil 123-273 hari, n=99, 2026-10-12)",
+   "review_status": "Terverifikasi otomatis (Crossref: median 165 hari, kuartil 119-257 hari, n=104, 2026-12-14)",
    "url": "https://www.tandfonline.com/journals/tmar20",
    "issn": [
     "2046-4177",
@@ -2253,17 +2253,17 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3990,
+   "oa_optional_usd": 4090,
    "first_decision": "4-10 minggu",
    "accept_months": [
     3.6,
-    6.7
+    7.3
    ],
    "acceptance": [
     20,
     35
    ],
-   "review_status": "Terverifikasi otomatis (Crossref: median 153 hari, kuartil 109-205 hari, n=151, 2026-10-08)",
+   "review_status": "Terverifikasi otomatis (Crossref: median 156 hari, kuartil 109-223 hari, n=140, 2026-12-14)",
    "url": "https://link.springer.com/journal/40722",
    "issn": [
     "2198-6444",
@@ -2781,7 +2781,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3090,
+   "oa_optional_usd": 3190,
    "first_decision": "4-10 minggu",
    "accept_months": [
     5.1,
@@ -2905,7 +2905,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3290,
+   "oa_optional_usd": 3390,
    "first_decision": "4-10 minggu",
    "accept_months": [
     3.2,
@@ -3461,13 +3461,13 @@
    "first_decision": "4-8 minggu",
    "accept_months": [
     1.5,
-    9.2
+    8.7
    ],
    "acceptance": [
     20,
     35
    ],
-   "review_status": "Terverifikasi otomatis (Crossref: median 82 hari, kuartil 46-235 hari, n=23, 2026-10-08)",
+   "review_status": "Terverifikasi otomatis (Crossref: median 97 hari, kuartil 46-264 hari, n=25, 2026-12-14)",
    "url": "https://www.tandfonline.com/journals/ystr20",
    "issn": [
     "0937-7255"
@@ -3637,7 +3637,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3290,
+   "oa_optional_usd": 3390,
    "first_decision": "4-10 minggu",
    "accept_months": [
     4.5,
@@ -3787,10 +3787,10 @@
    ],
    "maritime": false,
    "access": "OA penuh",
-   "fee_text": "APC USD 2.630 (menurut DOAJ); ada kebijakan keringanan",
-   "fee_amount": 2630,
+   "fee_text": "APC USD 2.840 (menurut DOAJ); ada kebijakan keringanan",
+   "fee_amount": 2840,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-14)",
    "oa_optional_usd": null,
    "first_decision": "4-8 minggu",
    "accept_months": [
@@ -3894,7 +3894,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 2590,
+   "oa_optional_usd": 3990,
    "first_decision": "4-10 minggu",
    "accept_months": [
     2.9,
@@ -3996,7 +3996,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 4220,
+   "oa_optional_usd": 4250,
    "first_decision": "1-2 bulan",
    "accept_months": [
     4.3,
@@ -4312,7 +4312,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3290,
+   "oa_optional_usd": 3390,
    "first_decision": "4-10 minggu",
    "accept_months": [
     0.7,
@@ -5342,7 +5342,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3290,
+   "oa_optional_usd": 3390,
    "first_decision": "4-10 minggu",
    "accept_months": [
     2.9,
@@ -5455,7 +5455,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 2850,
+   "oa_optional_usd": 3140,
    "first_decision": "1-2 bulan",
    "accept_months": [
     4.5,
@@ -6587,7 +6587,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3290,
+   "oa_optional_usd": 3390,
    "first_decision": "4-10 minggu",
    "accept_months": [
     4.2,
@@ -6638,17 +6638,17 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 3590,
+   "oa_optional_usd": 3600,
    "first_decision": "1-2 bulan",
    "accept_months": [
-    6.2,
-    12.9
+    6.3,
+    13.5
    ],
    "acceptance": [
     20,
     35
    ],
-   "review_status": "Terverifikasi otomatis (Crossref: median 270 hari, kuartil 182-377 hari, n=190, 2026-10-08)",
+   "review_status": "Terverifikasi otomatis (Crossref: median 286 hari, kuartil 192-410 hari, n=191, 2026-12-14)",
    "url": "https://onlinelibrary.wiley.com/journal/15564967",
    "issn": [
     "1556-4959"
@@ -6895,7 +6895,7 @@
    "fee_amount": 0,
    "fee_currency": "USD",
    "fee_status": "Pola penerbit (cek)",
-   "oa_optional_usd": 4790,
+   "oa_optional_usd": 5090,
    "first_decision": "4-10 minggu",
    "accept_months": [
     2.3,
@@ -11576,9 +11576,12 @@
    ],
    "review_status": "Estimasi",
    "url": "https://ejournal.undip.ac.id/index.php/teknik",
-   "issn": [],
-   "issn_status": null,
-   "openalex_id": null,
+   "issn": [
+    "0852-1697",
+    "2460-9919"
+   ],
+   "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-12-14) - mohon cek",
+   "openalex_id": "https://openalex.org/S4210198685",
    "sources": null,
    "note": null
   },
@@ -11799,10 +11802,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "TIDAK gratis - situs resmi menyatakan model \"Open Access & Author Pays\", APC dikenakan ke setiap naskah yang diterima (nominal belum dipublikasikan di situs; hubungi redaksi). Ini bertentangan dengan data DOAJ yang menyatakan gratis.",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Gratis (tanpa APC, menurut DOAJ)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-14)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -12339,9 +12342,11 @@
    ],
    "review_status": "Estimasi",
    "url": "https://journal.unnes.ac.id/nju/index.php/jte",
-   "issn": [],
-   "issn_status": null,
-   "openalex_id": null,
+   "issn": [
+    "2252-5017"
+   ],
+   "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-12-14) - mohon cek",
+   "openalex_id": "https://openalex.org/S4387291634",
    "sources": null,
    "note": null
   },
@@ -15261,7 +15266,204 @@
    "sources": [
     "Laporan pengguna"
    ]
+  },
+  {
+   "seq": 16,
+   "version": "2026.12.14",
+   "date": "2026-12-14",
+   "summary": "Pembaruan otomatis: 23 perubahan pada 18 jurnal.",
+   "items": [
+    {
+     "type": "changed",
+     "journal": "Journal of Ocean Engineering and Marine Energy",
+     "field": "OA opsional (USD)",
+     "old": "3990",
+     "new": "4090",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of the Institution of Engineers (India): Series C",
+     "field": "OA opsional (USD)",
+     "old": "3090",
+     "new": "3190",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Marine Systems & Ocean Technology",
+     "field": "OA opsional (USD)",
+     "old": "3290",
+     "new": "3390",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "WMU Journal of Maritime Affairs",
+     "field": "OA opsional (USD)",
+     "old": "3290",
+     "new": "3390",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Experiments in Fluids",
+     "field": "OA opsional (USD)",
+     "old": "2590",
+     "new": "3990",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal for Numerical Methods in Fluids",
+     "field": "OA opsional (USD)",
+     "old": "4220",
+     "new": "4250",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Hydrodynamics",
+     "field": "OA opsional (USD)",
+     "old": "3290",
+     "new": "3390",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Welding in the World",
+     "field": "OA opsional (USD)",
+     "old": "3290",
+     "new": "3390",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Asian Journal of Control",
+     "field": "OA opsional (USD)",
+     "old": "2850",
+     "new": "3140",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Control, Automation and Electrical Systems",
+     "field": "OA opsional (USD)",
+     "old": "3290",
+     "new": "3390",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Field Robotics",
+     "field": "OA opsional (USD)",
+     "old": "3590",
+     "new": "3600",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Nonlinear Dynamics",
+     "field": "OA opsional (USD)",
+     "old": "4790",
+     "new": "5090",
+     "source": "OpenAlex (indikatif)"
+    },
+    {
+     "type": "changed",
+     "journal": "Teknik (Universitas Diponegoro)",
+     "field": "ISSN",
+     "old": "-",
+     "new": "0852-1697, 2460-9919",
+     "source": "OpenAlex (pencocokan nama 1.00) - mohon cek"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "ISSN",
+     "old": "-",
+     "new": "2252-5017",
+     "source": "OpenAlex (pencocokan nama 1.00) - mohon cek"
+    },
+    {
+     "type": "changed",
+     "journal": "Engineering Applications of Computational Fluid Mechanics",
+     "field": "Nominal biaya",
+     "old": "2630",
+     "new": "2840",
+     "source": "DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "Engineering Applications of Computational Fluid Mechanics",
+     "field": "Biaya",
+     "old": "APC USD 2.630 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC USD 2.840 (menurut DOAJ); ada kebijakan keringanan",
+     "source": "DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0",
+     "source": "DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD",
+     "source": "DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Biaya",
+     "old": "TIDAK gratis - situs resmi menyatakan model \"Open Access & Author Pays\", APC dikenakan ke setiap naskah yang diterima (nominal belum dipublikasikan di situs; hubungi redaksi). Ini bertentangan dengan data DOAJ yang menyatakan gratis.",
+     "new": "Gratis (tanpa APC, menurut DOAJ)",
+     "source": "DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Marine Engineering & Technology",
+     "field": "Waktu submit-accept (bln)",
+     "old": "4.0, 9.0",
+     "new": "3.9, 8.4",
+     "source": "Crossref (median 165 hari, n=104)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Ocean Engineering and Marine Energy",
+     "field": "Waktu submit-accept (bln)",
+     "old": "3.6, 6.7",
+     "new": "3.6, 7.3",
+     "source": "Crossref (median 156 hari, n=140)"
+    },
+    {
+     "type": "changed",
+     "journal": "Ship Technology Research (Schiffstechnik)",
+     "field": "Waktu submit-accept (bln)",
+     "old": "1.5, 9.2",
+     "new": "1.5, 8.7",
+     "source": "Crossref (median 97 hari, n=25)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Field Robotics",
+     "field": "Waktu submit-accept (bln)",
+     "old": "6.2, 12.9",
+     "new": "6.3, 13.5",
+     "source": "Crossref (median 286 hari, n=191)"
+    }
+   ],
+   "sources": [
+    "OpenAlex",
+    "DOAJ",
+    "Crossref"
+   ]
   }
  ],
- "hash": "a610f0b59ddc407f"
+ "hash": "0950578a98f6329f"
 }
