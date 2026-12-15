@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "zotero": {
+      "command": "uvx",
+      "args": ["--from", "zotero-mcp-server", "zotero-mcp"],
+      "env": {
+        "ZOTERO_LOCAL": "false",
+        "ZOTERO_LIBRARY_ID": "22940810",
+        "ZOTERO_LIBRARY_TYPE": "user",
+        "ZOTERO_API_KEY": "${ZOTERO_API_KEY:-proxy-injected-placeholder}"
+      }
+    }
+  }
+}
