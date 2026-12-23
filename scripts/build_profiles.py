@@ -55,37 +55,40 @@ def terms(text):
     return uni + bi
 
 
-def fetch(db, http):
-    """Judul terbaru + jumlah artikel 12 bulan terakhir + tanggal terbit terakhir per jurnal."""
+def fetch(db, http, save=None):
+    """Judul artikel 3 tahun terakhir + jumlah artikel 12 bulan terakhir + bulan terbit terakhir per jurnal."""
     corpus = {}
-    year_ago = (TODAY - dt.timedelta(days=365)).isoformat()
+    ago = lambda d: (TODAY - dt.timedelta(days=d)).isoformat()
+    until = f"until-pub-date:{TODAY.isoformat()}"
     mail = {"mailto": http.email} if http.email else {}
+
+    def works(issn, **p):
+        msg = (http.get_json(f"https://api.crossref.org/journals/{issn}/works", {**p, **mail}) or {}).get("message") or {}
+        titles = [(it.get("title") or [""])[0].strip() for it in msg.get("items") or []]
+        return msg, [t for t in titles if t and not SKIP_TITLE.match(t)]
+
     for j in db["journals"]:
-        best = None
+        best = {"titles": []}
         for issn in j.get("issn") or []:
-            url = f"https://api.crossref.org/journals/{issn}/works"
-            data = http.get_json(url, {"rows": 400, "sort": "published", "order": "desc", "select": "title,published",
-                                       "filter": f"until-pub-date:{TODAY.isoformat()}", **mail})
-            items = ((data or {}).get("message") or {}).get("items") or []
-            if best and len(items) <= len(best["titles"]):
-                continue
-            titles, last = [], ""
-            for it in items:
-                parts = ((it.get("published") or {}).get("date-parts") or [[]])[0]
-                last = max(last, "-".join(f"{p:02d}" for p in parts[:2]))
-                t = (it.get("title") or [""])[0].strip()
-                if t and not SKIP_TITLE.match(t):
-                    titles.append(t)
-            best = {"titles": titles, "last": last, "issn": issn}
-            if len(titles) >= 300:
+            _, titles = works(issn, rows=300, select="title", filter=f"from-pub-date:{ago(1095)},{until}")
+            if len(titles) < MIN_TITLES * 2:  # jurnal kecil: ambil semua tahun
+                titles = max(titles, works(issn, rows=300, select="title", filter=until)[1], key=len)
+            if len(titles) > len(best["titles"]):
+                best = {"titles": titles, "issn": issn}
+            if len(titles) >= MIN_TITLES * 2:
                 break
-        if not best or not best["titles"]:
+        if not best["titles"]:
             continue
-        cnt = http.get_json(f'https://api.crossref.org/journals/{best["issn"]}/works',
-                            {"rows": 0, "filter": f"from-pub-date:{year_ago},until-pub-date:{TODAY.isoformat()}", **mail})
-        best["year"] = ((cnt or {}).get("message") or {}).get("total-results")
+        best["year"] = works(best["issn"], rows=0, filter=f"from-pub-date:{ago(365)},{until}")[0].get("total-results")
+        best["last"] = f"{TODAY:%Y-%m}" if best["year"] else ""
+        if best["year"] == 0:
+            msg, _ = works(best["issn"], rows=1, sort="published", order="desc", select="title,published", filter=until)
+            parts = ((((msg.get("items") or [{}])[0].get("published")) or {}).get("date-parts") or [[]])[0]
+            best["last"] = "-".join(f"{p:02d}" for p in parts[:2])
         corpus[j["id"]] = best
-        print(f'{j["id"]}: {len(best["titles"])} judul, {best["year"]} artikel/thn, terakhir {best["last"]}', flush=True)
+        print(f'{j["id"]}: {len(best["titles"])} judul, {best["year"]} artikel/thn {best["last"]}', flush=True)
+        if save:
+            Path(save).write_text(json.dumps(corpus, ensure_ascii=False), encoding="utf-8")
     return corpus
 
 
@@ -136,12 +139,10 @@ def main(argv=None):
     else:
         from update_db import Http
         http = Http(email=os.environ.get("CONTACT_EMAIL", ""))
-        corpus = fetch(load_db(a.db), http)
+        corpus = fetch(load_db(a.db), http, a.save_corpus)
         print("galat:", http.errors[:20])
         if len(corpus) < 100:  # Crossref sedang bermasalah: jangan timpa profil lama yang baik
             sys.exit(f"Hanya {len(corpus)} jurnal terambil; profil lama dipertahankan.")
-    if a.save_corpus:
-        Path(a.save_corpus).write_text(json.dumps(corpus, ensure_ascii=False), encoding="utf-8")
     prof = build(corpus)
     write(a.out, prof)
     print(f'{len(prof["j"])} profil, {len(prof["vocab"])} istilah, {Path(a.out).stat().st_size // 1024} KB')

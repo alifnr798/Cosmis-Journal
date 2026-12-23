@@ -1,21 +1,21 @@
 name: Sementara - tarik korpus judul
 on:
   push:
-    branches: [claude/mesin-pencocokan]
+    branches: [tmp/korpus]
     paths: [".github/workflows/tmp-corpus.yml"]
 permissions:
   contents: read
 jobs:
   corpus:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: mkdir out && python scripts/check_links.py | tee out/links.tsv
+      - run: mkdir out && true
       - env: { CONTACT_EMAIL: "${{ vars.CONTACT_EMAIL }}" }
         run: python scripts/build_profiles.py --save-corpus out/corpus.json --out out/profiles.js
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: corpus, path: out, retention-days: 3 }
+        with: { name: corpus2, path: out, retention-days: 3 }
