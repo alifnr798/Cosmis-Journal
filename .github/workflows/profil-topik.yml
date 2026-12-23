@@ -27,8 +27,6 @@ jobs:
         run: python scripts/build_profiles.py
       - name: Samakan kuartil Scopus dengan data Scimago terbaru
         run: pip install -q pyarrow && python scripts/update_sjr.py
-      - name: Samakan level dan masa berlaku SINTA dengan portal resmi
-        run: python scripts/update_sinta.py
       # PR buatan bot tidak memicu uji.yml, jadi gerbang data dijalankan di sini juga.
       - name: Pemeriksaan wajib data jurnal
         run: |
@@ -38,7 +36,7 @@ jobs:
         with:
           branch: pembaruan-profil
           delete-branch: true
-          title: "Pembaruan bulanan profil topik, kuartil Scopus, dan level SINTA"
-          body: "Profil topik dibangun ulang dari judul artikel terbaru di Crossref. Kuartil Scopus dan riwayatnya disamakan dengan SCImago Journal Rank terbaru (lewat paket terbuka sjrdata). Level SINTA dan masa berlakunya disamakan dengan portal SINTA. Data biaya dan waktu review tidak disentuh."
-          commit-message: "Pembaruan bulanan profil topik, kuartil Scopus, dan level SINTA"
+          title: "Pembaruan bulanan profil topik dan kuartil Scopus"
+          body: "Profil topik dibangun ulang dari judul artikel terbaru di Crossref. Kuartil Scopus dan riwayatnya disamakan dengan SCImago Journal Rank terbaru (lewat paket terbuka sjrdata). Data biaya dan waktu review tidak disentuh."
+          commit-message: "Pembaruan bulanan profil topik dan kuartil Scopus"
           add-paths: docs/data

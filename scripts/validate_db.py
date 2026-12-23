@@ -8,6 +8,7 @@ Jurnal baru  : ISSN ada, terindeks (SJR atau portal SINTA), dan biaya sudah diba
   python scripts/validate_db.py [--base journals.json versi lama]
 """
 import argparse
+import datetime as dt
 import re
 import sys
 from pathlib import Path
@@ -91,6 +92,8 @@ def main():
     fee = sum(bool(SITE.match(j.get("fee_status") or "")) for j in js)
     print(f"{len(js)} jurnal, {sum(j['id'] not in old for j in js)} baru. Biaya sudah dibaca di situs: {fee}. Kesalahan: {len(bad)}")
     print("\n".join(f"- {n}: {m}" for n, m in bad))
+    due = [j["name"] for j in js if (j.get("sinta_until") or 9999) <= dt.date.today().year]
+    print(f"Cek ulang di portal SINTA (akreditasi habis atau berakhir tahun ini): {len(due)}. " + "; ".join(due))
     sys.exit(1 if bad else 0)
 
 

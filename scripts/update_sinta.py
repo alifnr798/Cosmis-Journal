@@ -4,6 +4,8 @@
 
   python scripts/update_sinta.py               periksa dan tulis perubahan
   python scripts/update_sinta.py --dry-run     hanya laporkan
+
+Portal menolak server GitHub Actions (HTTP 403), jadi skrip ini dijalankan dari komputer sendiri.
 """
 import argparse
 import datetime as dt

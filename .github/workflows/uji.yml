@@ -30,9 +30,6 @@ jobs:
           python scripts/validate_db.py --base /tmp/lama.json
       - name: Logika pembaruan database
         run: python tests/test_update.py
-      - name: SEMENTARA uji akses portal SINTA
-        continue-on-error: true
-        run: python scripts/update_sinta.py --dry-run
       - name: Alur aplikasi di browser
         run: |
           pip install -q playwright

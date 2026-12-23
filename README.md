@@ -83,7 +83,9 @@ Aturan pengamannya:
 
 ## 5. Perubahan manual (SINTA, jurnal baru, koreksi)
 
-Level dan masa berlaku SINTA disamakan tiap bulan dengan portal resmi (`scripts/update_sinta.py`, dicocokkan lewat ISSN).
+Level dan masa berlaku SINTA disamakan dengan portal resmi lewat `python scripts/update_sinta.py` (dicocokkan lewat ISSN).
+Portal menolak server GitHub (HTTP 403), jadi jalankan dari komputer sendiri, minimal tiap awal tahun. Akreditasi yang lewat
+masa berlakunya otomatis ditandai "habis" oleh aplikasi tanpa menunggu pembaruan.
 Untuk mengubah data lain dengan tangan:
 
 1. Buka `docs/data/journals.json` di GitHub, klik ikon pensil, ubah kolom yang perlu, lalu **Commit changes**.
