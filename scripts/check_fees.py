@@ -22,7 +22,7 @@ from dbtools import WIB, bump, finalize_files, load_db  # noqa: E402
 
 UA = "CosmisJournal/1.0 (+https://github.com/alifnr798/Cosmis-Journal)"
 CUR = r"(?:IDR|Rp\.?|USD|US\$|\$|EUR|€|euros?|CHF|MYR|RM)"
-NUM = r"\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{2})?(?!\d)|\d+(?:[.,]\d{2})?(?!\d)"
+NUM = r"\d+[.,]\d(?=\s?(?:juta|jt)\b)|\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{2})?(?!\d)|\d+(?:[.,]\d{2})?(?!\d)"
 MONEY = re.compile(rf"{CUR}\W{{0,4}}((?:{NUM})(?:\s?(?:K|ribu|rb|juta|jt)\b)?)|({NUM})\W{{0,3}}{CUR}(?![a-z])", re.I)
 FEE = re.compile(r"charge|\bfees?\b|\bAPC\b|biaya", re.I)
 FREE = re.compile(
