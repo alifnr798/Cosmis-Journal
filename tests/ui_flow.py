@@ -117,6 +117,12 @@ with sync_playwright() as p:
     pg.click("[data-view=rec]")
     pg.fill("#find", "Kapal: Jurnal"); time.sleep(0.4)
     ok("Rp750.000" in pg.locator("#list .card .stat .v").first.inner_text(), "Kapal (Undip) tertulis Rp750.000, bukan gratis")
+    # --- SINTA: kedaluwarsa dan masa berlaku disebut jelas, tidak ada lagi tanda tanya
+    pg.fill("#find", "iptek"); time.sleep(0.4)
+    tiers = pg.locator("#list .card .tier").all_inner_texts()
+    ok(sorted(tiers) == ["SINTA 2, habis 2024", "SINTA 3"], f"kedua IPTEK punya status jelas: {tiers}")
+    pg.locator("#list .card", has_text="Journal of Engineering").locator("[data-act=detail]").click()
+    ok(pg.locator("#list .audit li").count() == 4 and "berlaku sampai 2028" in pg.locator("#list .audit").inner_text(), "Detail memuat hasil pemeriksaan data")
     pg.fill("#find", ""); time.sleep(0.3)
 
     # --- daftar saya & pembanding

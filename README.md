@@ -83,7 +83,11 @@ Aturan pengamannya:
 
 ## 5. Perubahan manual (SINTA, jurnal baru, koreksi)
 
-Peringkat SINTA tidak tersedia lewat API, jadi diperbarui manual:
+Level dan masa berlaku SINTA disamakan dengan portal resmi lewat `python scripts/update_sinta.py` (dicocokkan lewat ISSN).
+Portal menolak server GitHub (HTTP 403), jadi jalankan dari komputer sendiri, atau unduh halamannya lewat Firecrawl lalu pakai
+`--pages`. `--todo` menampilkan halaman yang perlu dilihat lagi (juga ada di `scripts/check_fees.py`). Akreditasi yang lewat
+masa berlakunya otomatis ditandai "habis" oleh aplikasi tanpa menunggu pembaruan.
+Untuk mengubah data lain dengan tangan:
 
 1. Buka `docs/data/journals.json` di GitHub, klik ikon pensil, ubah kolom yang perlu, lalu **Commit changes**.
 2. Workflow **Rapikan database setelah edit manual** otomatis berjalan. Ia memeriksa format, menaikkan versi,
@@ -92,16 +96,30 @@ Peringkat SINTA tidak tersedia lewat API, jadi diperbarui manual:
 
 Laporan dari pengguna masuk sebagai *Issue* lewat tombol **Laporkan perubahan** di aplikasi.
 
+### Pemeriksaan wajib
+
+`scripts/validate_db.py` berjalan di setiap Pull Request dan sebelum bot mengajukan perubahan. Gagal berarti datanya ditolak.
+Untuk semua jurnal: ISSN sah, kuartil sama dengan SJR, level SINTA berasal dari portal SINTA, nominal biaya masuk akal.
+Untuk jurnal baru ditambah: ISSN ada, terbukti terindeks, biaya sudah dibaca di situs jurnalnya (`fee_status`), dan alamat halamannya dicatat di `sources`.
+
+### Pengecekan biaya bulanan
+
+Tiap tanggal 2, `scripts/check_fees.py` membuka ulang halaman biaya tiap jurnal. Kalau nominalnya masih tertulis, tanggal cek
+(`fee_checked`) diperbarui. Kalau berbeda, jurnalnya masuk daftar "Mungkin berubah" di Pull Request bulanan. Nominal tidak pernah diubah otomatis.
+
 ### Kolom penting tiap jurnal
 
 | Kolom | Isi |
 |---|---|
 | `tier` | `Q1` `Q2` `Q3` `Q4` `Q?` (Scopus), `S12` `S34` `S56` `S?` (SINTA), `PROC` (prosiding) |
 | `sinta` | `S1`–`S6` atau `null` |
+| `sinta_id` | angka di alamat profil portal SINTA (`/journals/profile/4399`) |
+| `sinta_until` | tahun terakhir akreditasi berlaku; lewat tahun itu aplikasi menampilkan "SINTA 2, habis 2024" |
 | `fields` | gabungan `H` (hidrodinamika), `D` (desain/produksi), `S` (struktur), `K` (kendali & IoT) |
 | `tags` | kata kunci dari daftar `taxonomy` di bagian atas file |
 | `fee_amount`, `fee_currency` | biaya wajib (0 = gratis, `null` = belum pasti); mata uang harus ada di `fx_per_usd` |
 | `fee_status` | mulai dengan `Terverifikasi (situs jurnal)` bila dicek manual, supaya tidak ditimpa otomatis |
+| `fee_checked`, `fee_seen` | tanggal terakhir halaman biaya dibuka, dan nominal yang terlihat di sana; diisi otomatis |
 | `accept_months` | `[min, maks]` bulan dari submit sampai diterima |
 | `acceptance` | `[min, maks]` persen; nilai sama (mis. `[14, 14]`) ditampilkan sebagai data resmi |
 | `issn` | daftar ISSN; dipakai untuk mencocokkan data otomatis |
@@ -129,6 +147,9 @@ Lihat `data-sources/README.md`. Unduh CSV dari scimagojr.com setahun sekali, ung
 | `src/match.js` | Mesin pencocokan naskah + kamus istilah Indonesia-Inggris |
 | `scripts/build_profiles.py` | Bangun profil topik dari judul artikel Crossref |
 | `scripts/update_sjr.py` | Kuartil Scopus + riwayat 8 tahun dari SCImago Journal Rank (paket terbuka sjrdata) |
+| `scripts/update_sinta.py` | Level dan masa berlaku SINTA dari portal resmi (`--dry-run` untuk laporan saja) |
+| `scripts/validate_db.py` | Pemeriksaan wajib database (gerbang di CI) |
+| `scripts/check_fees.py` | Buka ulang halaman biaya jurnal dan laporkan yang berubah |
 | `scripts/check_links.py` | Cari link jurnal yang mati |
 | `scripts/update_db.py` | Pembaruan otomatis (`--dry-run` untuk laporan saja) |
 | `scripts/finalize_db.py` | Validasi + versi + changelog setelah edit manual |

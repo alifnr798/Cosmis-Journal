@@ -43,6 +43,11 @@ jobs:
           python scripts/update_db.py --db docs/data/journals.json --report update_report.md $ARGS
           cat update_report.md >> "$GITHUB_STEP_SUMMARY"
 
+      # PR buatan bot tidak memicu uji.yml, jadi gerbang data dijalankan di sini juga.
+      - name: Pemeriksaan wajib data jurnal
+        run: |
+          git show HEAD:docs/data/journals.json > /tmp/lama.json
+          python scripts/validate_db.py --base /tmp/lama.json
       - name: Ajukan perubahan sebagai Pull Request (menunggu persetujuan admin)
         if: steps.upd.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@v7

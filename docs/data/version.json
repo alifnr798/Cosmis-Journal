@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "seq": 18,
- "version": "2026.12.23.2",
- "generated": "2026-12-23T15:32:13+07:00",
+ "seq": 19,
+ "version": "2026.12.24",
+ "generated": "2026-12-24T05:27:41+07:00",
  "count": 207,
- "hash": "e2a31be4d434dd8f",
- "summary": "Kuartil Scopus dan riwayatnya disamakan dengan SJR 2025. 8 jurnal ditandai keluar dari Scopus. Biaya Kapal (Undip) dikoreksi menjadi Rp750.000.",
- "changes": 288
+ "hash": "2a529aa0186b410a",
+ "summary": "Semua level SINTA dan masa berlakunya disamakan dengan portal SINTA resmi. Biaya 40 jurnal dibaca ulang di situs jurnalnya; 27 yang keliru atau kosong diperbaiki.",
+ "changes": 313
 }

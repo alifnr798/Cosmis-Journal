@@ -6,7 +6,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import update_db  # noqa: E402
+import check_fees  # noqa: E402
 import finalize_db  # noqa: E402
+import update_sinta  # noqa: E402
+import validate_db  # noqa: E402
 
 
 JAREE = "JAREE (Journal on Advanced Research in Electrical Engineering)"
@@ -81,6 +84,7 @@ def main():
     before = json.loads(dbp.read_text(encoding="utf-8"))
     # uji pengaman teks "berbayar" secara terpisah dari pengaman "sudah dicek manual"
     by_name(before, JAREE)["fee_status"] = "Perlu cek"
+    by_name(before, "Journal of Ocean Engineering and Science")["fee_status"] = "Perlu cek"
     dbp.write_text(json.dumps(before, ensure_ascii=False, indent=1), encoding="utf-8")
     up = update_db.main(["--db", str(dbp), "--report", str(tmp / "r.md"), "--scimago", str(sc), "--scimago-year", "2025"],
                         http=FakeHttp())
@@ -137,6 +141,37 @@ def main():
     bad = json.loads(dbp.read_text(encoding="utf-8"))
     bad["journals"][0]["tier"] = "Q5"
     ok(any("tier 'Q5'" in e for e in finalize_db.validate(bad)), "validasi menangkap tier yang salah")
+
+    # portal SINTA dan gerbang data (potongan HTML asli portal)
+    ok(update_sinta.parse_profile('<div class="stat-num">Sinta 2</div> <div class="stat-text">Current Acreditation</div> <small>History Accreditation</small>'
+                                  '<table><td><small> 2023</small></td><td><small> 2024</small></td></table><small> 2031</small>') == ("S2", 2024)
+       and update_sinta.parse_profile("Sinta 1\n\nCurrent Acreditation\n\nHistory Accreditation\n\n|  |  |\n| --- | --- |\n| 2025 | 2026 |\n|  |  |") == ("S1", 2026),
+       "level dan masa berlaku terbaca dari HTML portal maupun markdown Firecrawl")
+    ok(update_sinta.valid_until("<small> 2030</small> History Accreditation <table><small> 2023</small><small> 2024</small></table><small> 2031</small>") == 2024,
+       "batas akreditasi dibaca dari tabel riwayat saja")
+    real = json.loads((ROOT / "docs/data/journals.json").read_text(encoding="utf-8"))
+    fx, good = real["fx_per_usd"], by_name(real, "Zona Laut: Journal of Ocean Science and Technology Innovation")
+    ok(validate_db.check(good, fx) == [] and validate_db.check_new(good) == [], "jurnal bersumber lengkap lolos gerbang")
+    for change, why in [({"sinta_status": "Perlu konfirmasi"}, "portal SINTA"), ({"sinta_until": None}, "masa berlaku"), ({"issn": ["2549-1327"]}, "ISSN tidak sah"),
+                        ({"fee_amount": 6000}, "janggal"), ({"tier": "S12"}, "tidak cocok")]:
+        ok(any(why in e for e in validate_db.check({**good, **change}, fx)), f"gerbang menolak data salah: {why}")
+    ok(any("biaya belum dibaca" in e for e in validate_db.check_new({**good, "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-01)"})),
+       "jurnal baru yang biayanya hanya dari DOAJ ditolak")
+    ok(any("sources" in e for e in validate_db.check_new({**good, "sources": None})), "jurnal baru tanpa alamat sumber ditolak")
+
+    # pengecekan biaya bulanan, dengan kalimat dari situs aslinya
+    fee = lambda amount, txt, page, **k: check_fees.verdict({"fee_amount": amount, "fee_text": txt, **k}, page)[0]  # noqa: E731
+    resti = "<p>The current Article Processing Charge (APC): IDR 5,000,000-. New policy: <b>IDR 8,500,000</b> for domestic authors</p>"
+    ok(fee(200, "APC USD 200", resti) == "beda", "RESTI: nominal lama USD 200 ketahuan sudah berubah")
+    ok(fee(8500000, "APC Rp8.500.000", resti) == "cocok", "RESTI: nominal yang benar dianggap cocok")
+    ok(fee(5000000, "APC Rp5.000.000", resti, fee_seen=[5000000]) == "beda", "pengumuman kenaikan ketahuan walau tarif lama masih tertulis")
+    ok(fee(0, "Gratis", "Biaya publikasi (APC) sebesar IDR 750,000 per artikel") == "beda", "jurnal gratis yang jadi berbayar ketahuan")
+    ok(fee(0, "Gratis", "Content is freely available without charge to the user or institution.") == "tidak terbaca",
+       "gratis untuk pembaca tidak dianggap gratis untuk penulis")
+    ok(fee(500000, "Rp500.000", "<b>Article Processing Charge:</b> IDR 500K") == "cocok" and fee(2500000, "Rp2,5 juta", "Biaya publikasi Rp 2,5 juta") == "cocok", "500K dan 2,5 juta terbaca")
+    ok(check_fees.hacked("<title>NATSU88 : Situs Slot Gacor Resmi</title>") == "judi" and check_fees.hacked("<title>CFD Letters</title><a>slot maxwin</a>") == "disisipi"
+       and check_fees.hacked("<title>Slotted propeller, time slot allocation</title>") is None, "situs judi dikenali tanpa salah tuduh istilah teknik")
+    ok(fee(0, "Gratis", "Jurnal ini tidak mengenakan biaya pemrosesan dan publikasi") == "cocok", "pernyataan gratis untuk penulis dikenali")
 
     for passed, msg in checks:
         print(("LULUS " if passed else "GAGAL ") + msg)

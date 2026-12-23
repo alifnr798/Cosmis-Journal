@@ -333,6 +333,9 @@ class Updater:
     def links(self):
         from check_links import check
         for j, status, info in check(self.db):
+            if status in ("judi", "disisipi"):
+                what = "berubah jadi situs judi" if status == "judi" else "disisipi tautan judi tersembunyi"
+                self.review.append(f'**Situs diretas?** - {j["name"]}: `{j["url"]}` {what}. Catat di kolom note.')
             if status == "mati":
                 self.review.append(f'**Link mati** - {j["name"]}: {j["url"]} ({info}).')
 

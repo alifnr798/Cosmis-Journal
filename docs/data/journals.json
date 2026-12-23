@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "seq": 18,
- "version": "2026.12.23.2",
- "generated": "2026-12-23T15:32:13+07:00",
+ "seq": 19,
+ "version": "2026.12.24",
+ "generated": "2026-12-24T05:27:41+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -794,9 +794,6 @@
   "applied-sciences": [
    "Desain & produksi kapal: Cepat terbit",
    "Struktur kapal: Cepat terbit"
-  ],
-  "iptek-the-journal-for-technology-and-science": [
-   "Desain & produksi kapal: Jalur SINTA"
   ],
   "jurnal-teknologi-perikanan-dan-kelautan-ipb": [
    "Desain & produksi kapal: Jalur SINTA"
@@ -1846,10 +1843,10 @@
    ],
    "maritime": true,
    "access": "OA penuh",
-   "fee_text": "APC USD 1.400 (menurut DOAJ); ada kebijakan keringanan",
+   "fee_text": "APC USD 1.400 (belum termasuk pajak)",
    "fee_amount": 1400,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "4-8 minggu",
    "accept_months": [
@@ -1868,7 +1865,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S108833125",
-   "sources": "doaj.org/toc/2092-6782",
+   "sources": "https://www.sciencedirect.com/journal/international-journal-of-naval-architecture-and-ocean-engineering/publish/open-access-options",
    "note": "Cakupan sangat pas: hidrodinamika, struktur, desain, kendali.",
    "sjr_hist": [
     [
@@ -1911,7 +1908,8 @@
      "Q1",
      1.001
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-offshore-and-polar-engineering",
@@ -3054,10 +3052,10 @@
    ],
    "maritime": true,
    "access": "OA penuh",
-   "fee_text": "APC USD 1.800 (menurut DOAJ)",
+   "fee_text": "APC USD 1.800 (belum termasuk pajak)",
    "fee_amount": 1800,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "4-8 minggu",
    "accept_months": [
@@ -3075,7 +3073,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S2898412997",
-   "sources": null,
+   "sources": "https://www.sciencedirect.com/journal/journal-of-ocean-engineering-and-science/publish/open-access-options",
    "note": null,
    "sjr_hist": [
     [
@@ -3108,7 +3106,8 @@
      "Q1",
      0.737
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-ocean-engineering-and-technology-ksoe",
@@ -3240,7 +3239,7 @@
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": null,
    "sources": null,
-   "note": null,
+   "note": "PERINGATAN (24 Des 2026): Situs thejot.net tidak bisa dibuka (404) saat dicek 24 Desember 2026.",
    "sjr_hist": [
     [
      2018,
@@ -4283,10 +4282,10 @@
    ],
    "maritime": true,
    "access": "OA penuh",
-   "fee_text": "APC USD 2.370 (menurut DOAJ); ada kebijakan keringanan",
-   "fee_amount": 2370,
+   "fee_text": "APC USD 2.300 (belum termasuk pajak)",
+   "fee_amount": 2300,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "4-8 minggu",
    "accept_months": [
@@ -4304,7 +4303,7 @@
    ],
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210225847",
-   "sources": "doaj.org",
+   "sources": "https://www.sciencedirect.com/journal/maritime-transport-research/publish/open-access-options",
    "note": "Pendukung: desain operasional & armada.",
    "sjr_hist": [
     [
@@ -4327,7 +4326,8 @@
      "Q2",
      0.878
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "naval-engineers-journal",
@@ -4535,11 +4535,11 @@
    ],
    "maritime": true,
    "access": "Hybrid",
-   "fee_text": "Belum terverifikasi - cek situs",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
-   "oa_optional_usd": null,
+   "fee_text": "Gratis (jalur langganan); open access opsional USD 295",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": 295,
    "first_decision": "2-4 bulan",
    "accept_months": [
     6,
@@ -4550,14 +4550,14 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "http://www.techno-press.org/?journal=ose",
+   "url": "https://www.techno-press.com/journals/ose",
    "issn": [
     "2093-6702",
     "2093-677X"
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S2765041384",
-   "sources": null,
+   "sources": "https://www.techno-press.com/journals/ose",
    "note": null,
    "sjr_hist": [
     [
@@ -4600,7 +4600,8 @@
      "Q2",
      0.342
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "polish-maritime-research",
@@ -5255,10 +5256,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (MYR/USD; cek situs)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC RM3.000 (sekitar USD 700) setelah diterima",
+   "fee_amount": 3000,
+   "fee_currency": "MYR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -5276,8 +5277,8 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210228226",
-   "sources": null,
-   "note": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus.",
+   "sources": "https://semarakilmu.com.my/journals/index.php/CFD_Letters/about/submissions",
+   "note": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus. Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal.",
    "sjr_hist": [
     [
      2019,
@@ -5310,7 +5311,8 @@
      0.273
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "computers-fluids",
@@ -5712,10 +5714,10 @@
    ],
    "maritime": false,
    "access": "OA penuh",
-   "fee_text": "APC CHF 1.800 (menurut DOAJ); ada kebijakan keringanan",
+   "fee_text": "APC CHF 1.800 (belum termasuk pajak)",
    "fee_amount": 1800,
    "fee_currency": "CHF",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-3 minggu",
    "accept_months": [
@@ -5733,7 +5735,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2737343529",
-   "sources": null,
+   "sources": "https://www.mdpi.com/journal/fluids/apc",
    "note": null,
    "sjr_hist": [
     [
@@ -5771,7 +5773,8 @@
      "Q2",
      0.406
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-for-numerical-methods-in-fluids",
@@ -5893,10 +5896,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (cek situs)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC RM3.000 (sekitar USD 700) setelah diterima",
+   "fee_amount": 3000,
+   "fee_currency": "MYR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -5914,7 +5917,7 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4306515288",
-   "sources": null,
+   "sources": "https://semarakilmu.com.my/journals/index.php/fluid_mechanics_thermal_sciences/about/submissions",
    "note": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus.",
    "sjr_hist": [
     [
@@ -5953,7 +5956,8 @@
      0.282
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-applied-fluid-mechanics",
@@ -6552,10 +6556,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (cek situs)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC EUR 630 (artikel panjang) / EUR 320 (artikel pendek); lebih dari 10 halaman EUR 60 per halaman",
+   "fee_amount": 630,
+   "fee_currency": "EUR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -6574,7 +6578,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S4210182269",
-   "sources": null,
+   "sources": "https://wseas.com/fees.php",
    "note": null,
    "sjr_hist": [
     [
@@ -6617,7 +6621,8 @@
      "Q4",
      0.216
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "composite-structures",
@@ -7476,10 +7481,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC EUR 1.200 (menurut DOAJ)",
-   "fee_amount": 1200,
+   "fee_text": "APC EUR 600 (jalur biasa) / EUR 1.200 (fast track); submit gratis",
+   "fee_amount": 600,
    "fee_currency": "EUR",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-11-09)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -7498,7 +7503,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S40181659",
-   "sources": null,
+   "sources": "https://www.lajss.org/index.php/LAJSS/about/submissions",
    "note": null,
    "sjr_hist": [
     [
@@ -7541,7 +7546,8 @@
      "Q3",
      0.286
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "mechanical-systems-and-signal-processing",
@@ -8341,10 +8347,10 @@
    ],
    "maritime": false,
    "access": "OA penuh",
-   "fee_text": "APC CHF 2.400 (menurut DOAJ); ada kebijakan keringanan",
+   "fee_text": "APC CHF 2.400 (belum termasuk pajak)",
    "fee_amount": 2400,
    "fee_currency": "CHF",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-3 minggu",
    "accept_months": [
@@ -8362,7 +8368,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210205812",
-   "sources": null,
+   "sources": "https://www.mdpi.com/journal/applsci/apc",
    "note": "Multidisiplin; sering memuat topik kapal.",
    "sjr_hist": [
     [
@@ -8405,7 +8411,8 @@
      "Q2",
      0.555
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "asian-journal-of-control",
@@ -8615,10 +8622,10 @@
    ],
    "maritime": false,
    "access": "OA penuh",
-   "fee_text": "APC CHF 2.600 (menurut DOAJ); ada kebijakan keringanan",
+   "fee_text": "APC CHF 2.600 (belum termasuk pajak)",
    "fee_amount": 2600,
    "fee_currency": "CHF",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-3 minggu",
    "accept_months": [
@@ -8636,7 +8643,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210193350",
-   "sources": null,
+   "sources": "https://www.mdpi.com/journal/drones/apc",
    "note": "Menerima USV/AUV (unmanned marine vehicles).",
    "sjr_hist": [
     [
@@ -8669,7 +8676,8 @@
      "Q1",
      1.049
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "electronics",
@@ -8698,10 +8706,10 @@
    ],
    "maritime": false,
    "access": "OA penuh",
-   "fee_text": "APC CHF 2.400 (indikatif. OpenAlex)",
+   "fee_text": "APC CHF 2.400 (belum termasuk pajak)",
    "fee_amount": 2400,
    "fee_currency": "CHF",
-   "fee_status": "Indikatif (OpenAlex, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-3 minggu",
    "accept_months": [
@@ -8719,7 +8727,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210202905",
-   "sources": null,
+   "sources": "https://www.mdpi.com/journal/electronics/apc",
    "note": null,
    "sjr_hist": [
     [
@@ -8762,7 +8770,8 @@
      "Q2",
      0.623
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "ieee-access",
@@ -11128,10 +11137,10 @@
    ],
    "maritime": false,
    "access": "OA penuh",
-   "fee_text": "APC CHF 2.600 (menurut DOAJ); ada kebijakan keringanan",
+   "fee_text": "APC CHF 2.600 (belum termasuk pajak)",
    "fee_amount": 2600,
    "fee_currency": "CHF",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-3 minggu",
    "accept_months": [
@@ -11149,7 +11158,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S101949793",
-   "sources": null,
+   "sources": "https://www.mdpi.com/journal/sensors/apc",
    "note": null,
    "sjr_hist": [
     [
@@ -11192,7 +11201,8 @@
      "Q1",
      0.802
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transactions-of-the-institute-of-measurement-and-control",
@@ -11722,10 +11732,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Gratis (tanpa biaya submit maupun pemrosesan)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -11743,7 +11753,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2764691580",
-   "sources": null,
+   "sources": "https://journal.ump.edu.my/ijame/about",
    "note": null,
    "sjr_hist": [
     [
@@ -11786,7 +11796,8 @@
      "Q3",
      0.265
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-engineering-ije-transactions-a-b-c",
@@ -11829,10 +11840,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Gratis sampai 6 halaman; lebih dari itu USD 50 per halaman (penulis internasional)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -11851,7 +11862,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2764816760",
-   "sources": null,
+   "sources": "https://www.ije.ir/journal/faq",
    "note": null,
    "sjr_hist": [
     [
@@ -11894,7 +11905,8 @@
      "Q2",
      0.355
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-integrated-engineering",
@@ -11937,10 +11949,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 140 (penulis internasional) / MYR 500 (Malaysia) untuk edisi reguler; edisi khusus USD 395",
+   "fee_amount": 140,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -11952,13 +11964,13 @@
     35
    ],
    "review_status": "Estimasi",
-   "url": "https://penerbit.uthm.edu.my/ojs/index.php/ijie",
+   "url": "https://journal.uthm.edu.my/index.php/ijie",
    "issn": [
     "2229-838X"
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2764980919",
-   "sources": null,
+   "sources": "https://journal.uthm.edu.my/index.php/ijie/fee",
    "note": null,
    "sjr_hist": [
     [
@@ -12001,7 +12013,8 @@
      "Q3",
      0.21
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-engineering-science-and-technology-jestec",
@@ -12234,10 +12247,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Gratis (tanpa APC, menurut DOAJ)",
+   "fee_text": "Gratis (platinum open access, dibiayai UMPSA)",
    "fee_amount": 0,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -12255,7 +12268,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2765049725",
-   "sources": null,
+   "sources": "https://journal.ump.edu.my/jmes/about",
    "note": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2020). Artikel baru tidak dihitung sebagai publikasi Scopus.",
    "sjr_hist": [
     [
@@ -12269,7 +12282,8 @@
      0.331
     ]
    ],
-   "scopus_stop": "2020"
+   "scopus_stop": "2020",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-teknologi-utm",
@@ -12312,10 +12326,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (cek situs)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC MYR 1.000 untuk naskah yang disubmit mulai 1 Januari 2027 (naik dari tarif lama)",
+   "fee_amount": 1000,
+   "fee_currency": "MYR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -12333,7 +12347,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210230876",
-   "sources": null,
+   "sources": "https://journals.utm.my/jurnalteknologi/announcement/view/33",
    "note": null,
    "sjr_hist": [
     [
@@ -12376,7 +12390,8 @@
      "Q3",
      0.223
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "nase-more-our-sea",
@@ -12409,10 +12424,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Gratis (tanpa APC, menurut DOAJ)",
+   "fee_text": "Gratis (jurnal tidak memungut biaya publikasi)",
    "fee_amount": 0,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -12424,13 +12439,13 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://hrcak.srce.hr/nase-more",
+   "url": "https://www.nasemore.com/",
    "issn": [
     "0469-6255"
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S2737107756",
-   "sources": null,
+   "sources": "https://www.nasemore.com/",
    "note": null,
    "sjr_hist": [
     [
@@ -12473,7 +12488,8 @@
      "Q3",
      0.25
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "pertanika-journal-of-science-technology",
@@ -12516,10 +12532,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (cek situs)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "USD 450 (penulis korespondensi di luar Malaysia) / RM1.800 (di Malaysia), setelah diterima",
+   "fee_amount": 450,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-2 bulan",
    "accept_months": [
@@ -12537,7 +12553,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2765043956",
-   "sources": null,
+   "sources": "https://pertanika.upm.edu.my/resources/files/jst/Instruction%20to%20Author%20-%20PJST%20Updated%202026.pdf",
    "note": null,
    "sjr_hist": [
     [
@@ -12580,7 +12596,8 @@
      "Q3",
      0.238
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "pomorstvo-scientific-journal-of-maritime-research",
@@ -12714,10 +12731,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "EUR 650 sampai 10 halaman, EUR 50 per halaman tambahan (belum termasuk pajak)",
+   "fee_amount": 650,
+   "fee_currency": "EUR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -12735,7 +12752,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2764649329",
-   "sources": null,
+   "sources": "https://www.sv-jme.eu/guide-for-authors-online-2/",
    "note": null,
    "sjr_hist": [
     [
@@ -12778,7 +12795,8 @@
      "Q3",
      0.318
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "tehnicki-vjesnik-technical-gazette",
@@ -12821,10 +12839,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC EUR 400 (indikatif. OpenAlex)",
-   "fee_amount": 400,
+   "fee_text": "EUR 500 sampai 8 halaman, EUR 80 per halaman tambahan, belum termasuk PPN 25% (8 halaman = EUR 625)",
+   "fee_amount": 500,
    "fee_currency": "EUR",
-   "fee_status": "Indikatif (OpenAlex, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -12836,13 +12854,13 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://tehnicki-vjesnik.com/",
+   "url": "https://www.tehnicki-vjesnik.com/",
    "issn": [
     "1330-3651"
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S1003953879",
-   "sources": null,
+   "sources": "https://www.tehnicki-vjesnik.com/",
    "note": null,
    "sjr_hist": [
     [
@@ -12885,7 +12903,8 @@
      "Q3",
      0.283
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transnav-int-j-on-marine-navigation-and-safety-of-sea-transp",
@@ -12914,10 +12933,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC EUR 500 (menurut DOAJ)",
+   "fee_text": "APC EUR 500",
    "fee_amount": 500,
    "fee_currency": "EUR",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -12936,7 +12955,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S2765035553",
-   "sources": null,
+   "sources": "https://www.transnav.eu/PaperSubmission.html",
    "note": null,
    "sjr_hist": [
     [
@@ -12969,7 +12988,8 @@
      "Q3",
      0.233
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transactions-of-famena",
@@ -13012,10 +13032,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC EUR 350 sampai 12 halaman; EUR 35 per tambahan 2 halaman",
+   "fee_amount": 350,
+   "fee_currency": "EUR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 bulan",
    "accept_months": [
@@ -13034,7 +13054,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S159857369",
-   "sources": null,
+   "sources": "https://famena.fsb.hr/guides-for-authors/",
    "note": "Teknik mesin & perkapalan; penerbit sama dengan Brodogradnja.",
    "sjr_hist": [
     [
@@ -13077,7 +13097,8 @@
      "Q3",
      0.282
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transactions-on-maritime-science-toms",
@@ -13111,7 +13132,7 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
+   "fee_text": "Situsnya punya halaman Article Processing Charge, tetapi nominalnya tidak terbaca",
    "fee_amount": null,
    "fee_currency": null,
    "fee_status": "Perlu cek",
@@ -13126,7 +13147,7 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://hrcak.srce.hr/toms",
+   "url": "https://www.toms.com.hr/",
    "issn": [
     "1848-3305",
     "1848-3313"
@@ -13134,7 +13155,7 @@
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S4210180508",
    "sources": null,
-   "note": "PERINGATAN: domain toms.com.hr menampilkan konten spam judi saat dicek (7 Okt 2026). Akses via Hrcak.",
+   "note": "Situs normal saat dicek 24 Desember 2026.",
    "sjr_hist": [
     [
      2018,
@@ -13373,10 +13394,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (pola IAES; cek)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 475 setelah diterima; penulis tunggal kena dua kali lipat (USD 950)",
+   "fee_amount": 475,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "3-6 minggu",
    "accept_months": [
@@ -13394,7 +13415,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2764408626",
-   "sources": null,
+   "sources": "https://ijai.iaescore.com/index.php/IJAI/about/submissions",
    "note": null,
    "sjr_hist": [
     [
@@ -13432,7 +13453,8 @@
      "Q3",
      0.247
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "iaes-international-journal-of-robotics-and-automation-ijra",
@@ -13459,10 +13481,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (pola IAES; cek)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 395 untuk 8 halaman pertama; halaman berikutnya kena biaya tambahan",
+   "fee_amount": 395,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "3-6 minggu",
    "accept_months": [
@@ -13480,7 +13502,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210222206",
-   "sources": null,
+   "sources": "https://ijra.iaescore.com/index.php/IJRA/about/submissions",
    "note": null,
    "sjr_hist": [
     [
@@ -13493,7 +13515,8 @@
      "Q3",
      0.206
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "indonesian-journal-of-electrical-engineering-and-computer-sc",
@@ -13622,10 +13645,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 1.000 untuk artikel yang terbit mulai Januari 2027 (terbitan 2026: USD 500)",
+   "fee_amount": 1000,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -13637,13 +13660,13 @@
     30
    ],
    "review_status": "Estimasi",
-   "url": "https://ejournal.upi.edu/index.php/ijost",
+   "url": "https://ijost.upi.edu/",
    "issn": [
     "2528-1410"
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210206057",
-   "sources": null,
+   "sources": "https://ijost.upi.edu/index.php/ijost/announcement/view/17",
    "note": "Multidisiplin; selektif.",
    "sjr_hist": [
     [
@@ -13681,7 +13704,8 @@
      "Q1",
      1.28
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-electrical-and-computer-engineering",
@@ -13794,10 +13818,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (pola IAES; cek)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 395 setelah diterima; penulis tunggal kena dua kali lipat",
+   "fee_amount": 395,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "3-6 minggu",
    "accept_months": [
@@ -13815,7 +13839,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2738581616",
-   "sources": null,
+   "sources": "https://ijpeds.iaescore.com/index.php/IJPEDS/about/submissions",
    "note": "Propulsi listrik & penggerak motor kapal.",
    "sjr_hist": [
     [
@@ -13858,7 +13882,8 @@
      "Q3",
      0.235
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-renewable-energy-development-ijred",
@@ -14103,10 +14128,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC berlaku (cek situs)",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 555 per artikel",
+   "fee_amount": 555,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -14124,7 +14149,7 @@
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2738868728",
-   "sources": null,
+   "sources": "https://ijaseit.insightsociety.org/index.php/ijaseit/about/submissions",
    "note": null,
    "sjr_hist": [
     [
@@ -14167,7 +14192,8 @@
      "Q3",
      0.19
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-engineering-and-technological-sciences-jets",
@@ -14360,10 +14386,10 @@
    "tier": "Q3",
    "quartile": "Q3",
    "quartile_src": "SJR 2025 (Scimago)",
-   "sinta": null,
-   "sinta_status": null,
-   "index": "Scopus (cek status), DOAJ",
-   "publisher": "Universitas Muhammadiyah Yogyakarta",
+   "sinta": "S1",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "Scopus, SINTA 1, DOAJ",
+   "publisher": "Universitas Muhammadiyah Magelang",
    "country": "Indonesia",
    "lang": "Inggris",
    "lang_id": false,
@@ -14383,10 +14409,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Berbayar, nominal belum pasti: DOAJ mencatat Rp6.000, kemungkinan salah ketik",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 350 setelah diterima",
+   "fee_amount": 350,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -14398,13 +14424,13 @@
     30
    ],
    "review_status": "Estimasi",
-   "url": "https://journal.umy.ac.id/index.php/mesi",
+   "url": "https://journal.unimma.ac.id/index.php/mesi",
    "issn": [
     "2798-5245"
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210238268",
-   "sources": null,
+   "sources": "https://journal.unimma.ac.id/index.php/mesi/about/submissions",
    "note": null,
    "sjr_hist": [
     [
@@ -14422,7 +14448,8 @@
      "Q3",
      0.322
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "telkomnika-telecommunication-computing-electronics-and-contr",
@@ -14770,12 +14797,12 @@
    "id": "albacore-jurnal-penelitian-perikanan-laut",
    "name": "ALBACORE: Jurnal Penelitian Perikanan Laut",
    "group": "G",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2027)",
    "publisher": "IPB University",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -14814,18 +14841,20 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210203007",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2027,
+   "sinta_id": "6791"
   },
   {
    "id": "iptek-the-journal-for-technology-and-science",
    "name": "IPTEK The Journal for Technology and Science",
    "group": "G",
-   "tier": "S?",
+   "tier": "S12",
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi: situs jurnal menyebut akreditasi SINTA 2 berlaku sampai 2023",
-   "index": "SINTA 2",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2024)",
    "publisher": "LPPM ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -14857,10 +14886,10 @@
    ],
    "maritime": true,
    "access": "OA",
-   "fee_text": "Tidak ada biaya tercantum di halaman submission",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
    "fee_amount": 0,
    "fee_currency": "USD",
-   "fee_status": "Indikasi (tidak ada biaya tercantum)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -14874,12 +14903,16 @@
    "review_status": "Estimasi",
    "url": "https://journal.its.ac.id/index.php/jts",
    "issn": [
-    "2088-2033"
+    "2088-2033",
+    "0853-4098"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S2736859447",
-   "sources": null,
-   "note": null
+   "sources": "https://journal.its.ac.id/index.php/jts/apc",
+   "note": null,
+   "sinta_until": 2024,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "4399"
   },
   {
    "id": "indonesian-journal-of-maritime-technology-ismatech",
@@ -14889,8 +14922,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S3",
-   "sinta_status": "Terverifikasi (SK 156/C/C3/KPT/2026, 7 Apr 2026; periode akreditasi 2 tahun 2025)",
-   "index": "SINTA 3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2027)",
    "publisher": "Program Studi Teknik Perkapalan, Institut Teknologi Kalimantan (ITK)",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -14949,7 +14982,9 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4390296968",
    "sources": "journal.itk.ac.id/index.php/ismatech/about; .../publicationfee; .../peerreview; pencarian SINTA",
-   "note": "Lingkup sangat pas: desain kapal, hidrodinamika, marine engineering, kelistrikan & kendali kapal. Terbit Juni & Desember; double-blind, min. 2 reviewer. Akreditasi baru (April 2026)."
+   "note": "Lingkup sangat pas: desain kapal, hidrodinamika, marine engineering, kelistrikan & kendali kapal. Terbit Juni & Desember; double-blind, min. 2 reviewer. Akreditasi baru (April 2026).",
+   "sinta_until": 2027,
+   "sinta_id": "16598"
   },
   {
    "id": "international-journal-of-marine-engineering-innovation-and-r",
@@ -14959,8 +14994,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-   "index": "SINTA 2",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2026)",
    "publisher": "Departemen Teknik Sistem Perkapalan, ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -15007,7 +15042,9 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210172442",
    "sources": "iptek.its.ac.id/index.php/ijmeir/about/submissions; daftar akreditasi ITS Okt 2022",
-   "note": null
+   "note": null,
+   "sinta_until": 2026,
+   "sinta_id": "3538"
   },
   {
    "id": "international-journal-of-naval-architecture-and-marine-techn",
@@ -15017,8 +15054,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": null,
-   "sinta_status": "Belum terakreditasi (ISSN masih placeholder saat dicek)",
-   "index": "Baru; indeksasi belum terverifikasi",
+   "sinta_status": "Tidak ditemukan di portal SINTA, 2026-12-24",
+   "index": "Belum ada di portal SINTA",
    "publisher": "Departemen Teknik Sistem Perkapalan, ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -15076,12 +15113,12 @@
    "id": "international-journal-of-offshore-and-coastal-engineering-ij",
    "name": "International Journal of Offshore and Coastal Engineering (IJOCE)",
    "group": "G",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2028)",
    "publisher": "Departemen Teknik Kelautan, ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -15128,18 +15165,20 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210213537",
    "sources": "iptek.its.ac.id/index.php/ijoce/about/submissions",
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "9313"
   },
   {
    "id": "journal-of-earth-and-marine-technology-jemt",
    "name": "Journal of Earth and Marine Technology (JEMT)",
    "group": "G",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2030)",
    "publisher": "Institut Teknologi Adhi Tama Surabaya (ITATS)",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -15185,18 +15224,20 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210225641",
    "sources": "ejurnal.itats.ac.id/jemt/pages/view/fee",
-   "note": "Teknologi kelautan, rekayasa pantai & offshore."
+   "note": "Teknologi kelautan, rekayasa pantai & offshore.",
+   "sinta_until": 2030,
+   "sinta_id": "9769"
   },
   {
    "id": "journal-of-marine-earth-science-and-technology-jmest",
    "name": "Journal of Marine-Earth Science and Technology (JMEST)",
    "group": "G",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2027)",
    "publisher": "ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -15241,7 +15282,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4387287451",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2027,
+   "sinta_id": "15071"
   },
   {
    "id": "jurnal-ilmu-dan-teknologi-kelautan-tropis",
@@ -15251,8 +15294,8 @@
    "quartile": "Q4",
    "quartile_src": "SJR 2025 (Scimago)",
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "Scopus, SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2030), Scopus",
    "publisher": "IPB University",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -15301,18 +15344,20 @@
      "Q4",
      0.146
     ]
-   ]
+   ],
+   "sinta_until": 2030,
+   "sinta_id": "779"
   },
   {
    "id": "jurnal-inovtek-polbeng",
    "name": "Jurnal Inovtek Polbeng",
    "group": "G",
-   "tier": "S?",
+   "tier": "S56",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S5",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 5 (berlaku s.d. 2028)",
    "publisher": "Politeknik Negeri Bengkalis",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15353,11 +15398,16 @@
    ],
    "review_status": "Estimasi",
    "url": "https://ejournal.polbeng.ac.id/index.php/IP",
-   "issn": [],
-   "issn_status": null,
+   "issn": [
+    "2088-6225",
+    "2580-2798"
+   ],
+   "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": null,
-   "note": "Polbeng memiliki prodi Teknik Perkapalan; link perlu dicek."
+   "note": "Polbeng memiliki prodi Teknik Perkapalan; link perlu dicek.",
+   "sinta_until": 2028,
+   "sinta_id": "3543"
   },
   {
    "id": "jurnal-maritim-politeknik-negeri-samarinda",
@@ -15367,8 +15417,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta_status": "Tidak ditemukan di portal SINTA, 2026-12-24",
+   "index": "Belum ada di portal SINTA",
    "publisher": "Politeknik Negeri Samarinda",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15423,8 +15473,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S4",
-   "sinta_status": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-   "index": "SINTA 4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2028)",
    "publisher": "Politeknik Pelayaran Malahayati Aceh",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15462,15 +15512,17 @@
     70
    ],
    "review_status": "Estimasi",
-   "url": "https://journal.poltekpelaceh.ac.id/index.php/jumama",
+   "url": "https://sinta.kemdiktisaintek.go.id/journals/profile/17675",
    "issn": [
     "2775-0337",
     "2808-618X"
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4404677439",
-   "sources": null,
-   "note": "Fokus pelayaran; relevan untuk permesinan & sistem kapal."
+   "sources": "https://journal.poltekpelaceh.ac.id/index.php/jumama/about/submissions",
+   "note": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus.",
+   "sinta_until": 2028,
+   "sinta_id": "17675"
   },
   {
    "id": "jurnal-midship",
@@ -15480,8 +15532,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta_status": "Tidak ditemukan di portal SINTA, 2026-12-24",
+   "index": "Belum ada di portal SINTA",
    "publisher": "Universitas Muhammadiyah Surabaya",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15529,12 +15581,12 @@
    "id": "jurnal-penelitian-transportasi-laut",
    "name": "Jurnal Penelitian Transportasi Laut",
    "group": "G",
-   "tier": "S12",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2029)",
    "publisher": "Kementerian Perhubungan / BRIN",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15578,7 +15630,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210233895",
    "sources": null,
-   "note": "Link perlu dicek (portal Balitbanghub dapat berpindah)."
+   "note": "Link perlu dicek (portal Balitbanghub dapat berpindah).",
+   "sinta_until": 2029,
+   "sinta_id": "6443"
   },
   {
    "id": "jurnal-riset-teknologi-terapan-kemaritiman-jrt2k",
@@ -15588,8 +15642,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S4",
-   "sinta_status": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-   "index": "SINTA 4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2027)",
    "publisher": "Fakultas Teknik, Universitas Hasanuddin",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -15609,10 +15663,10 @@
    ],
    "maritime": true,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Gratis (tanpa biaya pemrosesan dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -15630,8 +15684,11 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4404674047",
-   "sources": null,
-   "note": null
+   "sources": "https://journal.unhas.ac.id/index.php/jrt2k/en/publication-fee",
+   "note": null,
+   "sinta_until": 2027,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "17220"
   },
   {
    "id": "jurnal-riset-teknologi-perkapalan-jrtp",
@@ -15641,8 +15698,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta_status": "Tidak ditemukan di portal SINTA, 2026-12-24",
+   "index": "Belum ada di portal SINTA",
    "publisher": "Departemen Teknik Perkapalan, Universitas Hasanuddin",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -15676,10 +15733,10 @@
    ],
    "maritime": true,
    "access": "OA",
-   "fee_text": "Kemungkinan ADA biaya publikasi - situs mencantumkan menu \"Article Processing Charge\", tapi nominal belum berhasil diakses. Jangan asumsikan gratis.",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Gratis (submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -15697,8 +15754,9 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S7407079644",
-   "sources": null,
-   "note": null
+   "sources": "https://cot.unhas.ac.id/journals/index.php/jrtp/navigationMenu/view/Charge",
+   "note": "Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal.",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-sains-teknologi-transportasi-maritim-akmi-suaka-bahar",
@@ -15708,8 +15766,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Terverifikasi (SK 295/C/C3/KPT/2026; Vol 7(1) 2025 - Vol 11(2) 2029)",
-   "index": "SINTA 2",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2029)",
    "publisher": "LPPM Akademi Maritim Suaka Bahari (AKMI) Cirebon",
    "country": "Indonesia",
    "lang": "Inggris/Indonesia",
@@ -15756,18 +15814,20 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210207087",
    "sources": "sinta.kemdiktisaintek.go.id/journals?q=maritim; jurnal.akmicirebon.ac.id/index.php/akmi/publicationfee",
-   "note": "KOREKSI: versi sebelumnya keliru menyebut STIP Jakarta. Lingkup: sistem permesinan, kelistrikan, desain kapal, kendali & otomasi."
+   "note": "KOREKSI: versi sebelumnya keliru menyebut STIP Jakarta. Lingkup: sistem permesinan, kelistrikan, desain kapal, kendali & otomasi.",
+   "sinta_until": 2029,
+   "sinta_id": "10292"
   },
   {
    "id": "jurnal-teknik-its",
    "name": "Jurnal Teknik ITS",
    "group": "G",
-   "tier": "S56",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S5",
-   "sinta_status": "Terverifikasi per Okt 2022 (daftar ITS)",
-   "index": "SINTA 5",
+   "sinta": "S4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2026)",
    "publisher": "ITS",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15822,7 +15882,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S2738286576",
    "sources": null,
-   "note": "Wadah umum artikel tugas akhir ITS, termasuk perkapalan."
+   "note": "Wadah umum artikel tugas akhir ITS, termasuk perkapalan.",
+   "sinta_until": 2026,
+   "sinta_id": "2017"
   },
   {
    "id": "jurnal-teknik-perkapalan-undip",
@@ -15832,8 +15894,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta_status": "Tidak ditemukan di portal SINTA, 2026-12-24",
+   "index": "Belum ada di portal SINTA",
    "publisher": "Teknik Perkapalan Universitas Diponegoro",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15885,7 +15947,7 @@
    "issn_status": null,
    "openalex_id": null,
    "sources": null,
-   "note": "Banyak memuat artikel dari tugas akhir mahasiswa."
+   "note": "Banyak memuat artikel dari tugas akhir mahasiswa. Panduan di situsnya ditujukan untuk mahasiswa tugas akhir Undip; tanyakan ke redaksi apakah menerima penulis luar."
   },
   {
    "id": "jurnal-teknik-perkapalan-universitas-hang-tuah-e-jurnal",
@@ -15895,8 +15957,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta_status": "Tidak ditemukan di portal SINTA, 2026-12-24",
+   "index": "Belum ada di portal SINTA",
    "publisher": "Universitas Hang Tuah Surabaya",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -15950,12 +16012,12 @@
    "id": "jurnal-teknologi-maritim-ppns",
    "name": "Jurnal Teknologi Maritim (PPNS)",
    "group": "G",
-   "tier": "S?",
+   "tier": "S56",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S5",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 5 (berlaku s.d. 2028)",
    "publisher": "Politeknik Perkapalan Negeri Surabaya",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16006,7 +16068,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210190701",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "17529"
   },
   {
    "id": "jurnal-teknologi-perikanan-dan-kelautan-ipb",
@@ -16016,8 +16080,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2026)",
    "publisher": "IPB University",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16056,12 +16120,15 @@
    "review_status": "Estimasi",
    "url": "https://journal.ipb.ac.id/index.php/jtpk",
    "issn": [
-    "2549-3841"
+    "2549-3841",
+    "2087-4871"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210226075",
    "sources": "journal.ipb.ac.id/index.php/jtpk/ArticleProcessingCharge",
-   "note": "Cocok untuk desain & stabilitas kapal perikanan."
+   "note": "Cocok untuk desain & stabilitas kapal perikanan.",
+   "sinta_until": 2026,
+   "sinta_id": "123"
   },
   {
    "id": "kapal-jurnal-ilmu-pengetahuan-dan-teknologi-kelautan",
@@ -16071,8 +16138,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Terverifikasi (pengumuman jurnal)",
-   "index": "SINTA 2, DOAJ",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2029), DOAJ",
    "publisher": "Departemen Teknik Perkapalan, Universitas Diponegoro",
    "country": "Indonesia",
    "lang": "Inggris/Indonesia",
@@ -16133,18 +16200,20 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S2737423788",
    "sources": "https://ejournal.undip.ac.id/index.php/kapal/about/editorialPolicies",
-   "note": "Pilihan SINTA kuat untuk perkapalan: S2, terbit Feb/Jun/Okt."
+   "note": "Pilihan SINTA kuat untuk perkapalan: S2, terbit Feb/Jun/Okt.",
+   "sinta_until": 2029,
+   "sinta_id": "3860"
   },
   {
    "id": "marine-fisheries-journal-of-marine-fisheries-technology-and",
    "name": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
    "group": "G",
-   "tier": "S12",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2027)",
    "publisher": "IPB University",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16178,12 +16247,15 @@
    "review_status": "Estimasi",
    "url": "https://journal.ipb.ac.id/index.php/jpsp",
    "issn": [
-    "2541-1659"
+    "2541-1659",
+    "2087-4235"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S2764779562",
    "sources": "journal.ipb.ac.id/jpsp/charge",
-   "note": "Kapal ikan & alat tangkap."
+   "note": "Kapal ikan & alat tangkap.",
+   "sinta_until": 2027,
+   "sinta_id": "810"
   },
   {
    "id": "maritime-park-journal-of-maritime-technology-and-society",
@@ -16193,8 +16265,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S3",
-   "sinta_status": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-   "index": "SINTA 3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2027)",
    "publisher": "Departemen Teknik Kelautan, Universitas Hasanuddin",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -16246,7 +16318,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4387279155",
    "sources": "journal.unhas.ac.id/index.php/maritimepark/author-fees; pencarian SINTA",
-   "note": "Berbahasa Inggris; terbit Februari, Juni, Oktober."
+   "note": "Berbahasa Inggris; terbit Februari, Juni, Oktober.",
+   "sinta_until": 2027,
+   "sinta_id": "13894"
   },
   {
    "id": "ocean-engineering-jurnal-ilmu-teknik-dan-teknologi-maritim",
@@ -16256,8 +16330,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S5",
-   "sinta_status": "Terverifikasi (S5: Vol 2 No 2 2023 s.d. Vol 7 No 1 2028)",
-   "index": "SINTA 5",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 5 (berlaku s.d. 2028)",
    "publisher": "Universitas Maritim AMNI Semarang",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16277,10 +16351,10 @@
    ],
    "maritime": true,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Rp500.000 biaya publikasi; submit gratis",
+   "fee_amount": 500000,
+   "fee_currency": "IDR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "1-3 minggu",
    "accept_months": [
@@ -16299,8 +16373,11 @@
    ],
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4387286097",
-   "sources": null,
-   "note": "Terbit triwulanan (Mar/Jun/Sep/Des)."
+   "sources": "https://journal.unimar-amni.ac.id/index.php/ocean/AuthorFees",
+   "note": "Terbit triwulanan (Mar/Jun/Sep/Des).",
+   "sinta_until": 2028,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "16283"
   },
   {
    "id": "saintara-jurnal-ilmiah-ilmu-ilmu-maritim",
@@ -16310,8 +16387,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S4",
-   "sinta_status": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-   "index": "SINTA 4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2026)",
    "publisher": "Akademi Maritim Nusantara Cilacap",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -16357,7 +16434,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210182106",
    "sources": null,
-   "note": "Fokus kepelautan (nautika & teknika); relevan untuk permesinan & operasi kapal."
+   "note": "Fokus kepelautan (nautika & teknika); relevan untuk permesinan & operasi kapal.",
+   "sinta_until": 2026,
+   "sinta_id": "8635"
   },
   {
    "id": "warta-penelitian-perhubungan",
@@ -16367,8 +16446,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2027)",
    "publisher": "Kementerian Perhubungan",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -16412,7 +16491,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210169177",
    "sources": null,
-   "note": "Link perlu dicek."
+   "note": "Link perlu dicek.",
+   "sinta_until": 2027,
+   "sinta_id": "3477"
   },
   {
    "id": "wave-jurnal-ilmiah-teknologi-maritim",
@@ -16422,8 +16503,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S4",
-   "sinta_status": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-   "index": "SINTA 4",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 4 (berlaku s.d. 2026)",
    "publisher": "BRIN Publishing",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16481,18 +16562,20 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210193051",
    "sources": "ejournal.brin.go.id/jurnalwave/editorialpolicies",
-   "note": "Terbit 2x/tahun (Juni & Desember); batas naskah 31 Mei & 30 Nov."
+   "note": "Terbit 2x/tahun (Juni & Desember); batas naskah 31 Mei & 30 Nov.",
+   "sinta_until": 2026,
+   "sinta_id": "6264"
   },
   {
    "id": "zona-laut-journal-of-ocean-science-and-technology-innovation",
    "name": "Zona Laut: Journal of Ocean Science and Technology Innovation",
    "group": "G",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2028)",
    "publisher": "Departemen Teknik Kelautan, Universitas Hasanuddin",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -16550,18 +16633,20 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": null,
    "sources": "journal.unhas.ac.id/index.php/zonalaut/Information",
-   "note": "Terbit Maret/Juli/November; wajib bahasa Inggris mulai November 2026."
+   "note": "Terbit Maret/Juli/November; wajib bahasa Inggris mulai November 2026.",
+   "sinta_until": 2028,
+   "sinta_id": "10705"
   },
   {
    "id": "iptek-the-journal-of-engineering-its",
    "name": "IPTEK The Journal of Engineering (ITS)",
    "group": "H",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2028)",
    "publisher": "ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -16610,12 +16695,15 @@
    "review_status": "Estimasi",
    "url": "https://journal.its.ac.id/index.php/joe",
    "issn": [
-    "2337-8557"
+    "2337-8557",
+    "2807-5064"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210200961",
    "sources": "journal.its.ac.id/index.php/joe/about/submissions",
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "9356"
   },
   {
    "id": "jmes-the-international-journal-of-mechanical-engineering-and",
@@ -16625,8 +16713,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S3",
-   "sinta_status": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-   "index": "SINTA 3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2027)",
    "publisher": "Teknik Mesin ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -16676,18 +16764,20 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210209549",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2027,
+   "sinta_id": "8352"
   },
   {
    "id": "jurnal-nasional-aplikasi-mekatronika-otomasi-dan-robot-indus",
    "name": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
    "group": "H",
-   "tier": "S?",
+   "tier": "S56",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S5",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 5 (berlaku s.d. 2024)",
    "publisher": "ITS",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -16720,12 +16810,15 @@
    "review_status": "Estimasi",
    "url": "https://journal.its.ac.id/index.php/amori",
    "issn": [
-    "2721-3560"
+    "2721-3560",
+    "2655-2337"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210219526",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2024,
+   "sinta_id": "9884"
   },
   {
    "id": "jurnal-polimesin",
@@ -16735,8 +16828,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2029)",
    "publisher": "Politeknik Negeri Lhokseumawe",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16757,10 +16850,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Rp1.800.000 setelah diterima",
+   "fee_amount": 1800000,
+   "fee_currency": "IDR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -16772,15 +16865,18 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://e-jurnal.pnl.ac.id/polimesin",
+   "url": "https://e-jurnal.pnl.ac.id/polimesin/about/submissions",
    "issn": [
     "1693-5462",
     "2549-1199"
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210238377",
-   "sources": null,
-   "note": null
+   "sources": "https://e-jurnal.pnl.ac.id/polimesin/about/submissions",
+   "note": "PERINGATAN (24 Des 2026): Beranda situs jurnal ini menampilkan iklan judi online saat dicek 24 Desember 2026. Halaman submission masih normal; hubungi redaksi lewat email sebelum login atau membayar.",
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "3959"
   },
   {
    "id": "jurnal-rekayasa-mesin-universitas-brawijaya",
@@ -16790,8 +16886,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2029)",
    "publisher": "Teknik Mesin UB",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -16842,18 +16938,20 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210179088",
    "sources": "rekayasamesin.ub.ac.id/index.php/rm/authorfees",
-   "note": null
+   "note": null,
+   "sinta_until": 2029,
+   "sinta_id": "1311"
   },
   {
    "id": "majalah-ilmiah-pengkajian-industri-brin",
    "name": "Majalah Ilmiah Pengkajian Industri (BRIN)",
    "group": "H",
-   "tier": "S?",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2025)",
    "publisher": "BRIN Publishing",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -16901,7 +16999,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210167616",
    "sources": null,
-   "note": "Link perlu dicek."
+   "note": "Link perlu dicek.",
+   "sinta_until": 2025,
+   "sinta_id": "1978"
   },
   {
    "id": "mekanika-majalah-ilmiah-mekanika",
@@ -16911,8 +17011,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Situs jurnal (SK 295/C/C3/KPT/2026)",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2029)",
    "publisher": "Universitas Sebelas Maret",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -16935,10 +17035,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Gratis (tanpa APC, menurut DOAJ)",
+   "fee_text": "Gratis untuk penulis (APC ditanggung Teknik Mesin UNS)",
    "fee_amount": 0,
    "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -16957,8 +17057,11 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210222474",
-   "sources": null,
-   "note": null
+   "sources": "https://jurnal.uns.ac.id/mekanika/about/editorialPolicies",
+   "note": null,
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "5810"
   },
   {
    "id": "rotasi-teknik-mesin-undip",
@@ -16968,8 +17071,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S3",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 3 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2025)",
    "publisher": "Teknik Mesin Undip",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -16990,10 +17093,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Submit gratis; biaya publikasi tidak tercantum",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "Gratis (tanpa APC untuk artikel yang diterima)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -17012,19 +17115,22 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210216039",
-   "sources": null,
-   "note": null
+   "sources": "https://ejournal.undip.ac.id/index.php/rotasi/about/editorialPolicies",
+   "note": null,
+   "sinta_until": 2025,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "3272"
   },
   {
    "id": "teknik-universitas-diponegoro",
    "name": "Teknik (Universitas Diponegoro)",
    "group": "H",
-   "tier": "S12",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2029)",
    "publisher": "Fakultas Teknik Undip",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -17079,7 +17185,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-12-21) - mohon cek",
    "openalex_id": "https://openalex.org/S4210198685",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2029,
+   "sinta_id": "71"
   },
   {
    "id": "buletin-ilmiah-sarjana-teknik-elektro-biste",
@@ -17089,8 +17197,8 @@
    "quartile": "Q4",
    "quartile_src": "SJR 2025 (Scimago)",
    "sinta": "S3",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "Scopus, SINTA 3 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2029), Scopus",
    "publisher": "Universitas Ahmad Dahlan",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17105,10 +17213,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Model \"Open Access & Author Pays\" dikonfirmasi di situs resmi - ADA biaya, tapi nominal pastinya tidak tercantum di halaman yang bisa diakses. Jangan asumsikan gratis.",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC USD 600; submit gratis",
+   "fee_amount": 600,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -17127,7 +17235,7 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210184426",
-   "sources": null,
+   "sources": "https://journal2.uad.ac.id/index.php/biste/charge",
    "note": null,
    "sjr_hist": [
     [
@@ -17135,18 +17243,21 @@
      "Q4",
      0.133
     ]
-   ]
+   ],
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "7791"
   },
   {
    "id": "elkha-jurnal-teknik-elektro",
    "name": "ELKHA: Jurnal Teknik Elektro",
    "group": "I",
-   "tier": "S?",
+   "tier": "S12",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S2",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2028)",
    "publisher": "Universitas Tanjungpura",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17177,11 +17288,16 @@
    ],
    "review_status": "Estimasi",
    "url": "https://jurnal.untan.ac.id/index.php/Elkha",
-   "issn": [],
-   "issn_status": null,
+   "issn": [
+    "1858-1463",
+    "2580-6807"
+   ],
+   "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "3706"
   },
   {
    "id": "emitter-international-journal-of-engineering-technology",
@@ -17191,8 +17307,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2025)",
    "publisher": "Politeknik Elektronika Negeri Surabaya",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17230,18 +17346,20 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210214221",
    "sources": null,
-   "note": "Situs memuat halaman \"Citedness Scopus\", tetapi jurnal ini tidak ada di data SJR 2025."
+   "note": "Situs memuat halaman \"Citedness Scopus\", tetapi jurnal ini tidak ada di data SJR 2025.",
+   "sinta_until": 2025,
+   "sinta_id": "1071"
   },
   {
    "id": "ijeis-indonesian-journal-of-electronics-and-instrumentation",
    "name": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
    "group": "I",
-   "tier": "S12",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2027)",
    "publisher": "Universitas Gadjah Mada",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17279,7 +17397,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210191014",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2027,
+   "sinta_id": "1078"
   },
   {
    "id": "jaree-journal-on-advanced-research-in-electrical-engineering",
@@ -17288,9 +17408,9 @@
    "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S4",
-   "sinta_status": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-   "index": "SINTA 4",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2026)",
    "publisher": "Teknik Elektro ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17322,23 +17442,26 @@
    "review_status": "Estimasi",
    "url": "https://jaree.its.ac.id/",
    "issn": [
-    "2579-6216"
+    "2579-6216",
+    "2580-0361"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210194627",
    "sources": "https://jaree.its.ac.id/jaree/about",
-   "note": "Link perlu dicek (tidak tercantum di portal journal.its.ac.id saat dicek)."
+   "note": "Link perlu dicek (tidak tercantum di portal journal.its.ac.id saat dicek).",
+   "sinta_until": 2026,
+   "sinta_id": "5611"
   },
   {
    "id": "jiteki-jurnal-ilmiah-teknik-elektro-komputer-dan-informatika",
    "name": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
    "group": "I",
-   "tier": "S12",
+   "tier": "S34",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2028)",
    "publisher": "Universitas Ahmad Dahlan",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17369,11 +17492,16 @@
    ],
    "review_status": "Estimasi",
    "url": "https://journal.uad.ac.id/index.php/JITEKI",
-   "issn": [],
-   "issn_status": null,
+   "issn": [
+    "2338-3070",
+    "2338-3062"
+   ],
+   "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "3473"
   },
   {
    "id": "jnteti-jurnal-nasional-teknik-elektro-dan-teknologi-informas",
@@ -17383,8 +17511,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2027)",
    "publisher": "Universitas Gadjah Mada",
    "country": "Indonesia",
    "lang": "Indonesia/Inggris",
@@ -17415,11 +17543,16 @@
    ],
    "review_status": "Estimasi",
    "url": "https://jurnal.ugm.ac.id/v3/JNTETI",
-   "issn": [],
-   "issn_status": null,
+   "issn": [
+    "2301-4156",
+    "2460-5719"
+   ],
+   "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": "jurnal.ugm.ac.id/v3/JNTETI/Authorguidelines#APC",
-   "note": null
+   "note": null,
+   "sinta_until": 2027,
+   "sinta_id": "831"
   },
   {
    "id": "jtiik-jurnal-teknologi-informasi-dan-ilmu-komputer",
@@ -17429,8 +17562,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (SK 2/C/C3/KPT/2026; level perlu cek)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2028)",
    "publisher": "Universitas Brawijaya",
    "country": "Indonesia",
    "lang": "Indonesia",
@@ -17461,11 +17594,16 @@
    ],
    "review_status": "Estimasi",
    "url": "https://jtiik.ub.ac.id/",
-   "issn": [],
-   "issn_status": null,
+   "issn": [
+    "2355-7699",
+    "2528-6579"
+   ],
+   "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": "jtiik.ub.ac.id/index.php/jtiik/Biaya-publikasi",
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "1093"
   },
   {
    "id": "juti-jurnal-ilmiah-teknologi-informasi",
@@ -17475,8 +17613,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S3",
-   "sinta_status": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-   "index": "SINTA 3",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 3 (berlaku s.d. 2029)",
    "publisher": "Teknik Informatika ITS",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17508,12 +17646,15 @@
    "review_status": "Estimasi",
    "url": "https://juti.if.its.ac.id/",
    "issn": [
-    "1412-6389"
+    "1412-6389",
+    "2406-8535"
    ],
-   "issn_status": "Situs jurnal / DOAJ",
+   "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210190126",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2029,
+   "sinta_id": "15363"
   },
   {
    "id": "jurnal-elektronika-dan-telekomunikasi-jet",
@@ -17522,9 +17663,9 @@
    "tier": "S12",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S1",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 1 (berlaku s.d. 2029)",
    "publisher": "BRIN",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17539,7 +17680,7 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC IDR 1.500.000 (menurut DOAJ)",
+   "fee_text": "APC Rp1.500.000 (penulis Indonesia) / USD 100 (internasional); ada diskon untuk syarat tertentu",
    "fee_amount": 1500000,
    "fee_currency": "IDR",
    "fee_status": "Terverifikasi (situs jurnal)",
@@ -17561,8 +17702,11 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-12) - mohon cek",
    "openalex_id": "https://openalex.org/S4210212760",
-   "sources": null,
-   "note": "Link perlu dicek (migrasi portal BRIN)."
+   "sources": "https://jurnalet.brin.go.id/jet/apc",
+   "note": "Link perlu dicek (migrasi portal BRIN).",
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "931"
   },
   {
    "id": "jurnal-infotel",
@@ -17571,9 +17715,9 @@
    "tier": "S12",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta": "S1",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 1 (berlaku s.d. 2029)",
    "publisher": "Institut Teknologi Telkom Purwokerto",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17611,7 +17755,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-12) - mohon cek",
    "openalex_id": "https://openalex.org/S4210188896",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2029,
+   "sinta_id": "1170"
   },
   {
    "id": "jurnal-nasional-teknik-elektro-jnte",
@@ -17620,9 +17766,9 @@
    "tier": "S12",
    "quartile": "Q4",
    "quartile_src": "SJR 2025 (Scimago)",
-   "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "Scopus, SINTA 2 (perlu konfirmasi)",
+   "sinta": "S1",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 1 (berlaku s.d. 2029), Scopus",
    "publisher": "Universitas Andalas",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17667,7 +17813,9 @@
      "Q4",
      0.165
     ]
-   ]
+   ],
+   "sinta_until": 2029,
+   "sinta_id": "4034"
   },
   {
    "id": "jurnal-resti-rekayasa-sistem-dan-teknologi-informasi",
@@ -17677,8 +17825,8 @@
    "quartile": "Q3",
    "quartile_src": "SJR 2025 (Scimago)",
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "Scopus, SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2026), Scopus",
    "publisher": "Ikatan Ahli Informatika Indonesia",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17693,10 +17841,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "APC USD 200 (menurut DOAJ); ada kebijakan keringanan",
-   "fee_amount": 200,
-   "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+   "fee_text": "APC Rp8.500.000 (penulis Indonesia) / USD 500 (penulis pertama asing), untuk naskah yang disubmit sejak 1 Agustus 2026. Halaman ke-13 dan seterusnya USD 50 per halaman; anggota IAII diskon 10%",
+   "fee_amount": 8500000,
+   "fee_currency": "IDR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-6 minggu",
    "accept_months": [
@@ -17714,7 +17862,7 @@
    ],
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210183703",
-   "sources": null,
+   "sources": "https://jurnal.iaii.or.id/index.php/RESTI/authorfee",
    "note": null,
    "sjr_hist": [
     [
@@ -17722,7 +17870,10 @@
      "Q3",
      0.221
     ]
-   ]
+   ],
+   "sinta_until": 2026,
+   "fee_checked": "2026-12-24",
+   "sinta_id": "3999"
   },
   {
    "id": "jurnal-rekayasa-elektrika",
@@ -17732,8 +17883,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2029)",
    "publisher": "Universitas Syiah Kuala",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17771,18 +17922,20 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-12) - mohon cek",
    "openalex_id": "https://openalex.org/S4210178035",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2029,
+   "sinta_id": "901"
   },
   {
    "id": "jurnal-sistem-komputer-jsiskom",
-   "name": "Jurnal Sistem Komputer (JSiskom)",
+   "name": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
    "group": "I",
    "tier": "S12",
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA 2 (perlu konfirmasi)",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2024)",
    "publisher": "Universitas Diponegoro",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17812,12 +17965,16 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://jsiskom.undip.ac.id/",
-   "issn": [],
-   "issn_status": null,
+   "url": "https://jtsiskom.undip.ac.id/index.php/jtsiskom",
+   "issn": [
+    "2338-0403"
+   ],
+   "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": null,
-   "note": null
+   "note": "Situsnya hampir kosong saat dicek 24 Desember 2026. Hubungi redaksi sebelum submit.",
+   "sinta_until": 2024,
+   "sinta_id": "1190"
   },
   {
    "id": "jurnal-teknik-elektro-universitas-negeri-semarang",
@@ -17827,8 +17984,8 @@
    "quartile": null,
    "quartile_src": null,
    "sinta": "S2",
-   "sinta_status": "Situs jurnal (SK 10/C/C3/DT.05.00/2025, berlaku 2024-2028)",
-   "index": "SINTA 2",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2028)",
    "publisher": "UNNES",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17866,7 +18023,9 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4387291634",
    "sources": "https://journal.unnes.ac.id/journals/jte/announcement/view/34",
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "545"
   },
   {
    "id": "kinetik-game-technology-information-system-computer-network",
@@ -17875,9 +18034,9 @@
    "tier": "S12",
    "quartile": null,
    "quartile_src": null,
-   "sinta": "S1",
-   "sinta_status": "Situs jurnal (logo SINTA 1)",
-   "index": "SINTA 1 (logo di situs jurnal)",
+   "sinta": "S2",
+   "sinta_status": "Portal SINTA, 2026-12-24",
+   "index": "SINTA 2 (berlaku s.d. 2028)",
    "publisher": "Universitas Muhammadiyah Malang",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -17915,7 +18074,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-12) - mohon cek",
    "openalex_id": "https://openalex.org/S4210206379",
    "sources": null,
-   "note": null
+   "note": null,
+   "sinta_until": 2028,
+   "sinta_id": "1197"
   }
  ],
  "changelog": [
@@ -23693,7 +23854,2209 @@
      "source": "edit manual"
     }
    ]
+  },
+  {
+   "seq": 19,
+   "version": "2026.12.24",
+   "date": "2026-12-24",
+   "summary": "Semua level SINTA dan masa berlakunya disamakan dengan portal SINTA resmi. Biaya 40 jurnal dibaca ulang di situs jurnalnya; 27 yang keliru atau kosong diperbaiki.",
+   "items": [
+    {
+     "type": "changed",
+     "journal": "International Journal of Naval Architecture and Ocean Engineering (IJNAOE)",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Naval Architecture and Ocean Engineering (IJNAOE)",
+     "field": "Biaya",
+     "old": "APC USD 1.400 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC USD 1.400 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Ocean Engineering and Science",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Ocean Engineering and Science",
+     "field": "Biaya",
+     "old": "APC USD 1.800 (menurut DOAJ)",
+     "new": "APC USD 1.800 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Ocean Technology",
+     "field": "Catatan",
+     "old": "-",
+     "new": "PERINGATAN (24 Des 2026): Situs thejot.net tidak bisa dibuka (404) saat dicek 24 Desember 2026."
+    },
+    {
+     "type": "changed",
+     "journal": "Maritime Transport Research",
+     "field": "Nominal biaya",
+     "old": "2370",
+     "new": "2300"
+    },
+    {
+     "type": "changed",
+     "journal": "Maritime Transport Research",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Maritime Transport Research",
+     "field": "Biaya",
+     "old": "APC USD 2.370 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC USD 2.300 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Systems Engineering",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Systems Engineering",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Systems Engineering",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Systems Engineering",
+     "field": "Biaya",
+     "old": "Belum terverifikasi - cek situs",
+     "new": "Gratis (jalur langganan); open access opsional USD 295"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Systems Engineering",
+     "field": "OA opsional (USD)",
+     "old": "-",
+     "new": "295"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Systems Engineering",
+     "field": "Link",
+     "old": "http://www.techno-press.org/?journal=ose",
+     "new": "https://www.techno-press.com/journals/ose"
+    },
+    {
+     "type": "changed",
+     "journal": "CFD Letters",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "3000"
+    },
+    {
+     "type": "changed",
+     "journal": "CFD Letters",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "MYR"
+    },
+    {
+     "type": "changed",
+     "journal": "CFD Letters",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "CFD Letters",
+     "field": "Biaya",
+     "old": "APC berlaku (MYR/USD; cek situs)",
+     "new": "APC RM3.000 (sekitar USD 700) setelah diterima"
+    },
+    {
+     "type": "changed",
+     "journal": "CFD Letters",
+     "field": "Catatan",
+     "old": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus.",
+     "new": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus. Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal."
+    },
+    {
+     "type": "changed",
+     "journal": "Fluids",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Fluids",
+     "field": "Biaya",
+     "old": "APC CHF 1.800 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC CHF 1.800 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "3000"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "MYR"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+     "field": "Biaya",
+     "old": "APC berlaku (cek situs)",
+     "new": "APC RM3.000 (sekitar USD 700) setelah diterima"
+    },
+    {
+     "type": "changed",
+     "journal": "WSEAS Transactions on Fluid Mechanics",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "630"
+    },
+    {
+     "type": "changed",
+     "journal": "WSEAS Transactions on Fluid Mechanics",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "EUR"
+    },
+    {
+     "type": "changed",
+     "journal": "WSEAS Transactions on Fluid Mechanics",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "WSEAS Transactions on Fluid Mechanics",
+     "field": "Biaya",
+     "old": "APC berlaku (cek situs)",
+     "new": "APC EUR 630 (artikel panjang) / EUR 320 (artikel pendek); lebih dari 10 halaman EUR 60 per halaman"
+    },
+    {
+     "type": "changed",
+     "journal": "Latin American Journal of Solids and Structures",
+     "field": "Nominal biaya",
+     "old": "1200",
+     "new": "600"
+    },
+    {
+     "type": "changed",
+     "journal": "Latin American Journal of Solids and Structures",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-11-09)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Latin American Journal of Solids and Structures",
+     "field": "Biaya",
+     "old": "APC EUR 1.200 (menurut DOAJ)",
+     "new": "APC EUR 600 (jalur biasa) / EUR 1.200 (fast track); submit gratis"
+    },
+    {
+     "type": "changed",
+     "journal": "Applied Sciences",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Applied Sciences",
+     "field": "Biaya",
+     "old": "APC CHF 2.400 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC CHF 2.400 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Drones",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Drones",
+     "field": "Biaya",
+     "old": "APC CHF 2.600 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC CHF 2.600 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Electronics",
+     "field": "Status data biaya",
+     "old": "Indikatif (OpenAlex, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Electronics",
+     "field": "Biaya",
+     "old": "APC CHF 2.400 (indikatif. OpenAlex)",
+     "new": "APC CHF 2.400 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Sensors",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Sensors",
+     "field": "Biaya",
+     "old": "APC CHF 2.600 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC CHF 2.600 (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Automotive and Mechanical Engineering",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Automotive and Mechanical Engineering",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Automotive and Mechanical Engineering",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Automotive and Mechanical Engineering",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "Gratis (tanpa biaya submit maupun pemrosesan)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Engineering (IJE) Transactions A/B/C",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Engineering (IJE) Transactions A/B/C",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Engineering (IJE) Transactions A/B/C",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Engineering (IJE) Transactions A/B/C",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "Gratis sampai 6 halaman; lebih dari itu USD 50 per halaman (penulis internasional)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Integrated Engineering",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "140"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Integrated Engineering",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Integrated Engineering",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Integrated Engineering",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "APC USD 140 (penulis internasional) / MYR 500 (Malaysia) untuk edisi reguler; edisi khusus USD 395"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Integrated Engineering",
+     "field": "Link",
+     "old": "https://penerbit.uthm.edu.my/ojs/index.php/ijie",
+     "new": "https://journal.uthm.edu.my/index.php/ijie"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Mechanical Engineering and Sciences",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Mechanical Engineering and Sciences",
+     "field": "Biaya",
+     "old": "Gratis (tanpa APC, menurut DOAJ)",
+     "new": "Gratis (platinum open access, dibiayai UMPSA)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi (UTM)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "1000"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi (UTM)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "MYR"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi (UTM)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi (UTM)",
+     "field": "Biaya",
+     "old": "APC berlaku (cek situs)",
+     "new": "APC MYR 1.000 untuk naskah yang disubmit mulai 1 Januari 2027 (naik dari tarif lama)"
+    },
+    {
+     "type": "changed",
+     "journal": "Nase More (Our Sea)",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Nase More (Our Sea)",
+     "field": "Biaya",
+     "old": "Gratis (tanpa APC, menurut DOAJ)",
+     "new": "Gratis (jurnal tidak memungut biaya publikasi)"
+    },
+    {
+     "type": "changed",
+     "journal": "Nase More (Our Sea)",
+     "field": "Link",
+     "old": "https://hrcak.srce.hr/nase-more",
+     "new": "https://www.nasemore.com/"
+    },
+    {
+     "type": "changed",
+     "journal": "Pertanika Journal of Science & Technology",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "450"
+    },
+    {
+     "type": "changed",
+     "journal": "Pertanika Journal of Science & Technology",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Pertanika Journal of Science & Technology",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Pertanika Journal of Science & Technology",
+     "field": "Biaya",
+     "old": "APC berlaku (cek situs)",
+     "new": "USD 450 (penulis korespondensi di luar Malaysia) / RM1.800 (di Malaysia), setelah diterima"
+    },
+    {
+     "type": "changed",
+     "journal": "Strojniski vestnik - Journal of Mechanical Engineering",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "650"
+    },
+    {
+     "type": "changed",
+     "journal": "Strojniski vestnik - Journal of Mechanical Engineering",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "EUR"
+    },
+    {
+     "type": "changed",
+     "journal": "Strojniski vestnik - Journal of Mechanical Engineering",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Strojniski vestnik - Journal of Mechanical Engineering",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "EUR 650 sampai 10 halaman, EUR 50 per halaman tambahan (belum termasuk pajak)"
+    },
+    {
+     "type": "changed",
+     "journal": "Tehnicki vjesnik - Technical Gazette",
+     "field": "Nominal biaya",
+     "old": "400",
+     "new": "500"
+    },
+    {
+     "type": "changed",
+     "journal": "Tehnicki vjesnik - Technical Gazette",
+     "field": "Status data biaya",
+     "old": "Indikatif (OpenAlex, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Tehnicki vjesnik - Technical Gazette",
+     "field": "Biaya",
+     "old": "APC EUR 400 (indikatif. OpenAlex)",
+     "new": "EUR 500 sampai 8 halaman, EUR 80 per halaman tambahan, belum termasuk PPN 25% (8 halaman = EUR 625)"
+    },
+    {
+     "type": "changed",
+     "journal": "Tehnicki vjesnik - Technical Gazette",
+     "field": "Link",
+     "old": "https://tehnicki-vjesnik.com/",
+     "new": "https://www.tehnicki-vjesnik.com/"
+    },
+    {
+     "type": "changed",
+     "journal": "TransNav - Int. J. on Marine Navigation and Safety of Sea Transportation",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "TransNav - Int. J. on Marine Navigation and Safety of Sea Transportation",
+     "field": "Biaya",
+     "old": "APC EUR 500 (menurut DOAJ)",
+     "new": "APC EUR 500"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions of FAMENA",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "350"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions of FAMENA",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "EUR"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions of FAMENA",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions of FAMENA",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "APC EUR 350 sampai 12 halaman; EUR 35 per tambahan 2 halaman"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions on Maritime Science (ToMS)",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "Situsnya punya halaman Article Processing Charge, tetapi nominalnya tidak terbaca"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions on Maritime Science (ToMS)",
+     "field": "Catatan",
+     "old": "PERINGATAN: domain toms.com.hr menampilkan konten spam judi saat dicek (7 Okt 2026). Akses via Hrcak.",
+     "new": "Situs normal saat dicek 24 Desember 2026."
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions on Maritime Science (ToMS)",
+     "field": "Link",
+     "old": "https://hrcak.srce.hr/toms",
+     "new": "https://www.toms.com.hr/"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "475"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+     "field": "Biaya",
+     "old": "APC berlaku (pola IAES; cek)",
+     "new": "APC USD 475 setelah diterima; penulis tunggal kena dua kali lipat (USD 950)"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Robotics and Automation (IJRA)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "395"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Robotics and Automation (IJRA)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Robotics and Automation (IJRA)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "IAES International Journal of Robotics and Automation (IJRA)",
+     "field": "Biaya",
+     "old": "APC berlaku (pola IAES; cek)",
+     "new": "APC USD 395 untuk 8 halaman pertama; halaman berikutnya kena biaya tambahan"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Science and Technology (IJoST)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "1000"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Science and Technology (IJoST)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Science and Technology (IJoST)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Science and Technology (IJoST)",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "APC USD 1.000 untuk artikel yang terbit mulai Januari 2027 (terbitan 2026: USD 500)"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Science and Technology (IJoST)",
+     "field": "Link",
+     "old": "https://ejournal.upi.edu/index.php/ijost",
+     "new": "https://ijost.upi.edu/"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Power Electronics and Drive Systems (IJPEDS)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "395"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Power Electronics and Drive Systems (IJPEDS)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Power Electronics and Drive Systems (IJPEDS)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Power Electronics and Drive Systems (IJPEDS)",
+     "field": "Biaya",
+     "old": "APC berlaku (pola IAES; cek)",
+     "new": "APC USD 395 setelah diterima; penulis tunggal kena dua kali lipat"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "555"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT)",
+     "field": "Biaya",
+     "old": "APC berlaku (cek situs)",
+     "new": "APC USD 555 per artikel"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "350"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Biaya",
+     "old": "Berbayar, nominal belum pasti: DOAJ mencatat Rp6.000, kemungkinan salah ketik",
+     "new": "APC USD 350 setelah diterima"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Indeksasi",
+     "old": "Scopus (cek status), DOAJ",
+     "new": "Scopus, SINTA 1, DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Penerbit",
+     "old": "Universitas Muhammadiyah Yogyakarta",
+     "new": "Universitas Muhammadiyah Magelang"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S1"
+    },
+    {
+     "type": "changed",
+     "journal": "Mechanical Engineering for Society and Industry (MESI)",
+     "field": "Link",
+     "old": "https://journal.umy.ac.id/index.php/mesi",
+     "new": "https://journal.unimma.ac.id/index.php/mesi"
+    },
+    {
+     "type": "changed",
+     "journal": "ALBACORE: Jurnal Penelitian Perikanan Laut",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 4 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "ALBACORE: Jurnal Penelitian Perikanan Laut",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S4"
+    },
+    {
+     "type": "changed",
+     "journal": "ALBACORE: Jurnal Penelitian Perikanan Laut",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "ALBACORE: Jurnal Penelitian Perikanan Laut",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal for Technology and Science",
+     "field": "Status data biaya",
+     "old": "Indikasi (tidak ada biaya tercantum)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal for Technology and Science",
+     "field": "Biaya",
+     "old": "Tidak ada biaya tercantum di halaman submission",
+     "new": "Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal for Technology and Science",
+     "field": "Indeksasi",
+     "old": "SINTA 2",
+     "new": "SINTA 2 (berlaku s.d. 2024)"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal for Technology and Science",
+     "field": "ISSN",
+     "old": "2088-2033",
+     "new": "2088-2033, 0853-4098"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal for Technology and Science",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2024"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal for Technology and Science",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S12"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Maritime Technology (ISMATECH)",
+     "field": "Indeksasi",
+     "old": "SINTA 3",
+     "new": "SINTA 3 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "Indonesian Journal of Maritime Technology (ISMATECH)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Marine Engineering Innovation and Research (IJMEIR)",
+     "field": "Indeksasi",
+     "old": "SINTA 2",
+     "new": "SINTA 2 (berlaku s.d. 2026)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Marine Engineering Innovation and Research (IJMEIR)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Naval Architecture and Marine Technology (IJNAMeT)",
+     "field": "Indeksasi",
+     "old": "Baru; indeksasi belum terverifikasi",
+     "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Offshore and Coastal Engineering (IJOCE)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 4 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Offshore and Coastal Engineering (IJOCE)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S4"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Offshore and Coastal Engineering (IJOCE)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "International Journal of Offshore and Coastal Engineering (IJOCE)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Earth and Marine Technology (JEMT)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 4 (berlaku s.d. 2030)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Earth and Marine Technology (JEMT)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S4"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Earth and Marine Technology (JEMT)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2030"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Earth and Marine Technology (JEMT)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Marine-Earth Science and Technology (JMEST)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 4 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Marine-Earth Science and Technology (JMEST)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S4"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Marine-Earth Science and Technology (JMEST)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Marine-Earth Science and Technology (JMEST)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Ilmu dan Teknologi Kelautan Tropis",
+     "field": "Indeksasi",
+     "old": "Scopus, SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2030), Scopus"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Ilmu dan Teknologi Kelautan Tropis",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2030"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Inovtek Polbeng",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 5 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Inovtek Polbeng",
+     "field": "ISSN",
+     "old": "-",
+     "new": "2088-6225, 2580-2798"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Inovtek Polbeng",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S5"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Inovtek Polbeng",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Inovtek Polbeng",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S56"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim (Politeknik Negeri Samarinda)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
+     "field": "Indeksasi",
+     "old": "SINTA 4",
+     "new": "SINTA 4 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
+     "field": "Catatan",
+     "old": "Fokus pelayaran; relevan untuk permesinan & sistem kapal.",
+     "new": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
+     "field": "Link",
+     "old": "https://journal.poltekpelaceh.ac.id/index.php/jumama",
+     "new": "https://sinta.kemdiktisaintek.go.id/journals/profile/17675"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Midship",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Penelitian Transportasi Laut",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Penelitian Transportasi Laut",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Penelitian Transportasi Laut",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Penelitian Transportasi Laut",
+     "field": "Tingkat",
+     "old": "S12",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "Gratis (tanpa biaya pemrosesan dan publikasi)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
+     "field": "Indeksasi",
+     "old": "SINTA 4",
+     "new": "SINTA 4 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Biaya",
+     "old": "Kemungkinan ADA biaya publikasi - situs mencantumkan menu \"Article Processing Charge\", tapi nominal belum berhasil diakses. Jangan asumsikan gratis.",
+     "new": "Gratis (submit, proses, dan publikasi)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Catatan",
+     "old": "-",
+     "new": "Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Sains Teknologi Transportasi Maritim (AKMI Suaka Bahari Cirebon)",
+     "field": "Indeksasi",
+     "old": "SINTA 2",
+     "new": "SINTA 2 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Sains Teknologi Transportasi Maritim (AKMI Suaka Bahari Cirebon)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik ITS",
+     "field": "Indeksasi",
+     "old": "SINTA 5",
+     "new": "SINTA 4 (berlaku s.d. 2026)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik ITS",
+     "field": "SINTA",
+     "old": "S5",
+     "new": "S4"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik ITS",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik ITS",
+     "field": "Tingkat",
+     "old": "S56",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Perkapalan (Undip)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Perkapalan (Undip)",
+     "field": "Catatan",
+     "old": "Banyak memuat artikel dari tugas akhir mahasiswa.",
+     "new": "Banyak memuat artikel dari tugas akhir mahasiswa. Panduan di situsnya ditujukan untuk mahasiswa tugas akhir Undip; tanyakan ke redaksi apakah menerima penulis luar."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Perkapalan Universitas Hang Tuah (e-jurnal)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Maritim (PPNS)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 5 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Maritim (PPNS)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S5"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Maritim (PPNS)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Maritim (PPNS)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S56"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Perikanan dan Kelautan (IPB)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2026)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Perikanan dan Kelautan (IPB)",
+     "field": "ISSN",
+     "old": "2549-3841",
+     "new": "2549-3841, 2087-4871"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi Perikanan dan Kelautan (IPB)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "Kapal: Jurnal Ilmu Pengetahuan dan Teknologi Kelautan",
+     "field": "Indeksasi",
+     "old": "SINTA 2, DOAJ",
+     "new": "SINTA 2 (berlaku s.d. 2029), DOAJ"
+    },
+    {
+     "type": "changed",
+     "journal": "Kapal: Jurnal Ilmu Pengetahuan dan Teknologi Kelautan",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
+     "field": "ISSN",
+     "old": "2541-1659",
+     "new": "2541-1659, 2087-4235"
+    },
+    {
+     "type": "changed",
+     "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
+     "field": "Tingkat",
+     "old": "S12",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Maritime Park: Journal of Maritime Technology and Society",
+     "field": "Indeksasi",
+     "old": "SINTA 3",
+     "new": "SINTA 3 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "Maritime Park: Journal of Maritime Technology and Society",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "500000"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "IDR"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "Rp500.000 biaya publikasi; submit gratis"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
+     "field": "Indeksasi",
+     "old": "SINTA 5",
+     "new": "SINTA 5 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Saintara: Jurnal Ilmiah Ilmu-Ilmu Maritim",
+     "field": "Indeksasi",
+     "old": "SINTA 4",
+     "new": "SINTA 4 (berlaku s.d. 2026)"
+    },
+    {
+     "type": "changed",
+     "journal": "Saintara: Jurnal Ilmiah Ilmu-Ilmu Maritim",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "Warta Penelitian Perhubungan",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "Warta Penelitian Perhubungan",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "Wave: Jurnal Ilmiah Teknologi Maritim",
+     "field": "Indeksasi",
+     "old": "SINTA 4",
+     "new": "SINTA 4 (berlaku s.d. 2026)"
+    },
+    {
+     "type": "changed",
+     "journal": "Wave: Jurnal Ilmiah Teknologi Maritim",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "Zona Laut: Journal of Ocean Science and Technology Innovation",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 3 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Zona Laut: Journal of Ocean Science and Technology Innovation",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "Zona Laut: Journal of Ocean Science and Technology Innovation",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Zona Laut: Journal of Ocean Science and Technology Innovation",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal of Engineering (ITS)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 3 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal of Engineering (ITS)",
+     "field": "ISSN",
+     "old": "2337-8557",
+     "new": "2337-8557, 2807-5064"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal of Engineering (ITS)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal of Engineering (ITS)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "IPTEK The Journal of Engineering (ITS)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "JMES - The International Journal of Mechanical Engineering and Sciences (ITS)",
+     "field": "Indeksasi",
+     "old": "SINTA 3",
+     "new": "SINTA 3 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "JMES - The International Journal of Mechanical Engineering and Sciences (ITS)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 5 (berlaku s.d. 2024)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
+     "field": "ISSN",
+     "old": "2721-3560",
+     "new": "2721-3560, 2655-2337"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S5"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2024"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S56"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "1800000"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "IDR"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "Rp1.800.000 setelah diterima"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Catatan",
+     "old": "-",
+     "new": "PERINGATAN (24 Des 2026): Beranda situs jurnal ini menampilkan iklan judi online saat dicek 24 Desember 2026. Halaman submission masih normal; hubungi redaksi lewat email sebelum login atau membayar."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Polimesin",
+     "field": "Link",
+     "old": "https://e-jurnal.pnl.ac.id/polimesin",
+     "new": "https://e-jurnal.pnl.ac.id/polimesin/about/submissions"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Rekayasa Mesin (Universitas Brawijaya)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Rekayasa Mesin (Universitas Brawijaya)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Majalah Ilmiah Pengkajian Industri (BRIN)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 3 (berlaku s.d. 2025)"
+    },
+    {
+     "type": "changed",
+     "journal": "Majalah Ilmiah Pengkajian Industri (BRIN)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "Majalah Ilmiah Pengkajian Industri (BRIN)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2025"
+    },
+    {
+     "type": "changed",
+     "journal": "Majalah Ilmiah Pengkajian Industri (BRIN)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Mekanika: Majalah Ilmiah Mekanika",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Mekanika: Majalah Ilmiah Mekanika",
+     "field": "Biaya",
+     "old": "Gratis (tanpa APC, menurut DOAJ)",
+     "new": "Gratis untuk penulis (APC ditanggung Teknik Mesin UNS)"
+    },
+    {
+     "type": "changed",
+     "journal": "Mekanika: Majalah Ilmiah Mekanika",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Mekanika: Majalah Ilmiah Mekanika",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Rotasi (Teknik Mesin Undip)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "0"
+    },
+    {
+     "type": "changed",
+     "journal": "Rotasi (Teknik Mesin Undip)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Rotasi (Teknik Mesin Undip)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Rotasi (Teknik Mesin Undip)",
+     "field": "Biaya",
+     "old": "Submit gratis; biaya publikasi tidak tercantum",
+     "new": "Gratis (tanpa APC untuk artikel yang diterima)"
+    },
+    {
+     "type": "changed",
+     "journal": "Rotasi (Teknik Mesin Undip)",
+     "field": "Indeksasi",
+     "old": "SINTA 3 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2025)"
+    },
+    {
+     "type": "changed",
+     "journal": "Rotasi (Teknik Mesin Undip)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2025"
+    },
+    {
+     "type": "changed",
+     "journal": "Teknik (Universitas Diponegoro)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Teknik (Universitas Diponegoro)",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "Teknik (Universitas Diponegoro)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Teknik (Universitas Diponegoro)",
+     "field": "Tingkat",
+     "old": "S12",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "600"
+    },
+    {
+     "type": "changed",
+     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "USD"
+    },
+    {
+     "type": "changed",
+     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
+     "field": "Biaya",
+     "old": "Model \"Open Access & Author Pays\" dikonfirmasi di situs resmi - ADA biaya, tapi nominal pastinya tidak tercantum di halaman yang bisa diakses. Jangan asumsikan gratis.",
+     "new": "APC USD 600; submit gratis"
+    },
+    {
+     "type": "changed",
+     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
+     "field": "Indeksasi",
+     "old": "Scopus, SINTA 3 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2029), Scopus"
+    },
+    {
+     "type": "changed",
+     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "ELKHA: Jurnal Teknik Elektro",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 2 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "ELKHA: Jurnal Teknik Elektro",
+     "field": "ISSN",
+     "old": "-",
+     "new": "1858-1463, 2580-6807"
+    },
+    {
+     "type": "changed",
+     "journal": "ELKHA: Jurnal Teknik Elektro",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S2"
+    },
+    {
+     "type": "changed",
+     "journal": "ELKHA: Jurnal Teknik Elektro",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "ELKHA: Jurnal Teknik Elektro",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S12"
+    },
+    {
+     "type": "changed",
+     "journal": "EMITTER International Journal of Engineering Technology",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2025)"
+    },
+    {
+     "type": "changed",
+     "journal": "EMITTER International Journal of Engineering Technology",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2025"
+    },
+    {
+     "type": "changed",
+     "journal": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
+     "field": "Tingkat",
+     "old": "S12",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Indeksasi",
+     "old": "SINTA 4",
+     "new": "SINTA 3 (berlaku s.d. 2026)"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "ISSN",
+     "old": "2579-6216",
+     "new": "2579-6216, 2580-0361"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "SINTA",
+     "old": "S4",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 3 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
+     "field": "ISSN",
+     "old": "-",
+     "new": "2338-3070, 2338-3062"
+    },
+    {
+     "type": "changed",
+     "journal": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S3"
+    },
+    {
+     "type": "changed",
+     "journal": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
+     "field": "Tingkat",
+     "old": "S12",
+     "new": "S34"
+    },
+    {
+     "type": "changed",
+     "journal": "JNTETI (Jurnal Nasional Teknik Elektro dan Teknologi Informasi)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2027)"
+    },
+    {
+     "type": "changed",
+     "journal": "JNTETI (Jurnal Nasional Teknik Elektro dan Teknologi Informasi)",
+     "field": "ISSN",
+     "old": "-",
+     "new": "2301-4156, 2460-5719"
+    },
+    {
+     "type": "changed",
+     "journal": "JNTETI (Jurnal Nasional Teknik Elektro dan Teknologi Informasi)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2027"
+    },
+    {
+     "type": "changed",
+     "journal": "JTIIK (Jurnal Teknologi Informasi dan Ilmu Komputer)",
+     "field": "Indeksasi",
+     "old": "SINTA (SK 2/C/C3/KPT/2026; level perlu cek)",
+     "new": "SINTA 2 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "JTIIK (Jurnal Teknologi Informasi dan Ilmu Komputer)",
+     "field": "ISSN",
+     "old": "-",
+     "new": "2355-7699, 2528-6579"
+    },
+    {
+     "type": "changed",
+     "journal": "JTIIK (Jurnal Teknologi Informasi dan Ilmu Komputer)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "JUTI: Jurnal Ilmiah Teknologi Informasi",
+     "field": "Indeksasi",
+     "old": "SINTA 3",
+     "new": "SINTA 3 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "JUTI: Jurnal Ilmiah Teknologi Informasi",
+     "field": "ISSN",
+     "old": "1412-6389",
+     "new": "1412-6389, 2406-8535"
+    },
+    {
+     "type": "changed",
+     "journal": "JUTI: Jurnal Ilmiah Teknologi Informasi",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Elektronika dan Telekomunikasi (JET)",
+     "field": "Biaya",
+     "old": "APC IDR 1.500.000 (menurut DOAJ)",
+     "new": "APC Rp1.500.000 (penulis Indonesia) / USD 100 (internasional); ada diskon untuk syarat tertentu"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Elektronika dan Telekomunikasi (JET)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 1 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Elektronika dan Telekomunikasi (JET)",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S1"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Elektronika dan Telekomunikasi (JET)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Infotel",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 1 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Infotel",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S1"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Infotel",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Teknik Elektro (JNTE)",
+     "field": "Indeksasi",
+     "old": "Scopus, SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 1 (berlaku s.d. 2029), Scopus"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Teknik Elektro (JNTE)",
+     "field": "SINTA",
+     "old": "S2",
+     "new": "S1"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Nasional Teknik Elektro (JNTE)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+     "field": "Nominal biaya",
+     "old": "200",
+     "new": "8500000"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+     "field": "Mata uang",
+     "old": "USD",
+     "new": "IDR"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-10-08)",
+     "new": "Terverifikasi (situs jurnal)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+     "field": "Biaya",
+     "old": "APC USD 200 (menurut DOAJ); ada kebijakan keringanan",
+     "new": "APC Rp8.500.000 (penulis Indonesia) / USD 500 (penulis pertama asing), untuk naskah yang disubmit sejak 1 Agustus 2026. Halaman ke-13 dan seterusnya USD 50 per halaman; anggota IAII diskon 10%"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+     "field": "Indeksasi",
+     "old": "Scopus, SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2026), Scopus"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2026"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Rekayasa Elektrika",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2029)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Rekayasa Elektrika",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2029"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "Indeksasi",
+     "old": "SINTA 2 (perlu konfirmasi)",
+     "new": "SINTA 2 (berlaku s.d. 2024)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "ISSN",
+     "old": "-",
+     "new": "2338-0403"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "Nama",
+     "old": "Jurnal Sistem Komputer (JSiskom)",
+     "new": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "Catatan",
+     "old": "-",
+     "new": "Situsnya hampir kosong saat dicek 24 Desember 2026. Hubungi redaksi sebelum submit."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2024"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "Link",
+     "old": "https://jsiskom.undip.ac.id/",
+     "new": "https://jtsiskom.undip.ac.id/index.php/jtsiskom"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Indeksasi",
+     "old": "SINTA 2",
+     "new": "SINTA 2 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control",
+     "field": "Indeksasi",
+     "old": "SINTA 1 (logo di situs jurnal)",
+     "new": "SINTA 2 (berlaku s.d. 2028)"
+    },
+    {
+     "type": "changed",
+     "journal": "Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control",
+     "field": "SINTA",
+     "old": "S1",
+     "new": "S2"
+    },
+    {
+     "type": "changed",
+     "journal": "Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control",
+     "field": "Akreditasi SINTA berlaku sampai",
+     "old": "-",
+     "new": "2028"
+    }
+   ],
+   "sources": [
+    "https://sinta.kemdiktisaintek.go.id/journals"
+   ]
   }
  ],
- "hash": "e2a31be4d434dd8f"
+ "hash": "2a529aa0186b410a"
 }
