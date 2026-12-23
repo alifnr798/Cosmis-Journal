@@ -15,7 +15,7 @@ FIELD_LABELS = {
     "review_status": "Status data review", "url": "Link", "issn": "ISSN", "fields": "Bidang", "tags": "Kata kunci",
     "lang": "Bahasa", "note": "Catatan", "sinta_status": "Status SINTA", "quartile_src": "Sumber kuartil",
 }
-IGNORE_FIELDS = {"openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
+IGNORE_FIELDS = {"sjr_hist", "scopus_stop", "openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
 
 
 def load_db(path):

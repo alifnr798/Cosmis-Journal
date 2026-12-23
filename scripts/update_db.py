@@ -229,6 +229,9 @@ class Updater:
                 self.review.append(f'**DOAJ bilang gratis, database bilang berbayar** - {j["name"]}: "{j["fee_text"][:140]}". '
                                    f'Tidak diubah otomatis; cek halaman biaya di {j.get("url")}.')
                 continue
+            if new_cur == "IDR" and 0 < new_amount < 50000:
+                self.review.append(f'**Nominal janggal** - {j["name"]}: DOAJ mencatat Rp{new_amount:,.0f}. Tidak dipakai; cek {j.get("url")}.')
+                continue
             if new_cur not in self.fx:
                 self.review.append(f'**Mata uang baru** - {j["name"]}: DOAJ mencatat {new_cur} {new_amount}; tambahkan kurs {new_cur} di fx_per_usd.')
                 continue

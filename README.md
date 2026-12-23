@@ -7,6 +7,7 @@ Saat online, aplikasi memeriksa dan mengunduh database terbaru.
 - **Pencocokan naskah:** judul dan abstrak dibandingkan dengan judul artikel yang benar-benar terbit di tiap jurnal
   (data Crossref). Dihitung di perangkat pengguna; naskah tidak dikirim ke mana pun.
 - **Label kepercayaan:** hanya data bertanda ✓ yang punya sumber. Peringkat tanpa sumber ditandai "perkiraan, cek dulu".
+- **Tren:** jurnal yang kuartilnya sedang naik dengan biaya masih ringan, kualitas terbaik, dan yang turun atau keluar dari Scopus.
 - **Daftar saya:** simpan jurnal, bandingkan berdampingan, catat status submit.
 - **Pembaruan otomatis:** setiap Senin, GitHub menarik data dari OpenAlex, DOAJ, Crossref, dan Scimago (opsional),
   lalu mengajukan perubahan sebagai *Pull Request*. Perubahan baru dipakai setelah Anda menyetujuinya.
@@ -127,6 +128,7 @@ Lihat `data-sources/README.md`. Unduh CSV dari scimagojr.com setahun sekali, ung
 | `src/` | Sumber aplikasi. **Edit di sini**, lalu jalankan `python tools/build_app.py` untuk menyalinnya ke `docs/` |
 | `src/match.js` | Mesin pencocokan naskah + kamus istilah Indonesia-Inggris |
 | `scripts/build_profiles.py` | Bangun profil topik dari judul artikel Crossref |
+| `scripts/update_sjr.py` | Kuartil Scopus + riwayat 8 tahun dari SCImago Journal Rank (paket terbuka sjrdata) |
 | `scripts/check_links.py` | Cari link jurnal yang mati |
 | `scripts/update_db.py` | Pembaruan otomatis (`--dry-run` untuk laporan saja) |
 | `scripts/finalize_db.py` | Validasi + versi + changelog setelah edit manual |

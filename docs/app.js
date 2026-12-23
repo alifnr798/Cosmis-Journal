@@ -98,7 +98,7 @@
   function tierLabel(j) {
     switch (j.tier) {
       case "Q1": case "Q2": case "Q3": case "Q4": return "Scopus " + j.tier;
-case "X": return "Belum terindeks";
+      case "X": return j.scopus_stop ? "Keluar dari Scopus" : "Belum terindeks";
       case "Q?": return "Scopus";
       case "PROC": return "Prosiding Scopus";
       case "S?": return "SINTA ?";
@@ -114,7 +114,39 @@ case "X": return "Belum terindeks";
   const hasRank = (j) => j.tier !== "Q?" && j.tier !== "S?" && j.tier !== "X";
   function tierBadge(j) {
     const est = hasRank(j) && !rankOk(j);
-    return `<span class="${tierClass(j)}${est ? " est" : ""}">${esc(tierLabel(j))}</span>${est ? '<span class="est-note">peringkat perkiraan, cek dulu</span>' : ""}`;
+    const extra = j.quartile && !j.tier.startsWith("Q") ? `<span class="tier ${j.quartile.toLowerCase()}">Scopus ${j.quartile}</span>` : "";
+    return `<span class="${tierClass(j)}${est ? " est" : ""}">${esc(tierLabel(j))}</span>${est ? '<span class="est-note">peringkat perkiraan, cek dulu</span>' : ""}${extra}`;
+  }
+  /** Riwayat kuartil: membandingkan data terbaru dengan 3 tahun sebelumnya. */
+  function trend(j) {
+    const h = j.sjr_hist || [];
+    if (j.scopus_stop) return { k: "stop", h, step: 0, grow: 0 };
+    if (!h.length) return null;
+    const now = h[h.length - 1], prev = h[h.length - 2], n = (x) => +x[1][1];
+    const ref = h.find((x) => x[0] >= now[0] - 3);
+    if (ref === now) return { k: "new", h, ref, now, step: 0, grow: 0 };
+    const step = n(ref) - n(now), grow = now[2] / ref[2] - 1;
+    let k = "flat";
+    if (step > 0 && n(now) <= n(prev)) k = "up";
+    else if (step < 0) k = "down";
+    else if (grow >= 0.3 && now[2] >= prev[2]) k = "up";
+    return { k, h, ref, now, step, grow };
+  }
+  function trendText(t) {
+    if (t.k === "new") return `Baru masuk Scopus (${t.now[0]})`;
+    if (t.step > 0) return `Naik ${t.ref[1]} ke ${t.now[1]} (${t.ref[0]}-${t.now[0]})`;
+    if (t.step < 0) return `Turun ${t.ref[1]} ke ${t.now[1]} (${t.ref[0]}-${t.now[0]})`;
+    return `Tetap ${t.now[1]}, skor SJR ${t.grow >= 0 ? "+" : ""}${Math.round(t.grow * 100)}%`;
+  }
+  /** Grafik tangga kuartil per tahun. Q1 di atas. */
+  function quartileChart(h) {
+    if (!h || h.length < 2) return "";
+    const W = 200, x = (i) => 24 + i * (W - 34) / (h.length - 1), y = (q) => 8 + (+q[1] - 1) * 13;
+    const d = h.map((p, i) => (i ? `H${(x(i - 1) + x(i)) / 2}V${y(p[1])}H${x(i)}` : `M${x(0)} ${y(p[1])}`)).join("");
+    return `<svg class="qchart" viewBox="0 0 ${W} 66" role="img" aria-label="Kuartil per tahun: ${esc(h.map((p) => p[0] + " " + p[1]).join(", "))}">
+      ${["Q1", "Q2", "Q3", "Q4"].map((q) => `<line x1="24" x2="${W - 10}" y1="${y(q)}" y2="${y(q)}"/><text x="2" y="${y(q) + 3}">${q}</text>`).join("")}
+      <path d="${d}"/><circle cx="${x(h.length - 1)}" cy="${y(h[h.length - 1][1])}" r="3.5"/>
+      <text x="${x(0)}" y="64">${h[0][0]}</text><text x="${x(h.length - 1)}" y="64" text-anchor="end">${h[h.length - 1][0]}</text></svg>`;
   }
   function tierClass(j) {
     if (j.tier === "Q1") return "tier q1";
@@ -139,9 +171,12 @@ case "X": return "Belum terindeks";
     return { v: orig, s: conv };
   }
   const verified = (s) => /^Terverifikasi/i.test(s || "");
+  /** "Gratis" hanya dipercaya bila dibaca di situs jurnal; DOAJ sering ketinggalan (contoh: Kapal Undip, JAREE). */
+  const feeOk = (j) => verified(j.fee_status) && !(j.fee_amount === 0 && /DOAJ/.test(j.fee_status));
   const SAYS_PAID = /tidak gratis|author pays|apc berlaku|\bada\b.{0,20}biaya|berbayar/i;
   function feeSource(j) {
     if (j.tier === "PROC") return "";
+    if (j.fee_amount === 0 && /DOAJ/.test(j.fee_status || "")) return "kata DOAJ, belum dicek di situs jurnal";
     if (verified(j.fee_status)) return /DOAJ/.test(j.fee_status) ? "✓ menurut DOAJ" : "✓ dicek di situs jurnal";
     if (j.fee_amount == null) return "cek situs jurnal";
     return /^indikatif/i.test(j.fee_status || "") ? "indikatif, cek situs jurnal" : "belum dicek di situs jurnal";
@@ -184,7 +219,7 @@ case "X": return "Belum terindeks";
   function repScore(j) {
     if (REP[j.tier] != null && !j.tier.startsWith("S")) return REP[j.tier];
     const lv = { S1: 0.55, S2: 0.5, S3: 0.38, S4: 0.3, S5: 0.22, S6: 0.15 }[j.sinta];
-    if (lv) return lv;
+    if (lv) return Math.max(lv, REP[j.quartile] || 0);
     return { S12: 0.5, S34: 0.34, S56: 0.18 }[j.tier] || 0.25;
   }
   function costScore(j) {
@@ -242,7 +277,7 @@ case "X": return "Belum terindeks";
       if (find) {
         if (![j.name, j.publisher].concat(j.issn || []).some((x) => String(x || "").toLowerCase().includes(find))) continue;
       } else {
-        if (!tier.has(j.tier)) continue;
+        if (!tier.has(j.tier) && !(j.quartile && tier.has(j.quartile))) continue;
         if (F.fields.length && !j.fields.some((x) => F.fields.includes(x))) continue;
         const u = feeUSD(j);
         if (F.cost === "free" && j.fee_amount !== 0) continue;
@@ -250,7 +285,7 @@ case "X": return "Belum terindeks";
           if (j.fee_amount == null || j.tier === "PROC") { if (!F.incUnknown) continue; } else if (u > F.costMax) continue;
         }
         if (F.cost === "all" && !F.incUnknown && (j.fee_amount == null)) continue;
-        if (F.verified && !verified(j.fee_status)) continue;
+        if (F.verified && !feeOk(j)) continue;
         if (F.rankOk && !(hasRank(j) && rankOk(j))) continue;
         if (F.wait && mid(j) > F.wait) continue;
         if (F.langId && !j.lang_id) continue;
@@ -314,6 +349,8 @@ case "X": return "Belum terindeks";
     const j = r.j, out = [];
     if (r.terms.length) out.push(`<span class="ev">Sering terbit di sini: ${esc(r.terms.slice(0, 4).join(", "))}</span>`);
     else r.matched.slice(0, 4).forEach((t) => out.push(`<span>${esc(S.db.taxonomy[t].label)}</span>`));
+    const t = trend(j);
+    if (t && (t.k === "up" || t.k === "down")) out.unshift(`<span class="tr ${t.k}">${esc(trendText(t))}</span>`);
     if (j.maritime) out.push("<span>Khusus maritim</span>");
     if (j.lang_id) out.push("<span>Terima bahasa Indonesia</span>");
     (S.db.picks[j.id] || []).slice(0, 1).forEach((p) => out.push(`<span class="pick">Pilihan kurasi: ${esc(p)}</span>`));
@@ -340,7 +377,7 @@ case "X": return "Belum terindeks";
           <span class="fields" title="Bidang">${["H", "D", "S", "K"].map((f) => `<span class="${j.fields.includes(f) ? "on" : ""}">${f}</span>`).join("")}</span></div>
         ${warnings(j)}
         <div class="stats">
-          ${stat("Biaya penulis", fee.v, [fee.s, feeSource(j)].filter(Boolean).join(" · "), verified(j.fee_status))}
+          ${stat("Biaya penulis", fee.v, [fee.s, feeSource(j)].filter(Boolean).join(" · "), feeOk(j))}
           ${stat("Submit sampai diterima", rv.v, rv.s, rv.ok)}
           ${stat("Seleksi", ac.v, ac.s, ac.ok)}
         </div>
@@ -382,6 +419,7 @@ case "X": return "Belum terindeks";
     ].filter((x) => x[1]);
     return `<h4>Asal skor ${r.score}</h4><div class="bars">${bars}</div>
       ${r.terms.length && j.issn && j.issn.length ? `<h4>Artikel serupa di jurnal ini</h4><div class="similar"><button class="btn small" type="button" data-act="similar">Cari artikel serupa</button><p class="hint">Butuh internet. Yang dikirim ke Crossref hanya istilah kunci, bukan naskah Anda.</p></div>` : ""}
+      ${(j.sjr_hist || []).length > 1 ? `<h4>Riwayat kuartil Scopus</h4>${quartileChart(j.sjr_hist)}` : ""}
       <h4>Cek sendiri di sumber resmi</h4><div class="row">${checkLinks(j)}</div>
       <h4>Data lengkap</h4><dl>${rows.map((x) => `<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>
       <button class="btn small" type="button" data-act="report">Laporkan data yang salah</button>`;
@@ -437,14 +475,52 @@ case "X": return "Belum terindeks";
   function setView(v) {
     S.view = v;
     $$("#views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
-    $("#view-rec").hidden = v !== "rec"; $("#view-saved").hidden = v !== "saved";
-    if (v === "saved") renderSaved(); else compute();
+    $("#view-rec").hidden = v !== "rec"; $("#view-saved").hidden = v !== "saved"; $("#view-trend").hidden = v !== "trend";
+    if (v === "saved") renderSaved(); else if (v === "trend") renderTrend(); else compute();
+  }
+
+  // ------------------------------------------------------------------ tren & kualitas
+  const TREND_NOTE = {
+    cheap: "Kuartil atau skor SJR naik dalam 3 tahun terakhir, sedangkan biayanya gratis atau di bawah median jurnal sekuartil.",
+    up: "Kuartil naik, atau skor SJR naik minimal 30%, dibanding 3 tahun sebelumnya.",
+    best: "Diurutkan dari skor SJR tertinggi. SJR menghitung sitasi dan bobot jurnal yang menyitasi.",
+    down: "Kuartil turun dalam 3 tahun terakhir, atau sudah keluar dari Scopus. Pikir dua kali sebelum submit.",
+  };
+  /** Median APC jurnal berbayar per kuartil di database ini. */
+  function medianFee() {
+    const out = {};
+    ["Q1", "Q2", "Q3", "Q4"].forEach((q) => {
+      const v = S.db.journals.filter((j) => j.quartile === q && j.fee_amount > 0).map(feeUSD).sort((a, b) => a - b);
+      if (v.length >= 3) out[q] = v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2;
+    });
+    return out;
+  }
+  function value(j, med) {
+    if (j.fee_amount === 0) return "Masih gratis" + (/langganan/.test(feeLabel(j, "USD").v) ? " di jalur langganan" : feeOk(j) ? "" : ", tetapi belum dicek di situsnya");
+    const u = feeUSD(j), m = med[j.quartile];
+    return u != null && m && u < m ? `APC ${Math.round((1 - u / m) * 100)}% di bawah median ${j.quartile} (USD ${nf0.format(m)})` : "";
+  }
+  function renderTrend() {
+    const mode = $("#trend-mode").value, field = $("#trend-field").value, med = medianFee();
+    let rows = S.db.journals.map((j) => ({ j, t: trend(j), val: value(j, med) }))
+      .filter((r) => r.t && r.j.tier !== "PROC" && (!field || (field === "M" ? r.j.maritime : r.j.fields.includes(field))));
+    const last = (r) => (r.t.h.length ? r.t.h[r.t.h.length - 1][2] : 0);
+    if (mode === "best") rows = rows.filter((r) => r.t.k !== "stop").sort((a, b) => last(b) - last(a));
+    else if (mode === "down") rows = rows.filter((r) => r.t.k === "down" || r.t.k === "stop").sort((a, b) => (b.t.k === "stop") - (a.t.k === "stop") || a.t.step - b.t.step || a.t.grow - b.t.grow);
+    else rows = rows.filter((r) => (r.t.k === "up" || r.t.k === "new") && (mode === "up" || r.val)).sort((a, b) => b.t.step - a.t.step || b.t.grow - a.t.grow);
+    $("#trend-note").textContent = `${rows.length} jurnal. ${TREND_NOTE[mode]}`;
+    $("#trend-list").innerHTML = rows.slice(0, 60).map((r) => `<article class="card trend" data-id="${esc(r.j.id)}"><div class="card-main">
+      <h3>${esc(r.j.name)}</h3><div class="meta">${tierBadge(r.j)}<span>${esc(feeLabel(r.j, (S.form || {}).cur).v)}</span></div>
+      <p class="tr-line"><b class="${r.t.k}">${esc(r.t.k === "stop" ? `Keluar dari Scopus, cakupan terakhir ${r.j.scopus_stop}` : trendText(r.t))}</b>${r.val && r.t.k !== "stop" ? `<span>${esc(r.val)}</span>` : ""}${mode === "best" ? `<span>SJR ${last(r).toLocaleString("id-ID")}</span>` : ""}</p>
+      <div class="card-actions">${r.t.k === "stop" ? "" : saveBtn(r.j)}<a class="btn small" href="${esc(safeUrl(r.j.url))}" target="_blank" rel="noopener">Buka situs ↗</a></div>
+      </div>${quartileChart(r.t.h)}</article>`).join("") || '<div class="empty"><p>Tidak ada jurnal di kelompok ini. Coba pilih bidang lain.</p></div>';
   }
   function openCompare() {
     const js = savedJournals(), cur = S.form.cur;
     const rank = S.match && S.form.q.trim() ? S.match.rank(S.form.q) : null;
     const rows = [
       ["Peringkat", (j) => tierLabel(j), (j) => (hasRank(j) && rankOk(j) ? "✓ bersumber" : "perlu dicek")],
+      ["Tren 3 tahun", (j) => { const t = trend(j); return t && t.k !== "stop" ? trendText(t) : t ? "Keluar dari Scopus" : "-"; }, () => ""],
       ["Kecocokan naskah", (j) => (rank && rank.rel[j.id] != null ? Math.round(100 * rank.rel[j.id]) + "/100" : "-"), () => ""],
       ["Biaya penulis", (j) => feeLabel(j, cur).v, (j) => [feeLabel(j, cur).s, feeSource(j)].filter(Boolean).join(" · ")],
       ["Submit sampai diterima", (j) => reviewInfo(j).v, (j) => reviewInfo(j).s],
@@ -550,7 +626,7 @@ case "X": return "Belum terindeks";
     await store.set("dbSource", source);
     requestPersist();
     prefs.set("prevSeq", prevSeq);
-    buildRegex(); fillDatalist(); renderStatus(); compute(); renderSaved();
+    buildRegex(); fillDatalist(); renderStatus(); compute(); renderSaved(); if (S.view === "trend") renderTrend();
   }
 
   async function requestPersist() {
@@ -586,7 +662,7 @@ case "X": return "Belum terindeks";
       ["Versi database", `v${S.db.version} (urutan ${S.db.seq})`], ["Tanggal data", fmtDate(S.db.generated)],
       ["Jumlah jurnal", S.db.journals.length], ["Asal data", S.source],
       ["Peringkat bersumber", (() => { const q = S.db.journals.filter(hasRank); return `${q.filter(rankOk).length} dari ${q.length} jurnal`; })()],
-      ["Biaya terverifikasi", `${S.db.journals.filter((j) => verified(j.fee_status)).length} dari ${S.db.journals.length} jurnal`],
+      ["Biaya terverifikasi", `${S.db.journals.filter(feeOk).length} dari ${S.db.journals.length} jurnal`],
       ["Profil topik", S.profiles ? `${Object.keys(S.profiles.j).length} jurnal, dari judul artikel per ${fmtDate(S.profiles.generated)}` : "Belum termuat (memakai kata kunci bidang)"],
       ["Pembaruan terakhir dicek", lastCheck ? new Date(lastCheck).toLocaleString("id-ID") : "Belum pernah"],
       ["Sumber pembaruan", location.protocol === "file:" ? "Tidak tersedia (dibuka dari file lokal)" : updateUrl("version.json")],
@@ -816,6 +892,12 @@ case "X": return "Belum terindeks";
     $("#views").addEventListener("click", (e) => { const b = e.target.closest("[data-view]"); if (b) setView(b.dataset.view); });
     $("#find").addEventListener("input", (e) => { S.find = e.target.value; S.shown = PAGE; clearTimeout(tmr); tmr = setTimeout(compute, 150); });
     $("#btn-compare").addEventListener("click", openCompare);
+    ["#trend-mode", "#trend-field"].forEach((s) => $(s).addEventListener("change", renderTrend));
+    $("#trend-list").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-act=save]"); if (!b) return;
+      const j = S.db.journals.find((x) => x.id === b.closest(".card").dataset.id);
+      toggleSave(j); b.outerHTML = saveBtn(j);
+    });
     $("#auto-update").addEventListener("change", (e) => prefs.set("autoUpdate", e.target.checked));
     $("#btn-more").addEventListener("click", () => { S.shown += PAGE; renderResults(); });
     $("#btn-reset").addEventListener("click", resetForm);

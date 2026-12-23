@@ -1,4 +1,4 @@
-name: Pembaruan bulanan profil topik
+name: Pembaruan bulanan profil topik dan kuartil
 
 on:
   schedule:
@@ -25,11 +25,13 @@ jobs:
         env:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
         run: python scripts/build_profiles.py
+      - name: Samakan kuartil Scopus dengan data Scimago terbaru
+        run: pip install -q pyarrow && python scripts/update_sjr.py
       - uses: peter-evans/create-pull-request@v7
         with:
           branch: pembaruan-profil
           delete-branch: true
-          title: "Pembaruan bulanan profil topik jurnal"
-          body: "Profil topik dibangun ulang dari judul artikel terbaru di Crossref. Tidak mengubah data biaya, peringkat, atau waktu review."
-          commit-message: "Pembaruan bulanan profil topik jurnal"
-          add-paths: docs/data/profiles.js
+          title: "Pembaruan bulanan profil topik dan kuartil Scopus"
+          body: "Profil topik dibangun ulang dari judul artikel terbaru di Crossref. Kuartil Scopus dan riwayatnya disamakan dengan SCImago Journal Rank terbaru (lewat paket terbuka sjrdata). Data biaya dan waktu review tidak disentuh."
+          commit-message: "Pembaruan bulanan profil topik dan kuartil Scopus"
+          add-paths: docs/data
