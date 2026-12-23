@@ -101,6 +101,11 @@ Laporan dari pengguna masuk sebagai *Issue* lewat tombol **Laporkan perubahan** 
 Untuk semua jurnal: ISSN sah, kuartil sama dengan SJR, level SINTA berasal dari portal SINTA, nominal biaya masuk akal.
 Untuk jurnal baru ditambah: ISSN ada, terbukti terindeks, biaya sudah dibaca di situs jurnalnya (`fee_status`), dan alamat halamannya dicatat di `sources`.
 
+### Pengecekan biaya bulanan
+
+Tiap tanggal 2, `scripts/check_fees.py` membuka ulang halaman biaya tiap jurnal. Kalau nominalnya masih tertulis, tanggal cek
+(`fee_checked`) diperbarui. Kalau berbeda, jurnalnya masuk daftar "Mungkin berubah" di Pull Request bulanan. Nominal tidak pernah diubah otomatis.
+
 ### Kolom penting tiap jurnal
 
 | Kolom | Isi |
@@ -112,6 +117,7 @@ Untuk jurnal baru ditambah: ISSN ada, terbukti terindeks, biaya sudah dibaca di 
 | `tags` | kata kunci dari daftar `taxonomy` di bagian atas file |
 | `fee_amount`, `fee_currency` | biaya wajib (0 = gratis, `null` = belum pasti); mata uang harus ada di `fx_per_usd` |
 | `fee_status` | mulai dengan `Terverifikasi (situs jurnal)` bila dicek manual, supaya tidak ditimpa otomatis |
+| `fee_checked`, `fee_seen` | tanggal terakhir halaman biaya dibuka, dan nominal yang terlihat di sana; diisi otomatis |
 | `accept_months` | `[min, maks]` bulan dari submit sampai diterima |
 | `acceptance` | `[min, maks]` persen; nilai sama (mis. `[14, 14]`) ditampilkan sebagai data resmi |
 | `issn` | daftar ISSN; dipakai untuk mencocokkan data otomatis |
@@ -141,6 +147,7 @@ Lihat `data-sources/README.md`. Unduh CSV dari scimagojr.com setahun sekali, ung
 | `scripts/update_sjr.py` | Kuartil Scopus + riwayat 8 tahun dari SCImago Journal Rank (paket terbuka sjrdata) |
 | `scripts/update_sinta.py` | Level dan masa berlaku SINTA dari portal resmi (`--dry-run` untuk laporan saja) |
 | `scripts/validate_db.py` | Pemeriksaan wajib database (gerbang di CI) |
+| `scripts/check_fees.py` | Buka ulang halaman biaya jurnal dan laporkan yang berubah |
 | `scripts/check_links.py` | Cari link jurnal yang mati |
 | `scripts/update_db.py` | Pembaruan otomatis (`--dry-run` untuk laporan saja) |
 | `scripts/finalize_db.py` | Validasi + versi + changelog setelah edit manual |

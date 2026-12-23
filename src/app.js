@@ -183,10 +183,16 @@
   /** Biaya hanya dipercaya bila dibaca di situs jurnal; DOAJ sering ketinggalan (contoh: Kapal Undip, JAREE, RESTI). */
   const feeOk = (j) => verified(j.fee_status) && !/DOAJ/.test(j.fee_status);
   const SAYS_PAID = /tidak gratis|author pays|apc berlaku|\bada\b.{0,20}biaya|berbayar/i;
+  const monthOf = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { month: "short", year: "numeric" });
+  /** Alamat halaman biaya di situs jurnal, kalau tercatat. */
+  function feePage(j) {
+    const p = (j.sources || "").split(";")[0].trim();
+    return feeOk(j) && /^\S+\.\S+\/\S+$/.test(p) && !/sinta\./.test(p) ? (/^https?:/.test(p) ? p : "https://" + p) : "";
+  }
   function feeSource(j) {
     if (j.tier === "PROC") return "";
     if (/DOAJ/.test(j.fee_status || "")) return "kata DOAJ, belum dicek di situs jurnal";
-    if (feeOk(j)) return "✓ dicek di situs jurnal";
+    if (feeOk(j)) return "✓ dicek di situs jurnal" + (j.fee_checked ? " " + monthOf(j.fee_checked) : "");
     if (j.fee_amount == null) return "cek situs jurnal";
     return /^indikatif/i.test(j.fee_status || "") ? "indikatif, cek situs jurnal" : "belum dicek di situs jurnal";
   }
@@ -409,6 +415,7 @@
     const issn = (j.issn || [])[0], L = [];
     if (issn && (j.tier.startsWith("Q") || j.tier === "X")) L.push(["Kuartil di Scimago", "https://www.scimagojr.com/journalsearch.php?q=" + issn.replace("-", "")]);
     if (j.tier.startsWith("S") || j.sinta) L.push(["Peringkat di SINTA", "https://sinta.kemdiktisaintek.go.id/journals?q=" + encodeURIComponent(issn ? issn.replace("-", "") : j.name.replace(/\(.*?\)/g, "").trim())]);
+    if (feePage(j)) L.unshift(["Halaman biaya jurnal", feePage(j)]);
     if (issn && /OA|open/i.test(j.access || "")) L.push(["Biaya di DOAJ", "https://doaj.org/toc/" + issn]);
     if (issn) L.push(["Identitas di ISSN Portal", "https://portal.issn.org/resource/ISSN/" + issn]);
     return L.map(([t, u]) => `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`).join("");
@@ -420,7 +427,7 @@
     return [
       ["Identitas", !!(j.issn && j.issn.length), "ISSN " + (j.issn || []).join(", "), "ISSN belum tercatat"],
       ["Peringkat", rank, j.tier === "PROC" ? "prosiding terindeks Scopus" : j.tier.startsWith("S") ? `${tierLabel(j)}, berlaku sampai ${j.sinta_until}` : `${tierLabel(j)}, ${j.quartile_src}`, tierLabel(j)],
-      ["Biaya", feeOk(j), "dibaca di situs jurnal", "belum dibaca di situs jurnal"],
+      ["Biaya", feeOk(j), "dibaca di situs jurnal" + (j.fee_checked ? ", " + fmtDate(j.fee_checked) : ", tanggal cek belum tercatat"), "belum dibaca di situs jurnal"],
       ["Waktu review", rv.ok, rv.s.replace("✓ ", ""), rv.s || "tidak diketahui"],
     ].map(([k, ok, yes, no]) => `<li class="${ok ? "ok" : ""}"><b>${k}</b> <span>${ok ? "✓ " + esc(yes) : esc(no)}</span></li>`).join("");
   }

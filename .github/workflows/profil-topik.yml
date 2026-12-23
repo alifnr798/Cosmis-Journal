@@ -1,4 +1,4 @@
-name: Pembaruan bulanan profil topik dan kuartil
+name: Pembaruan bulanan (kuartil, biaya, profil topik)
 
 on:
   schedule:
@@ -27,6 +27,18 @@ jobs:
         run: python scripts/build_profiles.py
       - name: Samakan kuartil Scopus dengan data Scimago terbaru
         run: pip install -q pyarrow && python scripts/update_sjr.py
+      - name: Buka ulang halaman biaya tiap jurnal
+        run: python scripts/check_fees.py --report /tmp/biaya.md
+      - name: Susun laporan
+        run: |
+          { echo "Tekan **Merge** untuk menyetujui. Biaya tidak pernah diubah otomatis; yang mungkin berubah ada di daftar di bawah."
+            echo
+            echo "Kuartil Scopus disamakan dengan SCImago Journal Rank terbaru. Profil topik dibangun ulang dari judul artikel Crossref."
+            echo
+            cat /tmp/biaya.md; echo
+            echo "### Cek ulang di portal SINTA"; echo
+            python scripts/validate_db.py | grep "^Cek ulang" || true; } > /tmp/laporan.md
+          cat /tmp/laporan.md >> "$GITHUB_STEP_SUMMARY"
       # PR buatan bot tidak memicu uji.yml, jadi gerbang data dijalankan di sini juga.
       - name: Pemeriksaan wajib data jurnal
         run: |
@@ -36,7 +48,7 @@ jobs:
         with:
           branch: pembaruan-profil
           delete-branch: true
-          title: "Pembaruan bulanan profil topik dan kuartil Scopus"
-          body: "Profil topik dibangun ulang dari judul artikel terbaru di Crossref. Kuartil Scopus dan riwayatnya disamakan dengan SCImago Journal Rank terbaru (lewat paket terbuka sjrdata). Data biaya dan waktu review tidak disentuh."
-          commit-message: "Pembaruan bulanan profil topik dan kuartil Scopus"
+          title: "Pembaruan bulanan: kuartil, biaya, profil topik"
+          body-path: /tmp/laporan.md
+          commit-message: "Pembaruan bulanan: kuartil, biaya, profil topik"
           add-paths: docs/data

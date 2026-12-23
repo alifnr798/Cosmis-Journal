@@ -2,7 +2,7 @@
  "schema": 1,
  "seq": 19,
  "version": "2026.12.24",
- "generated": "2026-12-24T04:48:13+07:00",
+ "generated": "2026-12-24T05:06:56+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -1908,7 +1908,8 @@
      "Q1",
      1.001
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-offshore-and-polar-engineering",
@@ -3105,7 +3106,8 @@
      "Q1",
      0.737
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-ocean-engineering-and-technology-ksoe",
@@ -4324,7 +4326,8 @@
      "Q2",
      0.878
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "naval-engineers-journal",
@@ -4597,7 +4600,8 @@
      "Q2",
      0.342
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "polish-maritime-research",
@@ -5307,7 +5311,8 @@
      0.273
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "computers-fluids",
@@ -5768,7 +5773,8 @@
      "Q2",
      0.406
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-for-numerical-methods-in-fluids",
@@ -5950,7 +5956,8 @@
      0.282
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-applied-fluid-mechanics",
@@ -6614,7 +6621,8 @@
      "Q4",
      0.216
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "composite-structures",
@@ -7538,7 +7546,8 @@
      "Q3",
      0.286
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "mechanical-systems-and-signal-processing",
@@ -8402,7 +8411,8 @@
      "Q2",
      0.555
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "asian-journal-of-control",
@@ -8666,7 +8676,8 @@
      "Q1",
      1.049
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "electronics",
@@ -8759,7 +8770,8 @@
      "Q2",
      0.623
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "ieee-access",
@@ -11189,7 +11201,8 @@
      "Q1",
      0.802
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transactions-of-the-institute-of-measurement-and-control",
@@ -11783,7 +11796,8 @@
      "Q3",
      0.265
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-engineering-ije-transactions-a-b-c",
@@ -11891,7 +11905,8 @@
      "Q2",
      0.355
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-integrated-engineering",
@@ -11998,7 +12013,8 @@
      "Q3",
      0.21
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-engineering-science-and-technology-jestec",
@@ -12266,7 +12282,8 @@
      0.331
     ]
    ],
-   "scopus_stop": "2020"
+   "scopus_stop": "2020",
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-teknologi-utm",
@@ -12373,7 +12390,8 @@
      "Q3",
      0.223
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "nase-more-our-sea",
@@ -12470,7 +12488,8 @@
      "Q3",
      0.25
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "pertanika-journal-of-science-technology",
@@ -12577,7 +12596,8 @@
      "Q3",
      0.238
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "pomorstvo-scientific-journal-of-maritime-research",
@@ -12775,7 +12795,8 @@
      "Q3",
      0.318
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "tehnicki-vjesnik-technical-gazette",
@@ -12882,7 +12903,8 @@
      "Q3",
      0.283
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transnav-int-j-on-marine-navigation-and-safety-of-sea-transp",
@@ -12933,7 +12955,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S2765035553",
-   "sources": "https://www.transnav.eu/",
+   "sources": "https://www.transnav.eu/PaperSubmission.html",
    "note": null,
    "sjr_hist": [
     [
@@ -12966,7 +12988,8 @@
      "Q3",
      0.233
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transactions-of-famena",
@@ -13074,7 +13097,8 @@
      "Q3",
      0.282
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "transactions-on-maritime-science-toms",
@@ -13429,7 +13453,8 @@
      "Q3",
      0.247
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "iaes-international-journal-of-robotics-and-automation-ijra",
@@ -13490,7 +13515,8 @@
      "Q3",
      0.206
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "indonesian-journal-of-electrical-engineering-and-computer-sc",
@@ -13678,7 +13704,8 @@
      "Q1",
      1.28
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-electrical-and-computer-engineering",
@@ -13855,7 +13882,8 @@
      "Q3",
      0.235
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "international-journal-of-renewable-energy-development-ijred",
@@ -14164,7 +14192,8 @@
      "Q3",
      0.19
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "journal-of-engineering-and-technological-sciences-jets",
@@ -14419,7 +14448,8 @@
      "Q3",
      0.322
     ]
-   ]
+   ],
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "telkomnika-telecommunication-computing-electronics-and-contr",
@@ -14879,7 +14909,8 @@
    "openalex_id": "https://openalex.org/S2736859447",
    "sources": "https://journal.its.ac.id/index.php/jts/apc",
    "note": null,
-   "sinta_until": 2024
+   "sinta_until": 2024,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "indonesian-journal-of-maritime-technology-ismatech",
@@ -15644,7 +15675,8 @@
    "openalex_id": "https://openalex.org/S4404674047",
    "sources": "https://journal.unhas.ac.id/index.php/jrt2k/en/publication-fee",
    "note": null,
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-riset-teknologi-perkapalan-jrtp",
@@ -15711,7 +15743,8 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S7407079644",
    "sources": "https://cot.unhas.ac.id/journals/index.php/jrtp/navigationMenu/view/Charge",
-   "note": null
+   "note": null,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-sains-teknologi-transportasi-maritim-akmi-suaka-bahar",
@@ -16323,7 +16356,8 @@
    "openalex_id": "https://openalex.org/S4387286097",
    "sources": "https://journal.unimar-amni.ac.id/index.php/ocean/AuthorFees",
    "note": "Terbit triwulanan (Mar/Jun/Sep/Des).",
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "saintara-jurnal-ilmiah-ilmu-ilmu-maritim",
@@ -16813,7 +16847,8 @@
    "openalex_id": "https://openalex.org/S4210238377",
    "sources": "https://e-jurnal.pnl.ac.id/polimesin/about/submissions",
    "note": "PERINGATAN (24 Des 2026): Beranda situs jurnal ini menampilkan iklan judi online saat dicek 24 Desember 2026. Halaman submission masih normal; hubungi redaksi lewat email sebelum login atau membayar.",
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-rekayasa-mesin-universitas-brawijaya",
@@ -16994,7 +17029,8 @@
    "openalex_id": "https://openalex.org/S4210222474",
    "sources": "https://jurnal.uns.ac.id/mekanika/about/editorialPolicies",
    "note": null,
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "rotasi-teknik-mesin-undip",
@@ -17050,7 +17086,8 @@
    "openalex_id": "https://openalex.org/S4210216039",
    "sources": "https://ejournal.undip.ac.id/index.php/rotasi/about/editorialPolicies",
    "note": null,
-   "sinta_until": 2025
+   "sinta_until": 2025,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "teknik-universitas-diponegoro",
@@ -17174,7 +17211,8 @@
      0.133
     ]
    ],
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "elkha-jurnal-teknik-elektro",
@@ -17624,7 +17662,8 @@
    "openalex_id": "https://openalex.org/S4210212760",
    "sources": "https://jurnalet.brin.go.id/jet/apc",
    "note": "Link perlu dicek (migrasi portal BRIN).",
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-infotel",
@@ -17787,7 +17826,8 @@
      0.221
     ]
    ],
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "fee_checked": "2026-12-24"
   },
   {
    "id": "jurnal-rekayasa-elektrika",
@@ -26332,5 +26372,5 @@
    ]
   }
  ],
- "hash": "287f6d35152ea9ab"
+ "hash": "c9672e8b869cadb2"
 }

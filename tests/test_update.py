@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import update_db  # noqa: E402
+import check_fees  # noqa: E402
 import finalize_db  # noqa: E402
 import update_sinta  # noqa: E402
 import validate_db  # noqa: E402
@@ -156,6 +157,17 @@ def main():
     ok(any("biaya belum dibaca" in e for e in validate_db.check_new({**good, "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-01)"})),
        "jurnal baru yang biayanya hanya dari DOAJ ditolak")
     ok(any("sources" in e for e in validate_db.check_new({**good, "sources": None})), "jurnal baru tanpa alamat sumber ditolak")
+
+    # pengecekan biaya bulanan, dengan kalimat dari situs aslinya
+    fee = lambda amount, txt, page, **k: check_fees.verdict({"fee_amount": amount, "fee_text": txt, **k}, page)[0]  # noqa: E731
+    resti = "<p>The current Article Processing Charge (APC): IDR 5,000,000-. New policy: <b>IDR 8,500,000</b> for domestic authors</p>"
+    ok(fee(200, "APC USD 200", resti) == "beda", "RESTI: nominal lama USD 200 ketahuan sudah berubah")
+    ok(fee(8500000, "APC Rp8.500.000", resti) == "cocok", "RESTI: nominal yang benar dianggap cocok")
+    ok(fee(5000000, "APC Rp5.000.000", resti, fee_seen=[5000000]) == "beda", "pengumuman kenaikan ketahuan walau tarif lama masih tertulis")
+    ok(fee(0, "Gratis", "Biaya publikasi (APC) sebesar IDR 750,000 per artikel") == "beda", "jurnal gratis yang jadi berbayar ketahuan")
+    ok(fee(0, "Gratis", "Content is freely available without charge to the user or institution.") == "tidak terbaca",
+       "gratis untuk pembaca tidak dianggap gratis untuk penulis")
+    ok(fee(0, "Gratis", "Jurnal ini tidak mengenakan biaya pemrosesan dan publikasi") == "cocok", "pernyataan gratis untuk penulis dikenali")
 
     for passed, msg in checks:
         print(("LULUS " if passed else "GAGAL ") + msg)
