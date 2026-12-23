@@ -17,15 +17,20 @@ UA = "Mozilla/5.0 (compatible; CosmisJournalLinkCheck/1.0; +https://github.com/a
 # halaman "tidak ditemukan" yang tetap menjawab 200
 SOFT_404 = re.compile(r"<(title|h1)[^>]*>[^<]{0,80}(404|not found|tidak ditemukan)|page you requested does not exist", re.I)
 
+# situs jurnal yang diretas lalu diisi iklan judi (contoh: JUMAMA dan Polimesin, Des 2026)
+GAMBLING = re.compile(r"slot (?:gacor|online)|situs (?:slot|judi)|judi online|\btogel\b|\bmaxwin\b", re.I)
+
 
 def probe(url, tries=2):
-    """-> (status, keterangan); status: ok | mati | blokir | gagal"""
+    """-> (status, keterangan); status: ok | judi | mati | blokir | gagal"""
     err = ""
     for _ in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 body = r.read(60000).decode("utf-8", "ignore")
+                if GAMBLING.search(body):
+                    return "judi", f"menampilkan situs judi ({r.geturl()[:80]})"
                 return ("mati", "halaman 'tidak ditemukan'") if SOFT_404.search(body) else ("ok", r.geturl())
         except urllib.error.HTTPError as e:
             if e.code in (404, 410):

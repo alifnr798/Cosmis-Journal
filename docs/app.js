@@ -187,7 +187,7 @@
   /** Alamat halaman biaya di situs jurnal, kalau tercatat. */
   function feePage(j) {
     const p = (j.sources || "").split(";")[0].trim();
-    return feeOk(j) && /^\S+\.\S+\/\S+$/.test(p) && !/sinta\./.test(p) ? (/^https?:/.test(p) ? p : "https://" + p) : "";
+    return feeOk(j) && !/PERINGATAN/.test(j.note || "") && /^\S+\.\S+\/\S+$/.test(p) && !/sinta\./.test(p) ? (/^https?:/.test(p) ? p : "https://" + p) : "";
   }
   function feeSource(j) {
     if (j.tier === "PROC") return "";

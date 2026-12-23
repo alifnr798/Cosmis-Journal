@@ -32,7 +32,9 @@ jobs:
         run: python tests/test_update.py
       - name: SEMENTARA uji pengecekan biaya
         continue-on-error: true
-        run: python scripts/check_fees.py --dry-run
+        run: |
+          python scripts/check_fees.py --dry-run
+          python scripts/check_links.py
       - name: Alur aplikasi di browser
         run: |
           pip install -q playwright

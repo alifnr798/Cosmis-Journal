@@ -17,12 +17,13 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_links import GAMBLING  # noqa: E402
 from dbtools import WIB, bump, finalize_files, load_db  # noqa: E402
 
 UA = "CosmisJournal/1.0 (+https://github.com/alifnr798/Cosmis-Journal)"
 CUR = r"(?:IDR|Rp\.?|USD|US\$|\$|EUR|€|euros?|CHF|MYR|RM)"
 NUM = r"\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{2})?(?!\d)|\d+(?:[.,]\d{2})?(?!\d)"
-MONEY = re.compile(rf"{CUR}\W{{0,4}}({NUM})|({NUM})\W{{0,3}}{CUR}(?![a-z])", re.I)
+MONEY = re.compile(rf"{CUR}\W{{0,4}}((?:{NUM})(?:\s?(?:K|ribu|rb|juta|jt)\b)?)|({NUM})\W{{0,3}}{CUR}(?![a-z])", re.I)
 FEE = re.compile(r"charge|\bfees?\b|\bAPC\b|biaya", re.I)
 FREE = re.compile(
     r"(?:not|n't) (?:charge|require|impose)[^.]{0,60}(?:fee|author|submission|publication|processing)|not charge any fee"
@@ -34,6 +35,9 @@ FREE = re.compile(
 
 
 def value(s):
+    unit = re.search(r"(k|ribu|rb|juta|jt)$", s.strip(), re.I)
+    if unit:  # "500K", "1,5 juta"
+        return round(float(re.sub(r"[^\d.]", "", s.replace(",", "."))) * (1e6 if unit[1].lower() in ("juta", "jt") else 1e3))
     s = re.sub(r"(?<=\d)[.,]\d{2}$", "", s.strip())
     return int(re.sub(r"\D", "", s))
 
@@ -65,7 +69,7 @@ def verdict(j, page):
 
 def pages(j):
     out = [p.strip() for p in (j.get("sources") or "").split(";")]
-    out = ["https://" + p if "://" not in p else p for p in out if re.match(r"\S+\.\S+$", p) and not re.search(r"sinta\.|doaj|jope\.|researcher\.life|\.pdf$", p)]
+    out = ["https://" + p if "://" not in p else p for p in out if re.match(r"\S+\.\S+$", p) and "..." not in p and not re.search(r"sinta\.|doaj|jope\.|researcher\.life|\.pdf$", p)]
     return list(dict.fromkeys(out + ([] if out else [j["url"].rstrip("/") + "/about/submissions", j["url"]])))
 
 
@@ -77,15 +81,20 @@ def get(url):
 
 def check(j):
     """-> (status, keterangan, alamat halaman, nominal terlihat)"""
-    best = ("tidak terbaca", "", j["url"], None)
+    best = ("tidak terbaca", "", pages(j)[-1], None)
     for u in pages(j):
         try:
-            s, info, near = verdict(j, get(u))
+            body = get(u)
+            if GAMBLING.search(body):
+                return "judi", "", u, None
+            s, info, near = verdict(j, body)
+            if s == "beda" and u == j["url"]:  # beranda memuat judul artikel dan iklan, bukan halaman biaya
+                s = "tidak terbaca"
         except Exception as e:
             s, info, near = "tidak terbuka", str(e)[:80], None
         if s == "cocok":
             return s, info, u, near
-        if s == "beda" or best[0] != "beda" and s == "tidak terbuka":
+        if s == "beda" or best[0] != "beda" and s == "tidak terbuka" and u == pages(j)[-1]:
             best = (s, info, u, None)
     return best
 
@@ -110,6 +119,8 @@ def main():
     n = len(by("cocok"))
     old = lambda j: f'terakhir dicek {j["fee_checked"]}' if j.get("fee_checked") else "belum punya tanggal cek"  # noqa: E731
     out = [f"### Biaya: {n} dari {len(js)} halaman masih sama dengan database", ""]
+    if by("judi"):
+        out += ["**Menampilkan situs judi, kemungkinan diretas:**", ""] + [f'- {j["name"]}: `{u}`' for j, _, u in by("judi")] + [""]
     out += ["**Mungkin berubah, tolong dibuka:**", ""] + [f'- [{j["name"]}]({u}): database "{j["fee_text"][:90]}", halaman menyebut {i}' for j, i, u in by("beda")] + [""]
     out += ["**Tidak bisa dicek otomatis** (situs menolak, mati, atau nominalnya tidak terbaca):", ""]
     out += [f'- [{j["name"]}]({u}): {i or s}; {old(j)}' for s in ("tidak terbuka", "tidak terbaca") for j, i, u in by(s)]

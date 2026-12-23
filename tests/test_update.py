@@ -167,6 +167,9 @@ def main():
     ok(fee(0, "Gratis", "Biaya publikasi (APC) sebesar IDR 750,000 per artikel") == "beda", "jurnal gratis yang jadi berbayar ketahuan")
     ok(fee(0, "Gratis", "Content is freely available without charge to the user or institution.") == "tidak terbaca",
        "gratis untuk pembaca tidak dianggap gratis untuk penulis")
+    ok(fee(500000, "Rp500.000", "<b>Article Processing Charge:</b> IDR 500K") == "cocok" and fee(2500000, "Rp2,5 juta", "Biaya publikasi Rp 2,5 juta") == "cocok", "500K dan 2,5 juta terbaca")
+    ok(check_fees.GAMBLING.search("Situs Slot Gacor Resmi Jackpot Maxwin") and not check_fees.GAMBLING.search("slotted propeller, time slot allocation"),
+       "situs judi dikenali tanpa salah tuduh istilah teknik")
     ok(fee(0, "Gratis", "Jurnal ini tidak mengenakan biaya pemrosesan dan publikasi") == "cocok", "pernyataan gratis untuk penulis dikenali")
 
     for passed, msg in checks:

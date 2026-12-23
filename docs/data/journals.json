@@ -2,7 +2,7 @@
  "schema": 1,
  "seq": 19,
  "version": "2026.12.24",
- "generated": "2026-12-24T05:06:56+07:00",
+ "generated": "2026-12-24T05:11:37+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -15503,15 +15503,15 @@
     70
    ],
    "review_status": "Estimasi",
-   "url": "https://journal.poltekpelaceh.ac.id/index.php/jumama",
+   "url": "https://sinta.kemdiktisaintek.go.id/journals/profile/17675",
    "issn": [
     "2775-0337",
     "2808-618X"
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4404677439",
-   "sources": null,
-   "note": "Fokus pelayaran; relevan untuk permesinan & sistem kapal.",
+   "sources": "https://journal.poltekpelaceh.ac.id/index.php/jumama/about/submissions",
+   "note": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus.",
    "sinta_until": 2028
   },
   {
@@ -24920,6 +24920,13 @@
     {
      "type": "changed",
      "journal": "Jurnal Maritim Malahayati (JUMAMA)",
+     "field": "Catatan",
+     "old": "Fokus pelayaran; relevan untuk permesinan & sistem kapal.",
+     "new": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
      "field": "Status SINTA",
      "old": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
      "new": "Portal SINTA, 2026-12-24"
@@ -24930,6 +24937,13 @@
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
+     "field": "Link",
+     "old": "https://journal.poltekpelaceh.ac.id/index.php/jumama",
+     "new": "https://sinta.kemdiktisaintek.go.id/journals/profile/17675"
     },
     {
      "type": "changed",
@@ -26372,5 +26386,5 @@
    ]
   }
  ],
- "hash": "c9672e8b869cadb2"
+ "hash": "7e958a57870538a3"
 }
