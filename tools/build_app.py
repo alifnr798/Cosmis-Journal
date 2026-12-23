@@ -27,7 +27,7 @@ def main():
     page = (SRC / "page.html").read_text(encoding="utf-8")
     DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(HEAD + page + TAIL, encoding="utf-8")
-    for f in ("app.js", "config.js", "sw.js", "manifest.webmanifest"):
+    for f in ("app.js", "match.js", "config.js", "sw.js", "manifest.webmanifest"):
         shutil.copy(SRC / f, DOCS / f)
     shutil.copytree(SRC / "icons", DOCS / "icons", dirs_exist_ok=True)
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
@@ -36,9 +36,9 @@ def main():
         shutil.rmtree(ART)
     (ART / "data").mkdir(parents=True)
     (ART / "index.html").write_text(page, encoding="utf-8")
-    for f in ("app.js", "config.js"):
+    for f in ("app.js", "match.js", "config.js"):
         shutil.copy(SRC / f, ART / f)
-    for f in ("journals.js", "journals.json", "version.json"):
+    for f in ("journals.js", "journals.json", "version.json", "profiles.js"):
         shutil.copy(DOCS / "data" / f, ART / "data" / f)
     print("docs/ dan dist-artifact/ siap")
 

@@ -4,7 +4,10 @@ Aplikasi web untuk mencari jurnal Scopus dan SINTA yang cocok dengan naskah tekn
 (hidrodinamika, desain & produksi, struktur, kendali & IoT). Tetap bisa dipakai tanpa internet.
 Saat online, aplikasi memeriksa dan mengunduh database terbaru.
 
-- **Database awal:** 200 jurnal (140 Scopus, 56 SINTA, 4 prosiding), per 8 Oktober 2026.
+- **Pencocokan naskah:** judul dan abstrak dibandingkan dengan judul artikel yang benar-benar terbit di tiap jurnal
+  (data Crossref). Dihitung di perangkat pengguna; naskah tidak dikirim ke mana pun.
+- **Label kepercayaan:** hanya data bertanda ✓ yang punya sumber. Peringkat tanpa sumber ditandai "perkiraan, cek dulu".
+- **Daftar saya:** simpan jurnal, bandingkan berdampingan, catat status submit.
 - **Pembaruan otomatis:** setiap Senin, GitHub menarik data dari OpenAlex, DOAJ, Crossref, dan Scimago (opsional),
   lalu mengajukan perubahan sebagai *Pull Request*. Perubahan baru dipakai setelah Anda menyetujuinya.
 - **Biaya hosting:** Rp0 (GitHub Pages + GitHub Actions gratis untuk repo publik).
@@ -27,7 +30,8 @@ Pada mode ini tombol *Cek pembaruan* tidak berfungsi karena aplikasi dibuka seba
 4. **Settings → Actions → General → Workflow permissions**: pilih *Read and write permissions* dan centang
    *Allow GitHub Actions to create and approve pull requests*, lalu **Save**.
 5. (Disarankan) **Settings → Secrets and variables → Actions → Variables → New repository variable**:
-   nama `CONTACT_EMAIL`, isi email Anda. OpenAlex dan Crossref melayani lebih cepat bila ada email kontak.
+   nama `CONTACT_EMAIL`, isi email Anda. Crossref melayani lebih cepat bila ada email kontak.
+   Di tab **Secrets**, tambahkan `OPENALEX_API_KEY` (gratis di openalex.org/settings/api); tanpa kunci, jatah OpenAlex sangat kecil.
 6. Edit `docs/config.js` (ikon pensil): isi `repo: "NAMA-ANDA/kompas-jurnal"`. Tombol **Kirim lewat GitHub**
    di formulir laporan akan aktif.
 7. Uji pembaruan pertama: **Actions → Pembaruan otomatis database → Run workflow**.
@@ -63,7 +67,13 @@ Senin 08:17 WIB   GitHub Actions menjalankan scripts/update_db.py
                   Aplikasi pengguna yang online menampilkan banner "Database baru tersedia" → Perbarui
 ```
 
+Sejak versi shell v2, aplikasi menerapkan database baru otomatis saat online (bisa dimatikan di menu **Data**).
+Profil topik (`docs/data/profiles.js`) dibangun ulang tiap bulan oleh workflow **Pembaruan bulanan profil topik**.
+
 Aturan pengamannya:
+- **DOAJ tidak bisa mengubah jurnal yang diketahui berbayar menjadi gratis.** Konfliknya masuk *Perlu ditinjau*.
+- **Waktu review yang berubah lebih dari 2x dengan sampel di bawah 30 artikel** juga hanya dilaporkan.
+- **Link situs jurnal yang mati** (404 atau halaman "tidak ditemukan") dilaporkan tiap minggu.
 - **Data yang dicek manual dari situs jurnal tidak ditimpa otomatis.** Kalau DOAJ atau OpenAlex berbeda,
   temuannya masuk bagian *Perlu ditinjau*.
 - **ISSN yang namanya tidak cocok dengan OpenAlex diabaikan dan dilaporkan.**
@@ -114,11 +124,14 @@ Lihat `data-sources/README.md`. Unduh CSV dari scimagojr.com setahun sekali, ung
 | Path | Fungsi |
 |---|---|
 | `docs/` | Aplikasi yang di-hosting (`index.html`, `app.js`, `sw.js`, `config.js`, `data/`) |
-| `src/` | Sumber `page.html` dan `app.js`. Jalankan `python tools/build_app.py` untuk menyalinnya ke `docs/` |
+| `src/` | Sumber aplikasi. **Edit di sini**, lalu jalankan `python tools/build_app.py` untuk menyalinnya ke `docs/` |
+| `src/match.js` | Mesin pencocokan naskah + kamus istilah Indonesia-Inggris |
+| `scripts/build_profiles.py` | Bangun profil topik dari judul artikel Crossref |
+| `scripts/check_links.py` | Cari link jurnal yang mati |
 | `scripts/update_db.py` | Pembaruan otomatis (`--dry-run` untuk laporan saja) |
 | `scripts/finalize_db.py` | Validasi + versi + changelog setelah edit manual |
 | `scripts/dbtools.py` | Fungsi bersama (hash, diff, bump versi, tulis `journals.js` dan `version.json`) |
-| `tests/` | `test_update.py` (logika pembaruan, tanpa internet), `ui_flow.py` dan `ui_smoke.py` (uji browser, Playwright) |
+| `tests/` | `test_update.py` (logika pembaruan, tanpa internet), `ui_flow.py` dan `ui_smoke.py` (uji browser, Playwright), `match_eval.py` (ukur mutu pencocokan). Berjalan otomatis di tiap PR |
 
-Setiap kali mengubah `index.html` atau `app.js`, naikkan nomor `SHELL` di `docs/sw.js` (mis. `kjp-shell-v2`).
+Setiap kali mengubah isi `src/`, naikkan nomor `SHELL` di `src/sw.js` (mis. `kjp-shell-v3`).
 Dengan begitu, aplikasi yang sudah terpasang menampilkan tombol *Muat ulang* untuk versi baru.

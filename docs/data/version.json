@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "seq": 16,
- "version": "2026.12.21",
- "generated": "2026-12-21T14:28:44+07:00",
+ "seq": 17,
+ "version": "2026.12.23",
+ "generated": "2026-12-23T14:08:08+07:00",
  "count": 207,
- "hash": "371140251b8e9c17",
- "summary": "Pembaruan otomatis: 53 perubahan pada 47 jurnal.",
- "changes": 53
+ "hash": "9438fcf9857458cd",
+ "summary": "Kembalikan JAREE ke berbayar, perbaiki 3 link mati, isi biaya, ISSN, dan SINTA JTE UNNES dari situs jurnal.",
+ "changes": 19
 }

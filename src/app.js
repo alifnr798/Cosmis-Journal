@@ -1,4 +1,4 @@
-/* Kompas Jurnal Perkapalan - aplikasi rekomendasi jurnal (offline + pembaruan online).
+/* Cosmis Journal - aplikasi rekomendasi jurnal (offline + pembaruan online).
  * Tanpa library eksternal. Data: data/journals.js (bawaan) + database tersimpan di browser.
  */
 (function () {
@@ -66,7 +66,7 @@
   // ------------------------------------------------------------------ state
   const S = {
     db: null, source: "bawaan", remote: null, shown: PAGE, excluded: new Set(), results: [], hiddenCount: 0,
-    regex: [], persisted: null,
+    regex: [], persisted: null, match: null, act: {}, find: "", view: "rec",
   };
 
   // ------------------------------------------------------------------ utilitas tampilan
@@ -98,11 +98,23 @@
   function tierLabel(j) {
     switch (j.tier) {
       case "Q1": case "Q2": case "Q3": case "Q4": return "Scopus " + j.tier;
+case "X": return "Belum terindeks";
       case "Q?": return "Scopus";
       case "PROC": return "Prosiding Scopus";
       case "S?": return "SINTA ?";
       default: return j.sinta ? "SINTA " + j.sinta.slice(1) : (j.tier === "S12" ? "SINTA 1-2" : j.tier === "S34" ? "SINTA 3-4" : "SINTA 5-6");
     }
+  }
+  /** Peringkat punya sumber? "Perkiraan" dan "Perlu konfirmasi" berarti belum. */
+  function rankOk(j) {
+    if (/^Q[1-4]$/.test(j.tier)) return !!j.quartile_src && !/^perkiraan/i.test(j.quartile_src);
+    if (j.tier.startsWith("S")) return j.tier !== "S?" && !/perlu konfirmasi/i.test(j.sinta_status || "");
+    return j.tier === "PROC";
+  }
+  const hasRank = (j) => j.tier !== "Q?" && j.tier !== "S?" && j.tier !== "X";
+  function tierBadge(j) {
+    const est = hasRank(j) && !rankOk(j);
+    return `<span class="${tierClass(j)}${est ? " est" : ""}">${esc(tierLabel(j))}</span>${est ? '<span class="est-note">peringkat perkiraan, cek dulu</span>' : ""}`;
   }
   function tierClass(j) {
     if (j.tier === "Q1") return "tier q1";
@@ -112,7 +124,7 @@
   }
   function feeLabel(j, cur) {
     if (j.tier === "PROC") return { v: "Ikut biaya konferensi", s: "" };
-    if (j.fee_amount == null) return { v: "Belum pasti", s: "cek situs jurnal" };
+    if (j.fee_amount == null) return { v: SAYS_PAID.test(j.fee_text || "") ? "Berbayar, nominal belum pasti" : "Belum pasti", s: "" };
     if (j.fee_amount === 0) {
       const hyb = /hybrid|langganan/i.test(j.access);
       return { v: hyb ? "Gratis (jalur langganan)" : "Gratis", s: hyb && j.oa_optional_usd ? "OA opsional USD " + nf0.format(j.oa_optional_usd) : "" };
@@ -121,13 +133,33 @@
     const orig = money(j.fee_amount, j.fee_currency);
     let conv = "";
     if (usd != null) {
-      if (cur === "IDR" && j.fee_currency !== "IDR") conv = "≈ Rp" + nf0.format(usd * (S.db.fx_per_usd.IDR || 16500));
+      if (cur === "IDR" && j.fee_currency !== "IDR") conv = "≈ Rp" + nf0.format(Math.round(usd * (S.db.fx_per_usd.IDR || 16500) / 5e4) * 5e4);
       if (cur === "USD" && j.fee_currency !== "USD") conv = "≈ USD " + nf0.format(usd);
     }
     return { v: orig, s: conv };
   }
   const verified = (s) => /^Terverifikasi/i.test(s || "");
-
+  const SAYS_PAID = /tidak gratis|author pays|apc berlaku|\bada\b.{0,20}biaya|berbayar/i;
+  function feeSource(j) {
+    if (j.tier === "PROC") return "";
+    if (verified(j.fee_status)) return /DOAJ/.test(j.fee_status) ? "✓ menurut DOAJ" : "✓ dicek di situs jurnal";
+    if (j.fee_amount == null) return "cek situs jurnal";
+    return /^indikatif/i.test(j.fee_status || "") ? "indikatif, cek situs jurnal" : "belum dicek di situs jurnal";
+  }
+  function reviewInfo(j) {
+    if (/^belum diverifikasi/i.test(j.review_status || "")) return { v: "Tidak diketahui", s: "", ok: false };
+    const m = j.accept_months, v = `${nf1.format(m[0])}-${nf1.format(m[1])} bln`;
+    const c = /Crossref: median (\d+) hari.*?n=(\d+)/.exec(j.review_status || "");
+    if (c) return { v, s: `✓ dihitung dari ${c[2]} artikel`, ok: true };
+    return verified(j.review_status) ? { v, s: "✓ data jurnal", ok: true } : { v, s: "perkiraan kasar", ok: false };
+  }
+  function acceptInfo(j) {
+    const a = j.acceptance;
+    if (a[0] === a[1]) return { v: a[0] + "%", s: "✓ data jurnal", ok: true };
+    if (a[1] - a[0] >= 90) return { v: "Tidak diketahui", s: "", ok: false };
+    const c = (a[0] + a[1]) / 2;
+    return { v: c <= 23 ? "Sangat ketat" : c <= 35 ? "Ketat" : c <= 45 ? "Sedang" : "Longgar", s: `kira-kira ${a[0]}-${a[1]}%, tebakan per kelas jurnal`, ok: false };
+  }
   // ------------------------------------------------------------------ kata kunci
   function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   function buildRegex() {
@@ -148,7 +180,7 @@
     cheap: { rel: 0.4, rep: 0.2, cost: 0.3, speed: 0.1 },
     fast: { rel: 0.4, rep: 0.2, cost: 0.1, speed: 0.3 },
   };
-  const REP = { Q1: 1, Q2: 0.8, Q3: 0.55, Q4: 0.35, "Q?": 0.5, PROC: 0.25, "S?": 0.25 };
+  const REP = { Q1: 1, Q2: 0.8, Q3: 0.55, Q4: 0.35, "Q?": 0.5, PROC: 0.25, "S?": 0.25,"X": 0.15 };
   function repScore(j) {
     if (REP[j.tier] != null && !j.tier.startsWith("S")) return REP[j.tier];
     const lv = { S1: 0.55, S2: 0.5, S3: 0.38, S4: 0.3, S5: 0.22, S6: 0.15 }[j.sinta];
@@ -181,49 +213,81 @@
       tiers: fd.getAll("tier"),
       cost: fd.get("cost"), costMax: Number($("#cost-max").value), incUnknown: $("#inc-unknown").checked,
       wait: Number(fd.get("wait")), prio: fd.get("prio"), langId: $("#lang-id").checked, verified: $("#verified").checked,
-      cur: fd.get("cur"),
+      rankOk: $("#rank-ok").checked, cur: fd.get("cur"),
     };
+  }
+
+  /** Kecocokan 0..1: 80% kemiripan dengan judul artikel terbitan jurnal, 20% kata kunci bidang. */
+  function relevance(j, tags, matched, R) {
+    const tagRel = tags.length ? (0.8 * matched.length / tags.length + 0.2 * Math.min(1, matched.length / j.tags.length * 3)) : 0;
+    const text = R && R.rel[j.id] != null ? R.rel[j.id] : null;
+    const base = text == null ? (R && R.any ? 0.6 * tagRel : tagRel) : tags.length ? 0.8 * text + 0.2 * tagRel : text;
+    return { text, rel: 0.9 * base + (j.maritime ? 0.1 : 0) };
   }
 
   function compute() {
     const F = readForm();
-    const tags = detect(F.q).filter((t) => !S.excluded.has(t));
-    renderDetected(detect(F.q));
+    const detected = detect(F.q);
+    const tags = detected.filter((t) => !S.excluded.has(t));
+    renderDetected(detected);
     const W = WEIGHTS[F.prio] || WEIGHTS.balanced;
     const tier = new Set(F.tiers);
+    const R = S.match && F.q.trim() ? S.match.rank(F.q) : null;
+    if (R) R.any = Object.keys(R.rel).length > 0;
+    const topical = tags.length > 0 || !!(R && R.any);
+    const find = S.find.trim().toLowerCase();
     const out = [];
     let hidden = 0;
     for (const j of S.db.journals) {
-      if (!tier.has(j.tier)) continue;
-      if (F.fields.length && !j.fields.some((x) => F.fields.includes(x))) continue;
-      const u = feeUSD(j);
-      if (F.cost === "free" && j.fee_amount !== 0) continue;
-      if (F.cost === "max") {
-        if (j.fee_amount == null || j.tier === "PROC") { if (!F.incUnknown) continue; } else if (u > F.costMax) continue;
-      }
-      if (F.cost === "all" && !F.incUnknown && (j.fee_amount == null)) continue;
-      if (F.verified && !verified(j.fee_status)) continue;
-      if (F.wait && mid(j) > F.wait) continue;
-      if (F.langId && !j.lang_id) continue;
-      let rel, matched = [];
-      if (tags.length) {
-        matched = j.tags.filter((t) => tags.includes(t));
-        if (!matched.length) { hidden++; continue; }
-        const coverage = matched.length / tags.length;
-        const precision = Math.min(1, (matched.length / j.tags.length) * 3);
-        rel = 0.65 * coverage + 0.15 * precision + (j.maritime ? 0.2 : 0);
+      if (find) {
+        if (![j.name, j.publisher].concat(j.issn || []).some((x) => String(x || "").toLowerCase().includes(find))) continue;
       } else {
-        rel = j.maritime ? 0.75 : 0.5;
+        if (!tier.has(j.tier)) continue;
+        if (F.fields.length && !j.fields.some((x) => F.fields.includes(x))) continue;
+        const u = feeUSD(j);
+        if (F.cost === "free" && j.fee_amount !== 0) continue;
+        if (F.cost === "max") {
+          if (j.fee_amount == null || j.tier === "PROC") { if (!F.incUnknown) continue; } else if (u > F.costMax) continue;
+        }
+        if (F.cost === "all" && !F.incUnknown && (j.fee_amount == null)) continue;
+        if (F.verified && !verified(j.fee_status)) continue;
+        if (F.rankOk && !(hasRank(j) && rankOk(j))) continue;
+        if (F.wait && mid(j) > F.wait) continue;
+        if (F.langId && !j.lang_id) continue;
       }
-      const parts = { rel, rep: repScore(j), cost: costScore(j), speed: speedScore(j) };
+      const matched = j.tags.filter((t) => tags.includes(t));
+      let rel = j.maritime ? 0.75 : 0.5, text = null;
+      if (topical) {
+        ({ rel, text } = relevance(j, tags, matched, R));
+        if (!find && !matched.length && !(text >= 0.3)) { hidden++; continue; }
+      }
+      // data perkiraan ditarik ke nilai tengah supaya tidak mengungguli data yang benar-benar terukur
+      const sp = speedScore(j);
+      const parts = {
+        rel, rep: repScore(j) * (hasRank(j) && !rankOk(j) ? 0.9 : 1), cost: costScore(j),
+        speed: reviewInfo(j).ok ? sp : 0.5 + (sp - 0.5) * 0.5,
+      };
       const score = Math.round(100 * (W.rel * parts.rel + W.rep * parts.rep + W.cost * parts.cost + W.speed * parts.speed));
-      out.push({ j, score, matched, parts });
+      out.push({ j, score, matched, parts, terms: (R && text >= 0.3 && R.terms[j.id]) || [] });
     }
     out.sort((a, b) => b.score - a.score || b.parts.rep - a.parts.rep || a.j.name.localeCompare(b.j.name));
-    S.results = out; S.hiddenCount = hidden; S.form = F; S.tags = tags;
+    S.results = out; S.hiddenCount = hidden; S.form = F; S.tags = tags; S.weights = W; S.topical = topical;
     renderAdvSummary(F);
     savePrefs(F);
     renderResults();
+  }
+
+  function loadProfiles() {
+    if (!window.KJPMatch) return;
+    const el = document.createElement("script");
+    el.src = "data/profiles.js";
+    el.onload = () => {
+      const P = window.__KJP_PROFILES__;
+      if (!P || !P.j) return;
+      S.match = window.KJPMatch.create(P); S.act = P.act || {}; S.profiles = P;
+      compute(); renderSaved();
+    };
+    document.head.appendChild(el); // gagal dimuat = tetap memakai kata kunci bidang
   }
 
   // ------------------------------------------------------------------ render
@@ -231,7 +295,7 @@
     const names = { H: "Hidrodinamika", D: "Desain", S: "Struktur", K: "Kendali & IoT" };
     const bits = [];
     bits.push(F.fields.length ? F.fields.map((f) => names[f]).join(", ") : "semua bidang");
-    bits.push(F.tiers.length === 10 ? "semua indeksasi" : F.tiers.length + " tingkat indeksasi");
+    bits.push(F.tiers.length === 11 ? "semua indeksasi" : F.tiers.length + " tingkat indeksasi");
     bits.push(F.cost === "free" ? "gratis saja" : F.cost === "max" ? "biaya maks USD " + nf0.format(F.costMax) : "semua biaya");
     if (F.wait) bits.push("tunggu maks " + F.wait + " bln");
     bits.push({ balanced: "seimbang", rep: "utamakan reputasi", cheap: "utamakan hemat", fast: "utamakan cepat" }[F.prio]);
@@ -248,65 +312,162 @@
 
   function reasons(r) {
     const j = r.j, out = [];
-    r.matched.slice(0, 4).forEach((t) => out.push(`<span>${esc(S.db.taxonomy[t].label)}</span>`));
-    if (j.maritime) out.push("<span>Jurnal khusus maritim</span>");
-    if (j.fee_amount === 0) out.push("<span>Bisa terbit gratis</span>");
-    if (mid(j) <= 2) out.push("<span>Proses cepat</span>");
-    (S.db.picks[j.id] || []).slice(0, 2).forEach((p) => out.push(`<span class="pick">Pilihan kurasi: ${esc(p)}</span>`));
+    if (r.terms.length) out.push(`<span class="ev">Sering terbit di sini: ${esc(r.terms.slice(0, 4).join(", "))}</span>`);
+    else r.matched.slice(0, 4).forEach((t) => out.push(`<span>${esc(S.db.taxonomy[t].label)}</span>`));
+    if (j.maritime) out.push("<span>Khusus maritim</span>");
+    if (j.lang_id) out.push("<span>Terima bahasa Indonesia</span>");
+    (S.db.picks[j.id] || []).slice(0, 1).forEach((p) => out.push(`<span class="pick">Pilihan kurasi: ${esc(p)}</span>`));
     return out.join("");
+  }
+  function warnings(j) {
+    const m = /PERINGATAN[^:]*:\s*(.+)/.exec(j.note || "");
+    return m ? `<p class="warn-line">${esc(m[1].charAt(0).toUpperCase() + m[1].slice(1))}</p>` : "";
+  }
+  const stat = (k, v, s, ok) => `<div class="stat"><div class="k">${k}</div><div class="v">${esc(v)}</div><div class="s${ok ? " ok" : ""}">${esc(s)}</div></div>`;
+  function saveBtn(j) {
+    const on = !!S.saved[j.id];
+    return `<button class="btn small${on ? " on" : ""}" type="button" data-act="save" aria-pressed="${on}">${on ? "★ Tersimpan" : "☆ Simpan"}</button>`;
   }
 
   function card(r, i) {
-    const j = r.j, F = S.form;
-    const fee = feeLabel(j, F.cur);
-    const m = j.accept_months, a = j.acceptance;
-    const revOk = verified(j.review_status);
-    const feeOk = verified(j.fee_status);
-    return `<article class="card" data-id="${j.id}">
+    const j = r.j;
+    const fee = feeLabel(j, S.form.cur), rv = reviewInfo(j), ac = acceptInfo(j);
+    return `<article class="card" data-id="${esc(j.id)}">
       <div class="rank">${i + 1}</div>
       <div class="card-main">
         <h3>${esc(j.name)}</h3>
-        <div class="meta"><span class="${tierClass(j)}">${esc(tierLabel(j))}</span><span>${esc(j.publisher)}</span>
+        <div class="meta">${tierBadge(j)}<span>${esc(j.publisher)}</span>
           <span class="fields" title="Bidang">${["H", "D", "S", "K"].map((f) => `<span class="${j.fields.includes(f) ? "on" : ""}">${f}</span>`).join("")}</span></div>
+        ${warnings(j)}
         <div class="stats">
-          <div class="stat"><div class="k">Biaya</div><div class="v">${esc(fee.v)}</div><div class="s${feeOk ? " ok" : ""}">${feeOk ? "✓ terverifikasi" : esc(fee.s || (j.fee_amount == null ? "" : "pola penerbit"))}${feeOk && fee.s ? " · " + esc(fee.s) : ""}</div></div>
-          <div class="stat"><div class="k">Submit sampai diterima</div><div class="v mono">${nf1.format(m[0])}-${nf1.format(m[1])} bln</div><div class="s${revOk ? " ok" : ""}">${revOk ? "✓ data jurnal" : "estimasi"}</div></div>
-          <div class="stat"><div class="k">Acceptance rate</div><div class="v mono">${a[0] === a[1] ? a[0] + "%" : a[0] + "-" + a[1] + "%"}</div><div class="s${a[0] === a[1] ? " ok" : ""}">${a[0] === a[1] ? "✓ data jurnal" : "estimasi"}</div></div>
+          ${stat("Biaya penulis", fee.v, [fee.s, feeSource(j)].filter(Boolean).join(" · "), verified(j.fee_status))}
+          ${stat("Submit sampai diterima", rv.v, rv.s, rv.ok)}
+          ${stat("Seleksi", ac.v, ac.s, ac.ok)}
         </div>
         <div class="why">${reasons(r)}</div>
         <div class="card-actions">
-          <a class="btn small" href="${esc(j.url)}" target="_blank" rel="noopener">Buka situs ↗</a>
+          ${saveBtn(j)}
+          <a class="btn small" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Buka situs ↗</a>
           <button class="btn small" type="button" data-act="detail" aria-expanded="false">Detail</button>
-          <button class="btn small ghost" type="button" data-act="report">Laporkan perubahan</button>
         </div>
       </div>
       <div class="score" title="Skor rekomendasi (0-100)"><b>${r.score}</b><div class="meter"><i style="width:${r.score}%"></i></div><small>skor</small></div>
       <div class="details" hidden></div>
     </article>`;
   }
+  const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 
-  function detailHTML(j) {
+  /** Tautan untuk mengecek sendiri di sumber resmi. */
+  function checkLinks(j) {
+    const issn = (j.issn || [])[0], L = [];
+    if (issn && (j.tier.startsWith("Q") || j.tier === "X")) L.push(["Kuartil di Scimago", "https://www.scimagojr.com/journalsearch.php?q=" + issn.replace("-", "")]);
+    if (j.tier.startsWith("S") || j.sinta) L.push(["Peringkat di SINTA", "https://sinta.kemdiktisaintek.go.id/journals?q=" + encodeURIComponent(j.name.replace(/\(.*?\)/g, "").trim())]);
+    if (issn && /OA|open/i.test(j.access || "")) L.push(["Biaya di DOAJ", "https://doaj.org/toc/" + issn]);
+    if (issn) L.push(["Identitas di ISSN Portal", "https://portal.issn.org/resource/ISSN/" + issn]);
+    return L.map(([t, u]) => `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`).join("");
+  }
+
+  function detailHTML(r) {
+    const j = r.j;
+    const bars = [["Kecocokan naskah", "rel"], ["Peringkat", "rep"], ["Biaya", "cost"], ["Kecepatan", "speed"]].map(([t, k]) =>
+      `<div class="bar"><span>${t}</span><span class="meter"><i style="width:${Math.round(r.parts[k] * 100)}%"></i></span><span class="mono">${Math.round(r.parts[k] * 100)}</span><small>bobot ${Math.round(S.weights[k] * 100)}%</small></div>`).join("");
     const rows = [
-      ["Indeksasi", j.index], ["Kuartil Scopus", j.quartile ? `${j.quartile} (${j.quartile_src || "-"})` : null],
-      ["Status SINTA", j.sinta_status], ["Penerbit", j.publisher], ["Negara", j.country], ["Bahasa naskah", j.lang],
-      ["Model akses", j.access], ["Biaya (keterangan)", j.fee_text], ["Status data biaya", j.fee_status],
-      ["Keputusan awal", j.first_decision], ["Status data review", j.review_status],
+      ["Indeksasi", j.index], ["Kuartil Scopus", j.quartile ? `${j.quartile} (${j.quartile_src || "sumber belum dicatat"})` : null],
+      ["Status SINTA", j.sinta_status], ["Negara", j.country], ["Bahasa naskah", j.lang],
+      ["Model akses", j.access], ["Biaya", j.fee_text], ["Sumber data biaya", j.fee_status],
+      ["Keputusan awal", j.first_decision], ["Sumber data review", j.review_status], ["Terbit setahun terakhir", S.act[j.id] ? `${nf0.format(S.act[j.id])} artikel (Crossref)` : null],
       ["ISSN", j.issn && j.issn.length ? j.issn.join(", ") : null],
       ["Kata kunci", j.tags.map((t) => S.db.taxonomy[t] ? S.db.taxonomy[t].label : t).join(", ")],
       ["Sumber verifikasi", j.sources], ["Catatan", j.note],
-    ].filter((r) => r[1]);
-    return `<dl>${rows.map((r) => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>`;
+    ].filter((x) => x[1]);
+    return `<h4>Asal skor ${r.score}</h4><div class="bars">${bars}</div>
+      ${r.terms.length && j.issn && j.issn.length ? `<h4>Artikel serupa di jurnal ini</h4><div class="similar"><button class="btn small" type="button" data-act="similar">Cari artikel serupa</button><p class="hint">Butuh internet. Yang dikirim ke Crossref hanya istilah kunci, bukan naskah Anda.</p></div>` : ""}
+      <h4>Cek sendiri di sumber resmi</h4><div class="row">${checkLinks(j)}</div>
+      <h4>Data lengkap</h4><dl>${rows.map((x) => `<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>
+      <button class="btn small" type="button" data-act="report">Laporkan data yang salah</button>`;
+  }
+
+  async function findSimilar(r, box) {
+    box.innerHTML = '<p class="hint">Mencari di Crossref…</p>';
+    try {
+      const u = new URL(`https://api.crossref.org/journals/${r.j.issn[0]}/works`);
+      u.search = new URLSearchParams({ "query.bibliographic": r.terms.join(" "), rows: "5", select: "title,DOI,published" });
+      const res = await fetch(u); if (!res.ok) throw new Error("HTTP " + res.status);
+      const items = (await res.json()).message.items.filter((x) => x.title && x.title[0]);
+      const plain = (t) => new DOMParser().parseFromString(t, "text/html").body.textContent;
+      box.innerHTML = items.length ? `<ol>${items.map((x) => `<li><a href="https://doi.org/${esc(x.DOI)}" target="_blank" rel="noopener">${esc(plain(x.title[0]))}</a> <span class="hint">${esc((((x.published || {})["date-parts"] || [[]])[0] || [])[0] || "")}</span></li>`).join("")}</ol>`
+        : '<p class="hint">Crossref tidak menemukan artikel yang mirip.</p>';
+    } catch (e) {
+      box.innerHTML = '<button class="btn small" type="button" data-act="similar">Coba lagi</button><p class="hint">Crossref tidak dapat dihubungi. Periksa koneksi internet.</p>';
+    }
+  }
+
+  // ------------------------------------------------------------------ daftar saya & pembanding
+  const STATUS = ["Rencana", "Disubmit", "Revisi", "Diterima", "Ditolak"];
+  S.saved = prefs.get("saved", {}) || {};
+  function persistSaved() { prefs.set("saved", S.saved); renderSaved(); }
+  function toggleSave(j) {
+    if (S.saved[j.id]) delete S.saved[j.id]; else S.saved[j.id] = { status: "Rencana", date: "", note: "" };
+    persistSaved();
+  }
+  const savedJournals = () => Object.keys(S.saved).map((id) => S.db.journals.find((j) => j.id === id)).filter(Boolean);
+  function waiting(j, v) {
+    if (!v.date || !(v.status === "Disubmit" || v.status === "Revisi")) return "";
+    const d = Math.floor((Date.now() - new Date(v.date + "T00:00")) / 864e5);
+    if (d < 0) return "";
+    const rv = reviewInfo(j), late = rv.ok && d > j.accept_months[1] * 30.44;
+    return `<p class="${late ? "warn-line" : "hint"}">Hari ke-${d} sejak submit. Biasanya diterima dalam ${esc(rv.v)}${rv.ok ? "" : " (perkiraan kasar)"}.${late ? " Sudah lewat kisaran biasa; wajar menanyakan status ke editor." : ""}</p>`;
+  }
+  function renderSaved() {
+    const js = savedJournals();
+    $("#saved-count").textContent = js.length ? String(js.length) : "";
+    $("#btn-compare").hidden = js.length < 2;
+    $("#saved-list").innerHTML = js.length ? js.map((j) => {
+      const v = S.saved[j.id];
+      return `<article class="card saved" data-id="${esc(j.id)}"><div class="card-main">
+        <h3>${esc(j.name)}</h3><div class="meta">${tierBadge(j)}<span>${esc(feeLabel(j, (S.form || {}).cur).v)}</span></div>
+        <div class="track"><label>Status <select data-f="status">${STATUS.map((x) => `<option${x === v.status ? " selected" : ""}>${x}</option>`).join("")}</select></label>
+        <label>Tanggal submit <input type="date" data-f="date" value="${esc(v.date)}"></label>
+        <label class="wide">Catatan <input data-f="note" value="${esc(v.note)}" placeholder="mis. nomor naskah, nama editor"></label></div>
+        <div class="wait">${waiting(j, v)}</div>
+        <div class="card-actions"><a class="btn small" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Buka situs ↗</a>
+        <button class="btn small" type="button" data-act="save">Hapus dari daftar</button></div></div></article>`;
+    }).join("") : '<div class="empty"><p><strong>Daftar masih kosong.</strong> Ketuk ☆ Simpan pada jurnal di tab Rekomendasi untuk membandingkan dan mencatat status submit.</p></div>';
+  }
+  function setView(v) {
+    S.view = v;
+    $$("#views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+    $("#view-rec").hidden = v !== "rec"; $("#view-saved").hidden = v !== "saved";
+    if (v === "saved") renderSaved(); else compute();
+  }
+  function openCompare() {
+    const js = savedJournals(), cur = S.form.cur;
+    const rank = S.match && S.form.q.trim() ? S.match.rank(S.form.q) : null;
+    const rows = [
+      ["Peringkat", (j) => tierLabel(j), (j) => (hasRank(j) && rankOk(j) ? "✓ bersumber" : "perlu dicek")],
+      ["Kecocokan naskah", (j) => (rank && rank.rel[j.id] != null ? Math.round(100 * rank.rel[j.id]) + "/100" : "-"), () => ""],
+      ["Biaya penulis", (j) => feeLabel(j, cur).v, (j) => [feeLabel(j, cur).s, feeSource(j)].filter(Boolean).join(" · ")],
+      ["Submit sampai diterima", (j) => reviewInfo(j).v, (j) => reviewInfo(j).s],
+      ["Seleksi", (j) => acceptInfo(j).v, (j) => acceptInfo(j).s],
+      ["Artikel per tahun", (j) => (S.act[j.id] ? nf0.format(S.act[j.id]) : "-"), () => ""],
+      ["Bahasa", (j) => j.lang, () => ""], ["Penerbit", (j) => j.publisher, () => ""],
+    ];
+    $("#compare-table").innerHTML = `<thead><tr><td></td>${js.map((j) => `<th scope="col">${esc(j.name)}</th>`).join("")}</tr></thead><tbody>` +
+      rows.map(([t, v, n]) => `<tr><th scope="row">${t}</th>${js.map((j) => `<td>${esc(v(j))}${n(j) ? `<small>${esc(n(j))}</small>` : ""}</td>`).join("")}</tr>`).join("") + "</tbody>";
+    openDlg("#dlg-compare");
   }
 
   function renderResults() {
     const list = $("#list"), F = S.form;
     const n = S.results.length;
     const prioName = { balanced: "seimbang", rep: "reputasi", cheap: "hemat biaya", fast: "proses cepat" }[F.prio];
-    $("#res-summary").innerHTML = n
+    $("#res-summary").innerHTML = S.find.trim() ? (n ? `<strong>${n}</strong> jurnal cocok dengan nama "${esc(S.find.trim())}". Filter diabaikan selama mencari nama.` : `Tidak ada jurnal bernama "${esc(S.find.trim())}" di database.`) : n
       ? `<strong>${n}</strong> jurnal sesuai kriteria, diurutkan berdasarkan prioritas <strong>${prioName}</strong>.` +
-        (S.tags.length ? ` Kata kunci: ${S.tags.map((t) => esc(S.db.taxonomy[t].label)).join(", ")}.` : "")
+        (S.match && S.topical ? " Naskah dicocokkan dengan judul artikel yang terbit di tiap jurnal." : "")
       : "Tidak ada jurnal yang memenuhi semua kriteria.";
-    if (!n) {
+    if (!n && S.find.trim()) {
+      list.innerHTML = '<div class="empty"><p><strong>Jurnal belum ada di database.</strong> Usulkan lewat tombol "Laporkan jurnal yang belum ada".</p></div>';
+    } else if (!n) {
       list.innerHTML = `<div class="empty"><p><strong>Belum ada yang cocok.</strong> Coba longgarkan batas biaya atau waktu tunggu, centang lebih banyak tingkat indeksasi, atau kurangi bidang yang dipilih.</p></div>`;
     } else {
       list.innerHTML = S.results.slice(0, S.shown).map(card).join("");
@@ -314,9 +475,9 @@
     $("#btn-more").hidden = n <= S.shown;
     $("#btn-more").textContent = `Tampilkan ${Math.min(PAGE, n - S.shown)} lagi (dari ${n})`;
     const hn = $("#hidden-note");
-    if (S.hiddenCount && S.tags.length) {
+    if (S.hiddenCount && !S.find.trim()) {
       hn.hidden = false;
-      hn.textContent = `${S.hiddenCount} jurnal lain lolos filter tetapi tidak cocok dengan kata kunci naskah, jadi tidak ditampilkan. Kosongkan kotak kata kunci untuk melihat semuanya.`;
+      hn.textContent = `${S.hiddenCount} jurnal lain lolos filter tetapi topiknya tidak cocok dengan naskah, jadi tidak ditampilkan. Kosongkan kotak kata kunci untuk melihat semuanya.`;
     } else hn.hidden = true;
   }
 
@@ -352,6 +513,7 @@
       prefs.set("lastCheck", new Date().toISOString());
       if (typeof v.seq === "number" && v.seq > S.db.seq) {
         S.remote = v;
+        if (!manual && prefs.get("autoUpdate", true)) { await applyUpdate(); return; }
         $("#update-text").innerHTML = `Database baru tersedia: <strong>v${esc(v.version)}</strong> (${fmtDate(v.generated)}), ${v.count} jurnal. ${esc(v.summary || "")}`;
         $("#update-banner").hidden = false;
       } else if (manual) {
@@ -388,7 +550,7 @@
     await store.set("dbSource", source);
     requestPersist();
     prefs.set("prevSeq", prevSeq);
-    buildRegex(); fillDatalist(); renderStatus(); compute();
+    buildRegex(); fillDatalist(); renderStatus(); compute(); renderSaved();
   }
 
   async function requestPersist() {
@@ -423,6 +585,9 @@
     const rows = [
       ["Versi database", `v${S.db.version} (urutan ${S.db.seq})`], ["Tanggal data", fmtDate(S.db.generated)],
       ["Jumlah jurnal", S.db.journals.length], ["Asal data", S.source],
+      ["Peringkat bersumber", (() => { const q = S.db.journals.filter(hasRank); return `${q.filter(rankOk).length} dari ${q.length} jurnal`; })()],
+      ["Biaya terverifikasi", `${S.db.journals.filter((j) => verified(j.fee_status)).length} dari ${S.db.journals.length} jurnal`],
+      ["Profil topik", S.profiles ? `${Object.keys(S.profiles.j).length} jurnal, dari judul artikel per ${fmtDate(S.profiles.generated)}` : "Belum termuat (memakai kata kunci bidang)"],
       ["Pembaruan terakhir dicek", lastCheck ? new Date(lastCheck).toLocaleString("id-ID") : "Belum pernah"],
       ["Sumber pembaruan", location.protocol === "file:" ? "Tidak tersedia (dibuka dari file lokal)" : updateUrl("version.json")],
       ["Penyimpanan permanen", persisted === true ? "Aktif" : persisted === false ? "Belum aktif (install aplikasi agar lebih awet)" : "Tidak diketahui"],
@@ -430,6 +595,7 @@
     ];
     $("#data-info").innerHTML = rows.map((r) => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("");
     $("#import-confirm").hidden = true; $("#reset-confirm").hidden = true;
+    $("#auto-update").checked = prefs.get("autoUpdate", true);
     openDlg("#dlg-data");
   }
 
@@ -451,7 +617,7 @@
   }
 
   function exportDb() {
-    saveFile(`kompas-jurnal-v${S.db.version}.json`, JSON.stringify(S.db), "application/json");
+    saveFile(`cosmis-journal-v${S.db.version}.json`, JSON.stringify(Object.assign({}, S.db, { daftar_saya: S.saved })), "application/json");
   }
 
   function importDb(file) {
@@ -462,7 +628,7 @@
       const box = $("#import-confirm");
       if (!validDb(d)) {
         box.hidden = false;
-        box.innerHTML = "<p>File ini bukan database Kompas Jurnal yang valid. Pilih file hasil <em>Ekspor database</em>.</p>";
+        box.innerHTML = "<p>File ini bukan database Cosmis Journal yang valid. Pilih file hasil <em>Ekspor database</em>.</p>";
         return;
       }
       const older = d.seq < S.db.seq;
@@ -470,7 +636,10 @@
       box.innerHTML = `<p>File berisi database <strong>v${esc(d.version)}</strong> (${d.journals.length} jurnal). ` +
         (older ? `Versi ini <strong>lebih lama</strong> daripada yang sedang dipakai (v${esc(S.db.version)}).` : "Versi ini sama atau lebih baru.") +
         ` Pakai database ini?</p><div class="row"><button class="btn primary" type="button" id="imp-yes">Pakai database ini</button><button class="btn" type="button" id="imp-no">Batal</button></div>`;
-      $("#imp-yes").onclick = async () => { await adopt(d, "impor file"); box.hidden = true; closeDlg("#dlg-data"); toast("Database v" + d.version + " dipakai."); };
+      $("#imp-yes").onclick = async () => {
+        if (d.daftar_saya && typeof d.daftar_saya === "object") { S.saved = Object.assign({}, d.daftar_saya, S.saved); prefs.set("saved", S.saved); }
+        delete d.daftar_saya;
+        await adopt(d, "impor file"); box.hidden = true; closeDlg("#dlg-data"); toast("Database v" + d.version + " dipakai."); };
       $("#imp-no").onclick = () => { box.hidden = true; };
     };
     fr.readAsText(file);
@@ -485,12 +654,12 @@
 
   function exportCsv() {
     const F = S.form;
-    const head = ["Peringkat", "Jurnal", "Tingkat", "Bidang", "Biaya", "Biaya (USD, kurs asumsi)", "Status biaya", "Submit-accept (bln)", "Acceptance (%)", "Skor", "Link"];
+    const head = ["Peringkat", "Jurnal", "Tingkat", "Status peringkat", "Bidang", "Biaya", "Biaya (USD, kurs asumsi)", "Status biaya", "Submit-accept (bln)", "Sumber waktu", "Acceptance (%)", "Kecocokan", "Skor", "Link"];
     const q = (v) => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"';
     const rows = S.results.map((r, i) => {
       const j = r.j, u = feeUSD(j);
-      return [i + 1, j.name, tierLabel(j), j.fields.join(""), feeLabel(j, F.cur).v, u == null ? "" : Math.round(u), j.fee_status,
-        j.accept_months.join("-"), j.acceptance.join("-"), r.score, j.url].map(q).join(",");
+      return [i + 1, j.name, tierLabel(j), hasRank(j) && rankOk(j) ? "bersumber" : "perlu dicek", j.fields.join(""), feeLabel(j, F.cur).v, u == null ? "" : Math.round(u), j.fee_status,
+        j.accept_months.join("-"), j.review_status, j.acceptance.join("-"), Math.round(r.parts.rel * 100), r.score, j.url].map(q).join(",");
     });
     saveFile("rekomendasi-jurnal.csv", "﻿" + head.map(q).join(",") + "\n" + rows.join("\n"), "text/csv");
   }
@@ -509,7 +678,7 @@
   function reportText() {
     const j = S.db.journals.find((x) => x.name === $("#rp-journal").value.trim());
     const lines = [
-      "Laporan perubahan - Kompas Jurnal Perkapalan",
+      "Laporan perubahan - Cosmis Journal",
       "Jurnal: " + ($("#rp-journal").value.trim() || "(belum diisi)"),
       "Data yang berubah: " + $("#rp-kind").value,
       "Nilai sekarang di database: " + (j ? `${tierLabel(j)}; biaya: ${j.fee_text}; link: ${j.url}` : "(tidak ada di database)"),
@@ -555,7 +724,7 @@
   // ------------------------------------------------------------------ preferensi form
   const EXAMPLE = "Contoh: Optimasi bentuk lambung kapal ikan 30 GT menggunakan CFD untuk mengurangi hambatan dan konsumsi bahan bakar.";
   function savePrefs(F) {
-    prefs.set("form", { q: F.q, fields: F.fields, tiers: F.tiers, cost: F.cost, costMax: F.costMax, incUnknown: F.incUnknown, wait: F.wait, prio: F.prio, langId: F.langId, verified: F.verified, cur: F.cur, excluded: Array.from(S.excluded) });
+    prefs.set("form", { q: F.q, fields: F.fields, tiers: F.tiers, cost: F.cost, costMax: F.costMax, incUnknown: F.incUnknown, wait: F.wait, prio: F.prio, langId: F.langId, verified: F.verified, rankOk: F.rankOk, cur: F.cur, excluded: Array.from(S.excluded) });
   }
   function loadPrefs() {
     const p = prefs.get("form", null);
@@ -566,7 +735,7 @@
     const setRadio = (n, v) => { const el = $(`input[name="${n}"][value="${v}"]`); if (el) el.checked = true; };
     setRadio("cost", p.cost); setRadio("wait", p.wait); setRadio("prio", p.prio); setRadio("cur", p.cur);
     if (p.costMax != null) $("#cost-max").value = p.costMax;
-    $("#inc-unknown").checked = p.incUnknown !== false; $("#lang-id").checked = !!p.langId; $("#verified").checked = !!p.verified;
+    $("#inc-unknown").checked = p.incUnknown !== false; $("#lang-id").checked = !!p.langId; $("#rank-ok").checked = !!p.rankOk; $("#verified").checked = !!p.verified;
     S.excluded = new Set(p.excluded || []);
   }
   function resetForm() {
@@ -618,13 +787,36 @@
     });
     $("#list").addEventListener("click", (e) => {
       const b = e.target.closest("button[data-act]"); if (!b) return;
-      const art = b.closest(".card"); const j = S.db.journals.find((x) => x.id === art.dataset.id);
-      if (b.dataset.act === "detail") {
-        const d = $(".details", art); const open = d.hidden;
-        if (open && !d.innerHTML) d.innerHTML = detailHTML(j);
+      const art = b.closest(".card"), r = S.results.find((x) => x.j.id === art.dataset.id), act = b.dataset.act;
+      if (act === "detail") {
+        const d = $(".details", art), open = d.hidden;
+        if (open && !d.innerHTML) d.innerHTML = detailHTML(r);
         d.hidden = !open; b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Tutup detail" : "Detail";
-      } else if (b.dataset.act === "report") openReport(j);
+      } else if (act === "report") openReport(r.j);
+      else if (act === "similar") findSimilar(r, b.closest(".similar"));
+      else if (act === "save") { toggleSave(r.j); b.outerHTML = saveBtn(r.j); }
     });
+    $("#saved-list").addEventListener("click", (e) => {
+      if (e.target.closest("[data-act=save]")) {
+        const id = e.target.closest(".card").dataset.id, old = S.saved[id];
+        delete S.saved[id]; persistSaved();
+        toast("Dihapus dari daftar.", { label: "Urungkan", run: () => { S.saved[id] = old; persistSaved(); } });
+      }
+    });
+    $("#saved-list").addEventListener("change", (e) => {
+      const f = e.target.dataset.f; if (!f) return;
+      const art = e.target.closest(".card"), v = S.saved[art.dataset.id];
+      v[f] = e.target.value;
+      if (f === "status" && v.status === "Disubmit" && !v.date) {
+        const t = new Date(); v.date = new Date(t - t.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); $("[data-f=date]", art).value = v.date;
+      }
+      prefs.set("saved", S.saved);
+      $(".wait", art).innerHTML = waiting(S.db.journals.find((j) => j.id === art.dataset.id), v);
+    });
+    $("#views").addEventListener("click", (e) => { const b = e.target.closest("[data-view]"); if (b) setView(b.dataset.view); });
+    $("#find").addEventListener("input", (e) => { S.find = e.target.value; S.shown = PAGE; clearTimeout(tmr); tmr = setTimeout(compute, 150); });
+    $("#btn-compare").addEventListener("click", openCompare);
+    $("#auto-update").addEventListener("change", (e) => prefs.set("autoUpdate", e.target.checked));
     $("#btn-more").addEventListener("click", () => { S.shown += PAGE; renderResults(); });
     $("#btn-reset").addEventListener("click", resetForm);
     $("#btn-suggest").addEventListener("click", () => openReport(null));
@@ -657,7 +849,7 @@
     else { $("#res-summary").textContent = "Database tidak ditemukan. Pastikan file data/journals.js ada di samping aplikasi."; return; }
     buildRegex(); fillDatalist(); loadPrefs(); syncCost(); bind(); renderStatus();
     try { if (window.matchMedia("(max-width: 860px)").matches) $("#adv").open = false; } catch (e) { /* abaikan */ }
-    compute();
+    compute(); renderSaved(); loadProfiles();
     if (prefs.get("seenSeq", null) === null) prefs.set("seenSeq", S.db.seq);
     renderStatus();
     registerSW();

@@ -1,4 +1,4 @@
-<title>Kompas Jurnal Perkapalan</title>
+<title>Cosmis Journal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -197,6 +197,46 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
 .toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); transform: translateX(-50%); background: var(--ink); color: var(--surface); padding: 10px 16px; border-radius: 8px; font-size: .88rem; z-index: 50; max-width: calc(100vw - 32px); box-shadow: var(--shadow); display: flex; gap: 10px; align-items: center; }
 .toast button { background: transparent; border: 1px solid currentColor; color: inherit; border-radius: 6px; padding: 2px 8px; cursor: pointer; }
 .confirm-box { background: var(--warn-soft); border: 1px solid var(--warn); border-radius: 8px; padding: 10px 12px; display: grid; gap: 8px; font-size: .86rem; }
+/* ---------- tab, cari nama, label kepercayaan, daftar saya, pembanding */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.view { display: grid; gap: 12px; min-width: 0; }
+.views { display: flex; gap: 22px; border-bottom: 1px solid var(--line); }
+.views button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 6px 0 8px; margin-bottom: -1px; cursor: pointer; font: 600 1.2rem/1.2 var(--font-display); color: var(--muted); }
+.views button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.find { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 9px 12px; }
+.res-head > p { flex: 1 1 260px; margin: 0; min-width: 0; }
+.tier.est { background: transparent; color: var(--ink); border: 1px dashed var(--warn); }
+.est-note { color: var(--warn); font-size: .78rem; }
+.warn-line { margin: 0; font-size: .82rem; background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 6px 10px; border-radius: 0 6px 6px 0; }
+.btn.on { background: var(--sea-soft); border-color: var(--sea); }
+.why span.ev { border-radius: 6px; }
+.details h4 { margin: 14px 0 6px; font-size: .85rem; }
+.details h4:first-child { margin-top: 0; }
+.details > .btn { margin-top: 12px; }
+.bars { display: grid; gap: 5px; max-width: 460px; }
+.bar { display: grid; grid-template-columns: 9.5em minmax(40px, 1fr) 2.2em 5.5em; align-items: center; gap: 8px; }
+.bar .meter { width: auto; }
+.bar small { color: var(--muted); }
+.similar ol { margin: 0; padding-left: 20px; display: grid; gap: 5px; }
+.similar .hint { margin-top: 4px; }
+.card.saved { grid-template-columns: minmax(0, 1fr); }
+.track { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.track label { display: grid; gap: 3px; font-size: .78rem; color: var(--ink-2); min-width: 0; }
+.track .wide { grid-column: 1 / -1; }
+.track input, .track select { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--ink); padding: 7px 9px; font-size: .9rem; }
+dialog.wide { width: min(1100px, calc(100vw - 32px)); }
+.table-wrap { overflow-x: auto; }
+#compare-table { border-collapse: collapse; font-size: .86rem; width: 100%; }
+#compare-table th, #compare-table td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); min-width: 150px; }
+#compare-table tbody th, #compare-table thead td { position: sticky; left: 0; background: var(--surface); min-width: 104px; width: 104px; font-weight: 500; color: var(--ink-2); }
+#compare-table small { display: block; color: var(--muted); font-size: .76rem; }
+@media (max-width: 560px) {
+  .stats { gap: 0; background: var(--surface-2); border-radius: 8px; padding: 2px 10px; }
+  .stat { display: grid; grid-template-columns: 7em minmax(0, 1fr); column-gap: 8px; background: none; border-radius: 0; padding: 6px 0; }
+  .stat + .stat { border-top: 1px solid var(--line); }
+  .stat .k { grid-row: 1 / 3; letter-spacing: 0; text-transform: none; font-size: .78rem; padding-top: 2px; }
+  .btn.small { padding: 7px 11px; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .card { transition: box-shadow .15s ease; }
 }
@@ -211,7 +251,7 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
         <rect x="16" y="9" width="2" height="5" fill="var(--ink)"></rect>
       </svg>
       <div>
-        <h1>Kompas Jurnal Perkapalan</h1>
+        <h1>Cosmis Journal</h1>
         <small>Rekomendasi jurnal Scopus &amp; SINTA</small>
       </div>
     </div>
@@ -240,9 +280,9 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
     <h2>Kriteria naskah</h2>
 
     <div class="fs">
-      <label class="lbl" for="q">Judul, abstrak, atau kata kunci</label>
+      <label class="lbl" for="q">Judul dan abstrak naskah</label>
       <textarea id="q" name="q" spellcheck="false"></textarea>
-      <p class="hint" id="q-hint">Bahasa Indonesia atau Inggris. Klik kata kunci terdeteksi untuk mengabaikannya.</p>
+      <p class="hint" id="q-hint">Makin lengkap makin tepat. Teks diproses di perangkat Anda, tidak dikirim ke mana pun. Ketuk kata kunci untuk mengabaikannya.</p>
       <div class="chips" id="detected" aria-label="Kata kunci terdeteksi"></div>
     </div>
 
@@ -277,6 +317,7 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
         <label><input type="checkbox" name="tier" value="S34" checked> SINTA 3-4</label>
         <label><input type="checkbox" name="tier" value="S56" checked> SINTA 5-6</label>
         <label><input type="checkbox" name="tier" value="S?" checked> Level belum pasti</label>
+        <label><input type="checkbox" name="tier" value="X"> Belum terindeks (cek manual)</label>
       </div>
     </fieldset>
 
@@ -318,6 +359,7 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
     <fieldset class="fs">
       <legend>Lainnya</legend>
       <label class="check"><input type="checkbox" id="lang-id" name="langId"> Menerima naskah berbahasa Indonesia</label>
+      <label class="check"><input type="checkbox" id="rank-ok" name="rankOk"> Hanya jurnal dengan peringkat bersumber</label>
       <label class="check"><input type="checkbox" id="verified" name="verified"> Hanya jurnal dengan biaya terverifikasi</label>
       <div class="seg" role="radiogroup" aria-label="Mata uang tampilan">
         <label><input type="radio" name="cur" value="IDR" checked><span>Tampilkan Rupiah</span></label>
@@ -334,26 +376,41 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
   </form>
 
   <section class="results" aria-labelledby="res-title">
-    <div class="res-head">
-      <div>
-        <h2 id="res-title">Rekomendasi</h2>
-        <p id="res-summary">Memuat database jurnal.</p>
-      </div>
-      <button class="btn" type="button" id="btn-csv">Unduh hasil (CSV)</button>
+    <div class="views" id="views">
+      <button type="button" data-view="rec" aria-pressed="true">Rekomendasi</button>
+      <button type="button" data-view="saved" aria-pressed="false">Daftar saya <span id="saved-count" class="mono"></span></button>
     </div>
-    <div class="list" id="list"></div>
-    <button class="btn more" type="button" id="btn-more" hidden>Tampilkan lebih banyak</button>
-    <p class="note-line" id="hidden-note" hidden></p>
+    <div class="view" id="view-rec">
+      <h2 id="res-title" class="sr">Rekomendasi</h2>
+      <input id="find" class="find" type="search" autocomplete="off" aria-label="Cari nama jurnal, penerbit, atau ISSN" placeholder="Cari nama jurnal, penerbit, atau ISSN">
+      <div class="res-head">
+        <p id="res-summary">Memuat database jurnal.</p>
+        <button class="btn" type="button" id="btn-csv">Unduh hasil (CSV)</button>
+      </div>
+      <div class="list" id="list"></div>
+      <button class="btn more" type="button" id="btn-more" hidden>Tampilkan lebih banyak</button>
+      <p class="note-line" id="hidden-note" hidden></p>
+    </div>
+    <div class="view" id="view-saved" hidden>
+      <div class="res-head"><p>Tersimpan di perangkat ini saja. Untuk cadangan, buka Data lalu Ekspor.</p>
+        <button class="btn primary" type="button" id="btn-compare" hidden>Bandingkan semua</button></div>
+      <div class="list" id="saved-list"></div>
+    </div>
   </section>
 </main>
 
 <footer>
-  <p>Skor rekomendasi menggabungkan kecocokan kata kunci, reputasi (kuartil/SINTA), biaya, dan waktu tunggu. Waktu tunggu dan acceptance rate yang tidak berlabel terverifikasi adalah estimasi. Selalu cek ulang status indeksasi di Scopus dan SINTA sebelum submit.</p>
+  <p>Skor menggabungkan kecocokan naskah, peringkat jurnal, biaya, dan waktu tunggu; rinciannya ada di Detail. Hanya data bertanda ✓ yang punya sumber, selebihnya perkiraan. Selalu cek ulang status indeksasi di Scopus dan SINTA sebelum submit.</p>
 </footer>
 
 <dialog id="dlg-changes" aria-labelledby="dlg-changes-title">
   <div class="dlg-head"><h2 id="dlg-changes-title">Apa yang berubah</h2><button class="btn small" type="button" data-close>Tutup</button></div>
   <div class="dlg-body"><div class="log" id="changes-log"></div></div>
+</dialog>
+
+<dialog id="dlg-compare" class="wide" aria-labelledby="dlg-compare-title">
+  <div class="dlg-head"><h2 id="dlg-compare-title">Bandingkan jurnal</h2><button class="btn small" type="button" data-close>Tutup</button></div>
+  <div class="table-wrap" tabindex="0"><table id="compare-table"></table></div>
 </dialog>
 
 <dialog id="dlg-data" aria-labelledby="dlg-data-title">
@@ -365,6 +422,7 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
       <label class="btn" for="import-file">Impor database</label>
       <input type="file" id="import-file" accept="application/json,.json" hidden>
     </div>
+    <label class="check"><input type="checkbox" id="auto-update"> Perbarui database otomatis saat online</label>
     <div id="import-confirm" class="confirm-box" hidden></div>
     <div class="row">
       <button class="btn" type="button" id="btn-reset-db">Kembalikan ke database bawaan</button>
@@ -414,4 +472,5 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
 
 <script src="config.js"></script>
 <script src="data/journals.js"></script>
+<script src="match.js"></script>
 <script src="app.js"></script>

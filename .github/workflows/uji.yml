@@ -1,0 +1,38 @@
+name: Uji aplikasi
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: docs/ harus hasil rakitan src/
+        run: |
+          python tools/build_app.py
+          git diff --exit-code -- docs || { echo "docs/ berbeda dari src/. Edit di src/, lalu jalankan python tools/build_app.py"; exit 1; }
+      - name: Logika pembaruan database
+        run: python tests/test_update.py
+      - name: Alur aplikasi di browser
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+          python tests/ui_flow.py hasil-uji
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-uji
+          path: hasil-uji
+          retention-days: 7
+          if-no-files-found: ignore

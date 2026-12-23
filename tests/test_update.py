@@ -9,6 +9,11 @@ import update_db  # noqa: E402
 import finalize_db  # noqa: E402
 
 
+JAREE = "JAREE (Journal on Advanced Research in Electrical Engineering)"
+JAREE_ISSN = next(j for j in json.loads((ROOT / "docs/data/journals.json").read_text(encoding="utf-8"))["journals"]
+                  if j["name"] == JAREE)["issn"][0]
+
+
 class FakeHttp:
     email = ""
 
@@ -42,6 +47,7 @@ class FakeHttp:
                 "issn:2468-0133": {"apc": {"has_apc": True, "max": [{"price": 2000, "currency": "USD"}]}},
                 "issn:1848-3305": {"apc": {"has_apc": False}},
                 "issn:1829-8370": {"apc": {"has_apc": False}},
+                f"issn:{JAREE_ISSN}": {"apc": {"has_apc": False}},
             }
             if q in table:
                 return {"results": [{"bibjson": table[q]}]}
@@ -73,6 +79,9 @@ def main():
                   "2;2;Ships and Offshore Structures;journal;17445302, 1754212X;0,6;Q1\n"
                   "3;3;Marine Hull Dynamics Review;journal;99999999;0,4;Q2\n", encoding="utf-8")
     before = json.loads(dbp.read_text(encoding="utf-8"))
+    # uji pengaman teks "berbayar" secara terpisah dari pengaman "sudah dicek manual"
+    by_name(before, JAREE)["fee_status"] = "Perlu cek"
+    dbp.write_text(json.dumps(before, ensure_ascii=False, indent=1), encoding="utf-8")
     up = update_db.main(["--db", str(dbp), "--report", str(tmp / "r.md"), "--scimago", str(sc), "--scimago-year", "2025"],
                         http=FakeHttp())
     after = json.loads(dbp.read_text(encoding="utf-8"))
@@ -97,7 +106,11 @@ def main():
     ok(any("Polish Maritime Research" in r for r in up.review), "konflik biaya masuk daftar tinjauan")
     ok(any("Journal of Hydrodynamics" in r and "ISSN tidak cocok" in r for r in up.review), "ISSN yang namanya tidak cocok ditandai")
     hyd = by_name(after, "Journal of Hydrodynamics")
-    ok(hyd["openalex_id"] is None, "jurnal dengan ISSN tidak cocok tidak diperbarui")
+    ok(hyd == by_name(before, "Journal of Hydrodynamics"), "jurnal dengan ISSN tidak cocok tidak diperbarui")
+    ok(by_name(after, JAREE)["fee_amount"] is None and any("DOAJ bilang gratis" in r and "JAREE" in r for r in up.review),
+       "jurnal yang diketahui berbayar TIDAK diubah menjadi gratis oleh DOAJ")
+    ok("rahasia" not in update_db.Http.safe("https://x/?api_key=rahasia&mailto=a@b.c") and "a@b.c" not in update_db.Http.safe("https://x/?mailto=a@b.c"),
+       "email dan kunci API tidak bocor ke laporan")
     jst = by_name(after, "Journal of Marine Science and Technology (JASNAOE)")
     ok("Crossref" in jst["review_status"] and 5.5 <= jst["accept_months"][0] <= 6.5, f"waktu review dihitung dari Crossref ({jst['accept_months']})")
     sos = by_name(after, "Ships and Offshore Structures")

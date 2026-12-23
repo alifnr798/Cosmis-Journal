@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "seq": 16,
- "version": "2026.12.21",
- "generated": "2026-12-21T14:28:44+07:00",
+ "seq": 17,
+ "version": "2026.12.23",
+ "generated": "2026-12-23T14:08:08+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -1509,7 +1509,7 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://www.intljmaritimeeng.org/",
+   "url": "https://www.rina.org.uk/International-Journal-of-Maritime-Engineering",
    "issn": [
     "1479-8751",
     "1740-0716"
@@ -2551,14 +2551,14 @@
    "oa_optional_usd": null,
    "first_decision": "2-4 bulan",
    "accept_months": [
-    0.7,
-    4.0
+    6,
+    12
    ],
    "acceptance": [
     30,
     50
    ],
-   "review_status": "Terverifikasi otomatis (Crossref: median 58 hari, kuartil 20-122 hari, n=18, 2026-12-21)",
+   "review_status": "Estimasi",
    "url": "https://asmedigitalcollection.asme.org/offshoremechanics",
    "issn": [
     "0892-7219",
@@ -8141,9 +8141,10 @@
     50
    ],
    "review_status": "Estimasi",
-   "url": "https://hrcak.srce.hr/famena",
+   "url": "https://famena.fsb.hr/",
    "issn": [
-    "1333-1124"
+    "1333-1124",
+    "1849-1391"
    ],
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S159857369",
@@ -11802,10 +11803,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Gratis (tanpa APC, menurut DOAJ)",
-   "fee_amount": 0,
-   "fee_currency": "USD",
-   "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-21)",
+   "fee_text": "Berbayar: APC dikenakan ke setiap naskah yang diterima (menurut situs jurnal), nominal tidak tercantum. DOAJ keliru mencatat gratis.",
+   "fee_amount": null,
+   "fee_currency": null,
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -11823,7 +11824,7 @@
    ],
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210194627",
-   "sources": null,
+   "sources": "https://jaree.its.ac.id/jaree/about",
    "note": "Link perlu dicek (tidak tercantum di portal journal.its.ac.id saat dicek)."
   },
   {
@@ -12306,12 +12307,12 @@
    "id": "jurnal-teknik-elektro-universitas-negeri-semarang",
    "name": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
    "group": "I",
-   "tier": "S?",
+   "tier": "S12",
    "quartile": null,
    "quartile_src": null,
-   "sinta": null,
-   "sinta_status": "Perlu konfirmasi",
-   "index": "SINTA (level perlu cek)",
+   "sinta": "S2",
+   "sinta_status": "Situs jurnal (SK 10/C/C3/DT.05.00/2025, berlaku 2024-2028)",
+   "index": "SINTA 2",
    "publisher": "UNNES",
    "country": "Indonesia",
    "lang": "Inggris",
@@ -12326,10 +12327,10 @@
    ],
    "maritime": false,
    "access": "OA",
-   "fee_text": "Belum terverifikasi",
-   "fee_amount": null,
-   "fee_currency": null,
-   "fee_status": "Perlu cek",
+   "fee_text": "APC Rp1.500.000 (USD 100) per naskah terbit, mulai Vol. 18 No. 1 (Juni 2026)",
+   "fee_amount": 1500000,
+   "fee_currency": "IDR",
+   "fee_status": "Terverifikasi (situs jurnal)",
    "oa_optional_usd": null,
    "first_decision": "2-4 minggu",
    "accept_months": [
@@ -12341,14 +12342,14 @@
     70
    ],
    "review_status": "Estimasi",
-   "url": "https://journal.unnes.ac.id/nju/index.php/jte",
+   "url": "https://journal.unnes.ac.id/journals/jte",
    "issn": [
-    "2252-5017",
-    "2987-0089"
+    "1411-0059",
+    "2549-1571"
    ],
-   "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-12-21) - mohon cek",
+   "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4387291634",
-   "sources": null,
+   "sources": "https://journal.unnes.ac.id/journals/jte/announcement/view/34",
    "note": null
   },
   {
@@ -15704,7 +15705,167 @@
     "DOAJ",
     "Crossref"
    ]
+  },
+  {
+   "seq": 17,
+   "version": "2026.12.23",
+   "date": "2026-12-23",
+   "summary": "Kembalikan JAREE ke berbayar, perbaiki 3 link mati, isi biaya, ISSN, dan SINTA JTE UNNES dari situs jurnal.",
+   "items": [
+    {
+     "type": "changed",
+     "journal": "International Journal of Maritime Engineering (Trans. RINA Part A)",
+     "field": "Link",
+     "old": "https://www.intljmaritimeeng.org/",
+     "new": "https://www.rina.org.uk/International-Journal-of-Maritime-Engineering",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Offshore Mechanics and Arctic Engineering",
+     "field": "Waktu submit-accept (bln)",
+     "old": "0.7, 4.0",
+     "new": "6, 12",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Offshore Mechanics and Arctic Engineering",
+     "field": "Status data review",
+     "old": "Terverifikasi otomatis (Crossref: median 58 hari, kuartil 20-122 hari, n=18, 2026-12-21)",
+     "new": "Estimasi",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions of FAMENA",
+     "field": "ISSN",
+     "old": "1333-1124",
+     "new": "1333-1124, 1849-1391",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Transactions of FAMENA",
+     "field": "Link",
+     "old": "https://hrcak.srce.hr/famena",
+     "new": "https://famena.fsb.hr/",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Nominal biaya",
+     "old": "0",
+     "new": "-",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Mata uang",
+     "old": "USD",
+     "new": "-",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Status data biaya",
+     "old": "Terverifikasi otomatis (DOAJ, 2026-12-21)",
+     "new": "Terverifikasi (situs jurnal)",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
+     "field": "Biaya",
+     "old": "Gratis (tanpa APC, menurut DOAJ)",
+     "new": "Berbayar: APC dikenakan ke setiap naskah yang diterima (menurut situs jurnal), nominal tidak tercantum. DOAJ keliru mencatat gratis.",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Nominal biaya",
+     "old": "-",
+     "new": "1500000",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Mata uang",
+     "old": "-",
+     "new": "IDR",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Status data biaya",
+     "old": "Perlu cek",
+     "new": "Terverifikasi (situs jurnal)",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Biaya",
+     "old": "Belum terverifikasi",
+     "new": "APC Rp1.500.000 (USD 100) per naskah terbit, mulai Vol. 18 No. 1 (Juni 2026)",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Indeksasi",
+     "old": "SINTA (level perlu cek)",
+     "new": "SINTA 2",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "ISSN",
+     "old": "2252-5017, 2987-0089",
+     "new": "1411-0059, 2549-1571",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "SINTA",
+     "old": "-",
+     "new": "S2",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Status SINTA",
+     "old": "Perlu konfirmasi",
+     "new": "Situs jurnal (SK 10/C/C3/DT.05.00/2025, berlaku 2024-2028)",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Tingkat",
+     "old": "S?",
+     "new": "S12",
+     "source": "edit manual"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
+     "field": "Link",
+     "old": "https://journal.unnes.ac.id/nju/index.php/jte",
+     "new": "https://journal.unnes.ac.id/journals/jte",
+     "source": "edit manual"
+    }
+   ]
   }
  ],
- "hash": "371140251b8e9c17"
+ "hash": "9438fcf9857458cd"
 }
