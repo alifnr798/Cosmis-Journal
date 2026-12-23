@@ -158,6 +158,7 @@
   function tierClass(j) {
     if (j.tier === "Q1") return "tier q1";
     if (j.tier === "Q2") return "tier q2";
+    if (j.tier === "S?") return "tier est";
     if (j.tier.startsWith("S")) return "tier sinta";
     return "tier";
   }
@@ -223,8 +224,9 @@
     cheap: { rel: 0.4, rep: 0.2, cost: 0.3, speed: 0.1 },
     fast: { rel: 0.4, rep: 0.2, cost: 0.1, speed: 0.3 },
   };
-  const REP = { Q1: 1, Q2: 0.8, Q3: 0.55, Q4: 0.35, "Q?": 0.5, PROC: 0.25, "S?": 0.25,"X": 0.15 };
+  const REP = { Q1: 1, Q2: 0.8, Q3: 0.55, Q4: 0.35, "Q?": 0.5, PROC: 0.25, "X": 0.15 };
   function repScore(j) {
+    if (j.tier === "S?") return 0.1;
     if (REP[j.tier] != null && !j.tier.startsWith("S")) return REP[j.tier];
     const lv = { S1: 0.55, S2: 0.5, S3: 0.38, S4: 0.3, S5: 0.22, S6: 0.15 }[j.sinta];
     if (lv) return Math.max(lv, REP[j.quartile] || 0);
