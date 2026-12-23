@@ -233,6 +233,18 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
 .similar ol { margin: 0; padding-left: 20px; display: grid; gap: 5px; }
 .similar .hint { margin-top: 4px; }
 .card.saved { grid-template-columns: minmax(0, 1fr); }
+.card.trend { grid-template-columns: minmax(0, 1fr) 210px; align-items: center; }
+.qchart { width: 100%; max-width: 230px; height: auto; display: block; }
+.qchart line { stroke: var(--line); stroke-width: 1; }
+.qchart path { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+.qchart circle { fill: var(--accent); }
+.qchart text { fill: var(--muted); font: 8.5px var(--font-body, sans-serif); }
+.tr-line { margin: 0; display: grid; gap: 2px; font-size: .9rem; }
+.tr-line .up, .tr-line .new { color: var(--good); }
+.tr-line .down, .tr-line .stop { color: var(--warn); }
+.why span.tr.up { background: var(--good-soft); color: var(--good); }
+.why span.tr.down { background: var(--warn-soft); color: var(--warn); }
+@media (max-width: 560px) { .card.trend { grid-template-columns: minmax(0, 1fr); } .views { gap: 16px; } .views button { font-size: 1.08rem; } }
 .track { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
 .track label { display: grid; gap: 3px; font-size: .78rem; color: var(--ink-2); min-width: 0; }
 .track .wide { grid-column: 1 / -1; }
@@ -330,7 +342,7 @@ dialog.wide { width: min(1100px, calc(100vw - 32px)); }
         <label><input type="checkbox" name="tier" value="S34" checked> SINTA 3-4</label>
         <label><input type="checkbox" name="tier" value="S56" checked> SINTA 5-6</label>
         <label><input type="checkbox" name="tier" value="S?" checked> Level belum pasti</label>
-        <label><input type="checkbox" name="tier" value="X"> Belum terindeks (cek manual)</label>
+        <label><input type="checkbox" name="tier" value="X"> Belum terindeks atau keluar dari Scopus</label>
       </div>
     </fieldset>
 
@@ -391,6 +403,7 @@ dialog.wide { width: min(1100px, calc(100vw - 32px)); }
   <section class="results" aria-labelledby="res-title">
     <div class="views" id="views">
       <button type="button" data-view="rec" aria-pressed="true">Rekomendasi</button>
+      <button type="button" data-view="trend" aria-pressed="false">Tren</button>
       <button type="button" data-view="saved" aria-pressed="false">Daftar saya <span id="saved-count" class="mono"></span></button>
     </div>
     <div class="view" id="view-rec">
@@ -403,6 +416,19 @@ dialog.wide { width: min(1100px, calc(100vw - 32px)); }
       <div class="list" id="list"></div>
       <button class="btn more" type="button" id="btn-more" hidden>Tampilkan lebih banyak</button>
       <p class="note-line" id="hidden-note" hidden></p>
+    </div>
+    <div class="view" id="view-trend" hidden>
+      <div class="track">
+        <label>Tampilkan <select id="trend-mode">
+          <option value="cheap">Naik, biaya ringan</option><option value="up">Semua yang naik</option>
+          <option value="best">Kualitas terbaik (SJR)</option><option value="down">Turun / keluar Scopus</option></select></label>
+        <label>Bidang <select id="trend-field">
+          <option value="">Semua</option><option value="M">Khusus maritim</option><option value="H">Hidrodinamika</option>
+          <option value="D">Desain &amp; produksi kapal</option><option value="S">Struktur kapal</option><option value="K">Kendali &amp; IoT</option></select></label>
+      </div>
+      <p class="note-line" id="trend-note"></p>
+      <div class="list" id="trend-list"></div>
+      <p class="note-line">Kuartil: SCImago Journal Rank 2025, terbit pertengahan 2026. Grafik menunjukkan kuartil terbaik jurnal tiap tahun.</p>
     </div>
     <div class="view" id="view-saved" hidden>
       <div class="res-head"><p>Tersimpan di perangkat ini saja. Untuk cadangan, buka Data lalu Ekspor.</p>

@@ -100,10 +100,24 @@ with sync_playwright() as p:
     pg.fill("#find", ""); pg.click("#btn-reset"); time.sleep(0.4)
 
     # --- label peringkat perkiraan dan penyaringnya
-    ok(pg.locator(".tier.est").count() > 0, "peringkat tanpa sumber diberi tanda perkiraan")
+    pg.evaluate("document.querySelectorAll('[name=tier]').forEach((c) => { c.checked = true; })"); pg.locator("#q").dispatch_event("input"); pg.fill("#q", ""); time.sleep(0.4)
+    pg.evaluate("while (!document.querySelector('#btn-more').hidden) document.querySelector('#btn-more').click()")
+    est = pg.evaluate("[...document.querySelectorAll('#list .tier.est')].map((x) => x.textContent)")
+    ok(not any("Scopus Q" in x for x in est), "semua kuartil Scopus kini bersumber")
     pg.check("#rank-ok"); time.sleep(0.3)
     ok(pg.locator("#list .card").count() > 0 and pg.locator("#list .tier.est").count() == 0, "filter peringkat bersumber dihormati")
     pg.click("#btn-reset"); time.sleep(0.3)
+
+    # --- tren
+    pg.click("[data-view=trend]")
+    ok(pg.locator("#trend-list .card").count() > 5 and pg.locator("#trend-list .qchart").count() > 5, "tab Tren menampilkan jurnal naik dengan grafik kuartil")
+    ok(pg.locator("#trend-list .down, #trend-list .stop").count() == 0, "daftar 'sedang naik' tidak memuat jurnal yang turun")
+    pg.select_option("#trend-mode", "down")
+    ok("TELKOMNIKA" in pg.inner_text("#trend-list"), "jurnal yang keluar dari Scopus ditampilkan sebagai peringatan")
+    pg.click("[data-view=rec]")
+    pg.fill("#find", "Kapal: Jurnal"); time.sleep(0.4)
+    ok("Rp750.000" in pg.locator("#list .card .stat .v").first.inner_text(), "Kapal (Undip) tertulis Rp750.000, bukan gratis")
+    pg.fill("#find", ""); time.sleep(0.3)
 
     # --- daftar saya & pembanding
     for i in range(2):
