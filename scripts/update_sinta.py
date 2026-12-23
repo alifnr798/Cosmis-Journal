@@ -78,7 +78,7 @@ def main():
                 if hit:
                     until = valid_until(fetch(f'/profile/{hit["id"]}'))
             except Exception as e:  # portal sering lambat: lewati, jangan ubah data
-                failed.append(f'{j["name"]}: {type(e).__name__}')
+                failed.append(f'{j["name"]}: {e}')
                 break
             time.sleep(1)
             if hit:
