@@ -8,8 +8,8 @@ const tagsOf = (q) => re.filter(([, r]) => r.test(" " + q.toLowerCase() + " ")).
 const tagRel = (j, t) => { const m = j.tags.filter((x) => t.includes(x)).length; return t.length ? 0.8 * m / t.length + 0.2 * Math.min(1, m / j.tags.length * 3) : 0; };
 const methods = {
   "lama (kata kunci)": (q, t) => (j) => 0.8 * tagRel(j, t) + (tagRel(j, t) && j.maritime ? 0.2 : 0),
-  "baru (judul artikel saja)": (q) => { const R = eng.rank(q); return (j) => R.cos[j.id] || 0; },
-  "baru (gabungan, dipakai aplikasi)": (q, t) => { const R = eng.rank(q), m = Math.max(1e-9, ...Object.values(R.cos)); return (j) => 0.9 * (t.length ? 0.65 * (R.cos[j.id] || 0) / m + 0.35 * tagRel(j, t) : (R.cos[j.id] || 0) / m) + (j.maritime ? 0.1 : 0); },
+  "baru (judul artikel saja)": (q) => { const R = eng.rank(q); return (j) => R.rel[j.id] || 0; },
+  "baru (gabungan, dipakai aplikasi)": (q, t) => { const R = eng.rank(q); return (j) => 0.9 * (t.length ? 0.8 * (R.rel[j.id] || 0) + 0.2 * tagRel(j, t) : (R.rel[j.id] || 0)) + (j.maritime ? 0.1 : 0); },
 };
 console.log(`${test.length} judul uji dari ${J.length} jurnal`);
 for (const [name, f] of Object.entries(methods)) {

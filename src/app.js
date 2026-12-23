@@ -133,7 +133,7 @@ case "X": return "Belum terindeks";
     const orig = money(j.fee_amount, j.fee_currency);
     let conv = "";
     if (usd != null) {
-      if (cur === "IDR" && j.fee_currency !== "IDR") conv = "≈ Rp" + nf0.format(usd * (S.db.fx_per_usd.IDR || 16500));
+      if (cur === "IDR" && j.fee_currency !== "IDR") conv = "≈ Rp" + nf0.format(Math.round(usd * (S.db.fx_per_usd.IDR || 16500) / 5e4) * 5e4);
       if (cur === "USD" && j.fee_currency !== "USD") conv = "≈ USD " + nf0.format(usd);
     }
     return { v: orig, s: conv };
@@ -217,11 +217,11 @@ case "X": return "Belum terindeks";
     };
   }
 
-  /** Kecocokan 0..1: 65% kemiripan dengan judul artikel terbitan jurnal, 35% kata kunci bidang. */
+  /** Kecocokan 0..1: 80% kemiripan dengan judul artikel terbitan jurnal, 20% kata kunci bidang. */
   function relevance(j, tags, matched, R) {
     const tagRel = tags.length ? (0.8 * matched.length / tags.length + 0.2 * Math.min(1, matched.length / j.tags.length * 3)) : 0;
-    const text = R && R.max && R.cos[j.id] != null ? R.cos[j.id] / R.max : null;
-    const base = text == null ? (R && R.max ? 0.6 * tagRel : tagRel) : tags.length ? 0.65 * text + 0.35 * tagRel : text;
+    const text = R && R.rel[j.id] != null ? R.rel[j.id] : null;
+    const base = text == null ? (R && R.any ? 0.6 * tagRel : tagRel) : tags.length ? 0.8 * text + 0.2 * tagRel : text;
     return { text, rel: 0.9 * base + (j.maritime ? 0.1 : 0) };
   }
 
@@ -233,8 +233,8 @@ case "X": return "Belum terindeks";
     const W = WEIGHTS[F.prio] || WEIGHTS.balanced;
     const tier = new Set(F.tiers);
     const R = S.match && F.q.trim() ? S.match.rank(F.q) : null;
-    if (R) R.max = Math.max(0, ...S.db.journals.map((j) => R.cos[j.id] || 0));
-    const topical = tags.length > 0 || !!(R && R.max);
+    if (R) R.any = Object.keys(R.rel).length > 0;
+    const topical = tags.length > 0 || !!(R && R.any);
     const find = S.find.trim().toLowerCase();
     const out = [];
     let hidden = 0;
@@ -340,7 +340,7 @@ case "X": return "Belum terindeks";
           <span class="fields" title="Bidang">${["H", "D", "S", "K"].map((f) => `<span class="${j.fields.includes(f) ? "on" : ""}">${f}</span>`).join("")}</span></div>
         ${warnings(j)}
         <div class="stats">
-          ${stat("Biaya penulis", fee.v, [feeSource(j), fee.s].filter(Boolean).join(" · "), verified(j.fee_status))}
+          ${stat("Biaya penulis", fee.v, [fee.s, feeSource(j)].filter(Boolean).join(" · "), verified(j.fee_status))}
           ${stat("Submit sampai diterima", rv.v, rv.s, rv.ok)}
           ${stat("Seleksi", ac.v, ac.s, ac.ok)}
         </div>
@@ -443,10 +443,9 @@ case "X": return "Belum terindeks";
   function openCompare() {
     const js = savedJournals(), cur = S.form.cur;
     const rank = S.match && S.form.q.trim() ? S.match.rank(S.form.q) : null;
-    const max = rank ? Math.max(0, ...Object.values(rank.cos)) : 0;
     const rows = [
       ["Peringkat", (j) => tierLabel(j), (j) => (hasRank(j) && rankOk(j) ? "✓ bersumber" : "perlu dicek")],
-      ["Kecocokan naskah", (j) => (max && rank.cos[j.id] != null ? Math.round(100 * rank.cos[j.id] / max) + "/100" : "-"), () => ""],
+      ["Kecocokan naskah", (j) => (rank && rank.rel[j.id] != null ? Math.round(100 * rank.rel[j.id]) + "/100" : "-"), () => ""],
       ["Biaya penulis", (j) => feeLabel(j, cur).v, (j) => [feeLabel(j, cur).s, feeSource(j)].filter(Boolean).join(" · ")],
       ["Submit sampai diterima", (j) => reviewInfo(j).v, (j) => reviewInfo(j).s],
       ["Seleksi", (j) => acceptInfo(j).v, (j) => acceptInfo(j).s],

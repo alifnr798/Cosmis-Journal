@@ -39,7 +39,7 @@ pasang surut|tidal;kualitas air|water quality;cuaca|weather;suhu|temperature;tek
       const a = tokens(id).join(" "), b = tokens(en).join(" ");
       [[a, b], [b, a]].forEach(([x, y]) => { if (x !== y) tr.set(x, (tr.get(x) || []).concat(y)); });
     });
-    const ids = Object.keys(P.j);
+    const ids = Object.keys(P.j), indo = new Set(P.id || []);
 
     function query(text) {
       const t = tokens(text), tf = new Map();
@@ -62,10 +62,11 @@ pasang surut|tidal;kualitas air|water quality;cuaca|weather;suhu|temperature;tek
       return v;
     }
 
-    /** -> { cos: {id: 0..1}, terms: {id: [istilah pendukung]}, n: jumlah istilah naskah yang dikenali } */
+    /** -> { rel: {id: 0..1}, terms: {id: [istilah pendukung]} }; rel kosong bila tidak ada istilah yang dikenali.
+     * rel dinormalkan per bahasa jurnal: naskah berbahasa Indonesia tidak otomatis memenangkan jurnal berbahasa Indonesia. */
     function rank(text) {
-      const q = query(text), cos = {}, why = {};
-      if (!q.size) return { cos, terms: why, n: 0 };
+      const q = query(text), cos = {}, why = {}, rel = {}, top = [0, 0];
+      if (!q.size) return { rel, terms: why };
       ids.forEach((id) => {
         const p = P.j[id]; let s = 0; const hit = [];
         for (let k = 0; k < p.i.length; k++) {
@@ -73,11 +74,14 @@ pasang surut|tidal;kualitas air|water quality;cuaca|weather;suhu|temperature;tek
           if (x) { const c = x * p.w[k] / 1000; s += c; hit.push([c, P.vocab[p.i[k]]]); }
         }
         cos[id] = s;
+        const L = indo.has(id) ? 1 : 0; top[L] = Math.max(top[L], s);
         // "hull form" sudah mewakili "hull" dan "form"
         const w = hit.sort((a, b) => b[0] - a[0]).slice(0, 9).map((h) => h[1]);
         why[id] = w.filter((x) => x.includes(" ") || !w.some((y) => y.includes(" ") && y.split(" ").includes(x))).slice(0, 5);
       });
-      return { cos, terms: why, n: q.size };
+      const best = Math.max(top[0], top[1]);
+      if (best > 0) ids.forEach((id) => { rel[id] = cos[id] / Math.max(top[indo.has(id) ? 1 : 0], 0.4 * best); });
+      return { rel, terms: why };
     }
     return { rank };
   }

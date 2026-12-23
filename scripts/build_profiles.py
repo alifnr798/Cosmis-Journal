@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dbtools import WIB, load_db  # noqa: E402
 
 TODAY = dt.datetime.now(WIB).date()
-TOP_TERMS = 220
+TOP_TERMS = 150
 MIN_TITLES = 25
 ROWS = 400
 SKIP_TITLE = re.compile(r"^(editorial|front ?matter|back ?matter|erratum|corrigendum|correction|retract|table of contents|"
@@ -35,6 +35,9 @@ analysis approach effect effects evaluation investigation method methods model m
 different case application applications some two three performance
 analisis pengaruh dan di dari dengan untuk pada yang terhadap menggunakan berbasis studi kasus metode dalam sebagai
 penerapan penggunaan oleh ke atau secara hasil penelitian kajian serta antara melalui tentang""".split())
+
+
+INDO = {"dan", "di", "dengan", "untuk", "pada", "yang", "terhadap", "menggunakan", "dari", "dalam", "sebagai", "pengaruh"}
 
 
 def tokens(text):
@@ -54,6 +57,10 @@ def terms(text):
     uni = [w for w in t if w not in STOP]
     bi = [f"{a} {b}" for a, b in zip(t, t[1:]) if a not in STOP and b not in STOP]
     return uni + bi
+
+
+def mostly_indonesian(titles):
+    return sum(bool(INDO & set(tokens(t))) for t in titles) > 0.3 * len(titles)
 
 
 def fetch(db, http, save=None):
@@ -118,6 +125,7 @@ def build(corpus):
         "generated": TODAY.isoformat(), "source": "Crossref", "stop": sorted(STOP),
         "vocab": vocab, "idf": [round(idf[w], 2) for w in vocab],
         "j": {k: {"i": [ix[w] for w, _ in p], "w": [round(x * 1000) for _, x in p], "n": len(corpus[k]["titles"])} for k, p in prof.items()},
+        "id": [k for k in prof if mostly_indonesian(corpus[k]["titles"])],  # jurnal berjudul bahasa Indonesia
         "act": {k: c["year"] for k, c in corpus.items() if c["year"]},
     }
 
