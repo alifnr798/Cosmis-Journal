@@ -48,6 +48,8 @@ def check(j, fx):
             e.append("level SINTA tidak bersumber dari portal SINTA")
         if not isinstance(j.get("sinta_until"), int):
             e.append("masa berlaku akreditasi SINTA (sinta_until) kosong")
+        if not j.get("sinta_id"):
+            e.append("sinta_id kosong (angka di alamat profil jurnal di portal SINTA)")
     if j["tier"] == "S?" and not str(j.get("sinta_status")).startswith("Tidak ditemukan di portal SINTA"):
         e.append("tier S? hanya untuk jurnal yang sudah dicari dan tidak ada di portal SINTA")
     a, cur = j.get("fee_amount"), j.get("fee_currency")

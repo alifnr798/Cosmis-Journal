@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Samakan level SINTA dengan portal resmi sinta.kemdiktisaintek.go.id, dicocokkan lewat ISSN.
+"""Samakan level SINTA dengan portal resmi sinta.kemdiktisaintek.go.id, dicocokkan lewat sinta_id (dari ISSN).
 
   python scripts/update_sinta.py               periksa dan tulis perubahan
   python scripts/update_sinta.py --dry-run     hanya laporkan
+  python scripts/update_sinta.py --todo        daftar halaman profil yang perlu dilihat lagi
+  python scripts/update_sinta.py --pages '/x/*.json'   pakai halaman yang sudah diunduh lewat Firecrawl
 
 Portal menolak server GitHub Actions (HTTP 403), jadi skrip ini dijalankan dari komputer sendiri.
 """
 import argparse
 import datetime as dt
-import html
 import re
 import sys
 import time
@@ -17,27 +18,11 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dbtools import WIB, bump, diff_journals, finalize_files, load_db  # noqa: E402
+from dbtools import WIB, bump, diff_journals, finalize_files, load_db, load_pages  # noqa: E402
 
 PORTAL = "https://sinta.kemdiktisaintek.go.id/journals"
 TIER = {"S1": "S12", "S2": "S12", "S3": "S34", "S4": "S34", "S5": "S56", "S6": "S56"}
 UA = "CosmisJournal/1.0 (+https://github.com/alifnr798/Cosmis-Journal)"
-
-
-def norm(issn):
-    return re.sub(r"[^0-9X]", "", str(issn or "").upper())
-
-
-def parse(page):
-    """Hasil pencarian portal -> [{id, name, issn: {..}, level}]"""
-    out = []
-    for block in page.split('class="affil-name')[1:]:
-        head = re.search(r'journals/profile/(\d+)">\s*(.*?)\s*<', block, re.S)
-        level = re.search(r'num-stat accredited">.*?</i>\s*(S[1-6])\b', block, re.S)
-        issn = {norm(x) for x in re.findall(r"[PE]-ISSN : ([0-9Xx-]+)", block)} - {"", "0"}
-        if head:
-            out.append({"id": head[1], "name": html.unescape(head[2]), "issn": issn, "level": level and level[1]})
-    return out
 
 
 def valid_until(page):
@@ -62,42 +47,59 @@ def apply_level(j, level, until, today):
     j["index"] = ", ".join([f"SINTA {level[1:]} (berlaku s.d. {until})"] + rest)
 
 
+def parse_profile(page):
+    """Halaman profil (HTML atau markdown Firecrawl) -> (level, tahun terakhir berlaku)"""
+    level = re.search(r"Sinta (\d)(?:<[^>]+>|\s)*Current Acreditation", page)
+    table = page.partition("History Accreditation")[2]
+    if "</table>" in table:
+        return level and "S" + level[1], valid_until(page)
+    row = re.search(r"^\|(?: *20\d\d *\|)+", table, re.M)
+    return level and "S" + level[1], max(map(int, re.findall(r"20\d\d", row[0])), default=None) if row else None
+
+
+def due(j, today):
+    """Perlu dilihat lagi: akreditasi habis atau berakhir tahun ini, atau terakhir dicek hampir setahun lalu."""
+    seen = re.search(r"\d{4}-\d\d-\d\d", str(j.get("sinta_status")))
+    return j["sinta_until"] <= today.year or not seen or (today - dt.date.fromisoformat(seen[0])).days > 330
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", default="docs/data/journals.json")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--todo", action="store_true")
+    ap.add_argument("--pages")
     a = ap.parse_args()
     before, db = load_db(a.db), load_db(a.db)
-    today = dt.datetime.now(WIB).date().isoformat()
-    seen, failed, missing = 0, [], []
-    for j in db["journals"]:
-        if not j["tier"].startswith("S") or not j.get("issn"):
+    today = dt.datetime.now(WIB).date()
+    js = [j for j in db["journals"] if j.get("sinta_id")]
+    if a.todo:
+        print("\n".join(f'{j["id"]}\t{PORTAL}/profile/{j["sinta_id"]}' for j in js if due(j, today)))
+        return
+    saved = load_pages(a.pages) if a.pages else None
+    seen, failed = 0, []
+    for j in js:
+        path = f'/profile/{j["sinta_id"]}'
+        if saved is not None and PORTAL + path not in saved:
             continue
-        hit, until = None, None
-        for issn in j["issn"]:
-            try:
-                hit = next((r for r in parse(fetch(f"?q={norm(issn)}")) if norm(issn) in r["issn"] and r["level"]), None)
-                if hit:
-                    until = valid_until(fetch(f'/profile/{hit["id"]}'))
-            except Exception as e:  # portal sering lambat: lewati, jangan ubah data
-                failed.append(f'{j["name"]}: {e}')
-                break
-            time.sleep(1)
-            if hit:
-                break
-        if hit and until:
-            seen += 1
-            if (hit["level"], until) != (j.get("sinta"), j.get("sinta_until")):
-                apply_level(j, hit["level"], until, today)
-        elif not failed or not failed[-1].startswith(j["name"]):
-            missing.append(j["name"])
-    print(f"Portal SINTA: {seen} jurnal ditemukan, {len(failed)} gagal diakses")
-    print("\n".join("- " + f for f in failed[:20]))
-    print("Tidak ditemukan: " + ("; ".join(missing) or "tidak ada"))
+        try:
+            level, until = parse_profile(saved[PORTAL + path] if saved is not None else fetch(path))
+            if not level or not until:
+                raise ValueError("level atau masa berlaku tidak terbaca")
+        except Exception as e:  # portal sering lambat: lewati, jangan ubah data
+            failed.append(f'{j["name"]}: {e}')
+            continue
+        finally:
+            if saved is None:
+                time.sleep(1)
+        seen += 1
+        apply_level(j, level, until, today.isoformat())
+    print(f"Portal SINTA: {seen} jurnal terbaca, {len(failed)} gagal")
+    print("\n".join("- " + f for f in failed))
     items = diff_journals(before, db)
     print("\n".join(f'- {i["journal"]}: {i.get("field")} {i.get("old")} -> {i.get("new")}' for i in items))
-    if items and not a.dry_run:
-        bump(db, items, "Level SINTA disamakan dengan portal SINTA resmi.", sources=[PORTAL])
+    if seen and not a.dry_run:
+        bump(db, items, f"Level dan masa berlaku SINTA {seen} jurnal dicek ulang di portal resmi.", sources=[PORTAL])
         finalize_files(Path(a.db).parent, db)
 
 

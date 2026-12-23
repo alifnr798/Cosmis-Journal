@@ -84,7 +84,8 @@ Aturan pengamannya:
 ## 5. Perubahan manual (SINTA, jurnal baru, koreksi)
 
 Level dan masa berlaku SINTA disamakan dengan portal resmi lewat `python scripts/update_sinta.py` (dicocokkan lewat ISSN).
-Portal menolak server GitHub (HTTP 403), jadi jalankan dari komputer sendiri, minimal tiap awal tahun. Akreditasi yang lewat
+Portal menolak server GitHub (HTTP 403), jadi jalankan dari komputer sendiri, atau unduh halamannya lewat Firecrawl lalu pakai
+`--pages`. `--todo` menampilkan halaman yang perlu dilihat lagi (juga ada di `scripts/check_fees.py`). Akreditasi yang lewat
 masa berlakunya otomatis ditandai "habis" oleh aplikasi tanpa menunggu pembaruan.
 Untuk mengubah data lain dengan tangan:
 
@@ -112,6 +113,7 @@ Tiap tanggal 2, `scripts/check_fees.py` membuka ulang halaman biaya tiap jurnal.
 |---|---|
 | `tier` | `Q1` `Q2` `Q3` `Q4` `Q?` (Scopus), `S12` `S34` `S56` `S?` (SINTA), `PROC` (prosiding) |
 | `sinta` | `S1`–`S6` atau `null` |
+| `sinta_id` | angka di alamat profil portal SINTA (`/journals/profile/4399`) |
 | `sinta_until` | tahun terakhir akreditasi berlaku; lewat tahun itu aplikasi menampilkan "SINTA 2, habis 2024" |
 | `fields` | gabungan `H` (hidrodinamika), `D` (desain/produksi), `S` (struktur), `K` (kendali & IoT) |
 | `tags` | kata kunci dari daftar `taxonomy` di bagian atas file |

@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Fungsi bersama untuk merawat database jurnal (dipakai update_db.py dan finalize_db.py)."""
 import datetime as dt
+import glob
 import hashlib
 import json
 from pathlib import Path
@@ -15,11 +16,31 @@ FIELD_LABELS = {
     "review_status": "Status data review", "url": "Link", "issn": "ISSN", "fields": "Bidang", "tags": "Kata kunci",
     "lang": "Bahasa", "note": "Catatan", "sinta_status": "Status SINTA", "sinta_until": "Akreditasi SINTA berlaku sampai", "quartile_src": "Sumber kuartil",
 }
-IGNORE_FIELDS = {"fee_checked", "fee_seen", "sjr_hist", "scopus_stop", "openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
+IGNORE_FIELDS = {"sinta_id", "sinta_status", "fee_checked", "fee_seen", "sjr_hist", "scopus_stop", "openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
 
 
 def load_db(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def load_pages(pattern):
+    """Halaman yang diunduh lewat Firecrawl (berkas JSON hasil scrape atau batch) -> {url: isi}.
+    Dipakai untuk situs yang tidak bisa dibuka dari server GitHub."""
+    out = {}
+
+    def walk(x):
+        if isinstance(x, dict):
+            meta, body = x.get("metadata") or {}, x.get("rawHtml") or x.get("html") or x.get("markdown")
+            if isinstance(meta, dict) and meta.get("sourceURL") and body and int(meta.get("statusCode") or 200) < 400:
+                out[meta["sourceURL"].rstrip("/")] = body
+        for v in x.values() if isinstance(x, dict) else x if isinstance(x, list) else ():
+            walk(v)
+    for f in glob.glob(pattern):
+        try:
+            walk(json.loads(Path(f).read_text(encoding="utf-8")))
+        except (ValueError, UnicodeDecodeError, IsADirectoryError):
+            continue
+    return out
 
 
 def content_hash(db):

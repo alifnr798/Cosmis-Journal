@@ -2,7 +2,7 @@
  "schema": 1,
  "seq": 19,
  "version": "2026.12.24",
- "generated": "2026-12-24T05:22:00+07:00",
+ "generated": "2026-12-24T05:27:41+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -14842,7 +14842,8 @@
    "openalex_id": "https://openalex.org/S4210203007",
    "sources": null,
    "note": null,
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "6791"
   },
   {
    "id": "iptek-the-journal-for-technology-and-science",
@@ -14910,7 +14911,8 @@
    "sources": "https://journal.its.ac.id/index.php/jts/apc",
    "note": null,
    "sinta_until": 2024,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "4399"
   },
   {
    "id": "indonesian-journal-of-maritime-technology-ismatech",
@@ -14981,7 +14983,8 @@
    "openalex_id": "https://openalex.org/S4390296968",
    "sources": "journal.itk.ac.id/index.php/ismatech/about; .../publicationfee; .../peerreview; pencarian SINTA",
    "note": "Lingkup sangat pas: desain kapal, hidrodinamika, marine engineering, kelistrikan & kendali kapal. Terbit Juni & Desember; double-blind, min. 2 reviewer. Akreditasi baru (April 2026).",
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "16598"
   },
   {
    "id": "international-journal-of-marine-engineering-innovation-and-r",
@@ -15040,7 +15043,8 @@
    "openalex_id": "https://openalex.org/S4210172442",
    "sources": "iptek.its.ac.id/index.php/ijmeir/about/submissions; daftar akreditasi ITS Okt 2022",
    "note": null,
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "sinta_id": "3538"
   },
   {
    "id": "international-journal-of-naval-architecture-and-marine-techn",
@@ -15162,7 +15166,8 @@
    "openalex_id": "https://openalex.org/S4210213537",
    "sources": "iptek.its.ac.id/index.php/ijoce/about/submissions",
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "9313"
   },
   {
    "id": "journal-of-earth-and-marine-technology-jemt",
@@ -15220,7 +15225,8 @@
    "openalex_id": "https://openalex.org/S4210225641",
    "sources": "ejurnal.itats.ac.id/jemt/pages/view/fee",
    "note": "Teknologi kelautan, rekayasa pantai & offshore.",
-   "sinta_until": 2030
+   "sinta_until": 2030,
+   "sinta_id": "9769"
   },
   {
    "id": "journal-of-marine-earth-science-and-technology-jmest",
@@ -15277,7 +15283,8 @@
    "openalex_id": "https://openalex.org/S4387287451",
    "sources": null,
    "note": null,
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "15071"
   },
   {
    "id": "jurnal-ilmu-dan-teknologi-kelautan-tropis",
@@ -15338,7 +15345,8 @@
      0.146
     ]
    ],
-   "sinta_until": 2030
+   "sinta_until": 2030,
+   "sinta_id": "779"
   },
   {
    "id": "jurnal-inovtek-polbeng",
@@ -15398,7 +15406,8 @@
    "openalex_id": null,
    "sources": null,
    "note": "Polbeng memiliki prodi Teknik Perkapalan; link perlu dicek.",
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "3543"
   },
   {
    "id": "jurnal-maritim-politeknik-negeri-samarinda",
@@ -15512,7 +15521,8 @@
    "openalex_id": "https://openalex.org/S4404677439",
    "sources": "https://journal.poltekpelaceh.ac.id/index.php/jumama/about/submissions",
    "note": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus.",
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "17675"
   },
   {
    "id": "jurnal-midship",
@@ -15621,7 +15631,8 @@
    "openalex_id": "https://openalex.org/S4210233895",
    "sources": null,
    "note": "Link perlu dicek (portal Balitbanghub dapat berpindah).",
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "6443"
   },
   {
    "id": "jurnal-riset-teknologi-terapan-kemaritiman-jrt2k",
@@ -15676,7 +15687,8 @@
    "sources": "https://journal.unhas.ac.id/index.php/jrt2k/en/publication-fee",
    "note": null,
    "sinta_until": 2027,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "17220"
   },
   {
    "id": "jurnal-riset-teknologi-perkapalan-jrtp",
@@ -15803,7 +15815,8 @@
    "openalex_id": "https://openalex.org/S4210207087",
    "sources": "sinta.kemdiktisaintek.go.id/journals?q=maritim; jurnal.akmicirebon.ac.id/index.php/akmi/publicationfee",
    "note": "KOREKSI: versi sebelumnya keliru menyebut STIP Jakarta. Lingkup: sistem permesinan, kelistrikan, desain kapal, kendali & otomasi.",
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "10292"
   },
   {
    "id": "jurnal-teknik-its",
@@ -15870,7 +15883,8 @@
    "openalex_id": "https://openalex.org/S2738286576",
    "sources": null,
    "note": "Wadah umum artikel tugas akhir ITS, termasuk perkapalan.",
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "sinta_id": "2017"
   },
   {
    "id": "jurnal-teknik-perkapalan-undip",
@@ -16055,7 +16069,8 @@
    "openalex_id": "https://openalex.org/S4210190701",
    "sources": null,
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "17529"
   },
   {
    "id": "jurnal-teknologi-perikanan-dan-kelautan-ipb",
@@ -16112,7 +16127,8 @@
    "openalex_id": "https://openalex.org/S4210226075",
    "sources": "journal.ipb.ac.id/index.php/jtpk/ArticleProcessingCharge",
    "note": "Cocok untuk desain & stabilitas kapal perikanan.",
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "sinta_id": "123"
   },
   {
    "id": "kapal-jurnal-ilmu-pengetahuan-dan-teknologi-kelautan",
@@ -16185,7 +16201,8 @@
    "openalex_id": "https://openalex.org/S2737423788",
    "sources": "https://ejournal.undip.ac.id/index.php/kapal/about/editorialPolicies",
    "note": "Pilihan SINTA kuat untuk perkapalan: S2, terbit Feb/Jun/Okt.",
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "3860"
   },
   {
    "id": "marine-fisheries-journal-of-marine-fisheries-technology-and",
@@ -16237,7 +16254,8 @@
    "openalex_id": "https://openalex.org/S2764779562",
    "sources": "journal.ipb.ac.id/jpsp/charge",
    "note": "Kapal ikan & alat tangkap.",
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "810"
   },
   {
    "id": "maritime-park-journal-of-maritime-technology-and-society",
@@ -16301,7 +16319,8 @@
    "openalex_id": "https://openalex.org/S4387279155",
    "sources": "journal.unhas.ac.id/index.php/maritimepark/author-fees; pencarian SINTA",
    "note": "Berbahasa Inggris; terbit Februari, Juni, Oktober.",
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "13894"
   },
   {
    "id": "ocean-engineering-jurnal-ilmu-teknik-dan-teknologi-maritim",
@@ -16357,7 +16376,8 @@
    "sources": "https://journal.unimar-amni.ac.id/index.php/ocean/AuthorFees",
    "note": "Terbit triwulanan (Mar/Jun/Sep/Des).",
    "sinta_until": 2028,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "16283"
   },
   {
    "id": "saintara-jurnal-ilmiah-ilmu-ilmu-maritim",
@@ -16415,7 +16435,8 @@
    "openalex_id": "https://openalex.org/S4210182106",
    "sources": null,
    "note": "Fokus kepelautan (nautika & teknika); relevan untuk permesinan & operasi kapal.",
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "sinta_id": "8635"
   },
   {
    "id": "warta-penelitian-perhubungan",
@@ -16471,7 +16492,8 @@
    "openalex_id": "https://openalex.org/S4210169177",
    "sources": null,
    "note": "Link perlu dicek.",
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "3477"
   },
   {
    "id": "wave-jurnal-ilmiah-teknologi-maritim",
@@ -16541,7 +16563,8 @@
    "openalex_id": "https://openalex.org/S4210193051",
    "sources": "ejournal.brin.go.id/jurnalwave/editorialpolicies",
    "note": "Terbit 2x/tahun (Juni & Desember); batas naskah 31 Mei & 30 Nov.",
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "sinta_id": "6264"
   },
   {
    "id": "zona-laut-journal-of-ocean-science-and-technology-innovation",
@@ -16611,7 +16634,8 @@
    "openalex_id": null,
    "sources": "journal.unhas.ac.id/index.php/zonalaut/Information",
    "note": "Terbit Maret/Juli/November; wajib bahasa Inggris mulai November 2026.",
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "10705"
   },
   {
    "id": "iptek-the-journal-of-engineering-its",
@@ -16678,7 +16702,8 @@
    "openalex_id": "https://openalex.org/S4210200961",
    "sources": "journal.its.ac.id/index.php/joe/about/submissions",
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "9356"
   },
   {
    "id": "jmes-the-international-journal-of-mechanical-engineering-and",
@@ -16740,7 +16765,8 @@
    "openalex_id": "https://openalex.org/S4210209549",
    "sources": null,
    "note": null,
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "8352"
   },
   {
    "id": "jurnal-nasional-aplikasi-mekatronika-otomasi-dan-robot-indus",
@@ -16791,7 +16817,8 @@
    "openalex_id": "https://openalex.org/S4210219526",
    "sources": null,
    "note": null,
-   "sinta_until": 2024
+   "sinta_until": 2024,
+   "sinta_id": "9884"
   },
   {
    "id": "jurnal-polimesin",
@@ -16848,7 +16875,8 @@
    "sources": "https://e-jurnal.pnl.ac.id/polimesin/about/submissions",
    "note": "PERINGATAN (24 Des 2026): Beranda situs jurnal ini menampilkan iklan judi online saat dicek 24 Desember 2026. Halaman submission masih normal; hubungi redaksi lewat email sebelum login atau membayar.",
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "3959"
   },
   {
    "id": "jurnal-rekayasa-mesin-universitas-brawijaya",
@@ -16911,7 +16939,8 @@
    "openalex_id": "https://openalex.org/S4210179088",
    "sources": "rekayasamesin.ub.ac.id/index.php/rm/authorfees",
    "note": null,
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "1311"
   },
   {
    "id": "majalah-ilmiah-pengkajian-industri-brin",
@@ -16971,7 +17000,8 @@
    "openalex_id": "https://openalex.org/S4210167616",
    "sources": null,
    "note": "Link perlu dicek.",
-   "sinta_until": 2025
+   "sinta_until": 2025,
+   "sinta_id": "1978"
   },
   {
    "id": "mekanika-majalah-ilmiah-mekanika",
@@ -17030,7 +17060,8 @@
    "sources": "https://jurnal.uns.ac.id/mekanika/about/editorialPolicies",
    "note": null,
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "5810"
   },
   {
    "id": "rotasi-teknik-mesin-undip",
@@ -17087,7 +17118,8 @@
    "sources": "https://ejournal.undip.ac.id/index.php/rotasi/about/editorialPolicies",
    "note": null,
    "sinta_until": 2025,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "3272"
   },
   {
    "id": "teknik-universitas-diponegoro",
@@ -17154,7 +17186,8 @@
    "openalex_id": "https://openalex.org/S4210198685",
    "sources": null,
    "note": null,
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "71"
   },
   {
    "id": "buletin-ilmiah-sarjana-teknik-elektro-biste",
@@ -17212,7 +17245,8 @@
     ]
    ],
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "7791"
   },
   {
    "id": "elkha-jurnal-teknik-elektro",
@@ -17262,7 +17296,8 @@
    "openalex_id": null,
    "sources": null,
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "3706"
   },
   {
    "id": "emitter-international-journal-of-engineering-technology",
@@ -17312,7 +17347,8 @@
    "openalex_id": "https://openalex.org/S4210214221",
    "sources": null,
    "note": "Situs memuat halaman \"Citedness Scopus\", tetapi jurnal ini tidak ada di data SJR 2025.",
-   "sinta_until": 2025
+   "sinta_until": 2025,
+   "sinta_id": "1071"
   },
   {
    "id": "ijeis-indonesian-journal-of-electronics-and-instrumentation",
@@ -17362,7 +17398,8 @@
    "openalex_id": "https://openalex.org/S4210191014",
    "sources": null,
    "note": null,
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "1078"
   },
   {
    "id": "jaree-journal-on-advanced-research-in-electrical-engineering",
@@ -17412,7 +17449,8 @@
    "openalex_id": "https://openalex.org/S4210194627",
    "sources": "https://jaree.its.ac.id/jaree/about",
    "note": "Link perlu dicek (tidak tercantum di portal journal.its.ac.id saat dicek).",
-   "sinta_until": 2026
+   "sinta_until": 2026,
+   "sinta_id": "5611"
   },
   {
    "id": "jiteki-jurnal-ilmiah-teknik-elektro-komputer-dan-informatika",
@@ -17462,7 +17500,8 @@
    "openalex_id": null,
    "sources": null,
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "3473"
   },
   {
    "id": "jnteti-jurnal-nasional-teknik-elektro-dan-teknologi-informas",
@@ -17512,7 +17551,8 @@
    "openalex_id": null,
    "sources": "jurnal.ugm.ac.id/v3/JNTETI/Authorguidelines#APC",
    "note": null,
-   "sinta_until": 2027
+   "sinta_until": 2027,
+   "sinta_id": "831"
   },
   {
    "id": "jtiik-jurnal-teknologi-informasi-dan-ilmu-komputer",
@@ -17562,7 +17602,8 @@
    "openalex_id": null,
    "sources": "jtiik.ub.ac.id/index.php/jtiik/Biaya-publikasi",
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "1093"
   },
   {
    "id": "juti-jurnal-ilmiah-teknologi-informasi",
@@ -17612,7 +17653,8 @@
    "openalex_id": "https://openalex.org/S4210190126",
    "sources": null,
    "note": null,
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "15363"
   },
   {
    "id": "jurnal-elektronika-dan-telekomunikasi-jet",
@@ -17663,7 +17705,8 @@
    "sources": "https://jurnalet.brin.go.id/jet/apc",
    "note": "Link perlu dicek (migrasi portal BRIN).",
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "931"
   },
   {
    "id": "jurnal-infotel",
@@ -17713,7 +17756,8 @@
    "openalex_id": "https://openalex.org/S4210188896",
    "sources": null,
    "note": null,
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "1170"
   },
   {
    "id": "jurnal-nasional-teknik-elektro-jnte",
@@ -17770,7 +17814,8 @@
      0.165
     ]
    ],
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "4034"
   },
   {
    "id": "jurnal-resti-rekayasa-sistem-dan-teknologi-informasi",
@@ -17827,7 +17872,8 @@
     ]
    ],
    "sinta_until": 2026,
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "sinta_id": "3999"
   },
   {
    "id": "jurnal-rekayasa-elektrika",
@@ -17877,7 +17923,8 @@
    "openalex_id": "https://openalex.org/S4210178035",
    "sources": null,
    "note": null,
-   "sinta_until": 2029
+   "sinta_until": 2029,
+   "sinta_id": "901"
   },
   {
    "id": "jurnal-sistem-komputer-jsiskom",
@@ -17926,7 +17973,8 @@
    "openalex_id": null,
    "sources": null,
    "note": "Situsnya hampir kosong saat dicek 24 Desember 2026. Hubungi redaksi sebelum submit.",
-   "sinta_until": 2024
+   "sinta_until": 2024,
+   "sinta_id": "1190"
   },
   {
    "id": "jurnal-teknik-elektro-universitas-negeri-semarang",
@@ -17976,7 +18024,8 @@
    "openalex_id": "https://openalex.org/S4387291634",
    "sources": "https://journal.unnes.ac.id/journals/jte/announcement/view/34",
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "545"
   },
   {
    "id": "kinetik-game-technology-information-system-computer-network",
@@ -18026,7 +18075,8 @@
    "openalex_id": "https://openalex.org/S4210206379",
    "sources": null,
    "note": null,
-   "sinta_until": 2028
+   "sinta_until": 2028,
+   "sinta_id": "1197"
   }
  ],
  "changelog": [
@@ -24591,13 +24641,6 @@
     {
      "type": "changed",
      "journal": "Mechanical Engineering for Society and Industry (MESI)",
-     "field": "Status SINTA",
-     "old": "-",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Mechanical Engineering for Society and Industry (MESI)",
      "field": "Link",
      "old": "https://journal.umy.ac.id/index.php/mesi",
      "new": "https://journal.unimma.ac.id/index.php/mesi"
@@ -24615,13 +24658,6 @@
      "field": "SINTA",
      "old": "-",
      "new": "S4"
-    },
-    {
-     "type": "changed",
-     "journal": "ALBACORE: Jurnal Penelitian Perikanan Laut",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -24668,13 +24704,6 @@
     {
      "type": "changed",
      "journal": "IPTEK The Journal for Technology and Science",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi: situs jurnal menyebut akreditasi SINTA 2 berlaku sampai 2023",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "IPTEK The Journal for Technology and Science",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2024"
@@ -24696,13 +24725,6 @@
     {
      "type": "changed",
      "journal": "Indonesian Journal of Maritime Technology (ISMATECH)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (SK 156/C/C3/KPT/2026, 7 Apr 2026; periode akreditasi 2 tahun 2025)",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Indonesian Journal of Maritime Technology (ISMATECH)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2027"
@@ -24713,13 +24735,6 @@
      "field": "Indeksasi",
      "old": "SINTA 2",
      "new": "SINTA 2 (berlaku s.d. 2026)"
-    },
-    {
-     "type": "changed",
-     "journal": "International Journal of Marine Engineering Innovation and Research (IJMEIR)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -24737,13 +24752,6 @@
     },
     {
      "type": "changed",
-     "journal": "International Journal of Naval Architecture and Marine Technology (IJNAMeT)",
-     "field": "Status SINTA",
-     "old": "Belum terakreditasi (ISSN masih placeholder saat dicek)",
-     "new": "Tidak ditemukan di portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
      "journal": "International Journal of Offshore and Coastal Engineering (IJOCE)",
      "field": "Indeksasi",
      "old": "SINTA (level perlu cek)",
@@ -24755,13 +24763,6 @@
      "field": "SINTA",
      "old": "-",
      "new": "S4"
-    },
-    {
-     "type": "changed",
-     "journal": "International Journal of Offshore and Coastal Engineering (IJOCE)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -24794,13 +24795,6 @@
     {
      "type": "changed",
      "journal": "Journal of Earth and Marine Technology (JEMT)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Journal of Earth and Marine Technology (JEMT)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2030"
@@ -24829,13 +24823,6 @@
     {
      "type": "changed",
      "journal": "Journal of Marine-Earth Science and Technology (JMEST)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Journal of Marine-Earth Science and Technology (JMEST)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2027"
@@ -24853,13 +24840,6 @@
      "field": "Indeksasi",
      "old": "Scopus, SINTA 2 (perlu konfirmasi)",
      "new": "SINTA 2 (berlaku s.d. 2030), Scopus"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Ilmu dan Teknologi Kelautan Tropis",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -24892,13 +24872,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Inovtek Polbeng",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Inovtek Polbeng",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
@@ -24919,13 +24892,6 @@
     },
     {
      "type": "changed",
-     "journal": "Jurnal Maritim (Politeknik Negeri Samarinda)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Tidak ditemukan di portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
      "journal": "Jurnal Maritim Malahayati (JUMAMA)",
      "field": "Indeksasi",
      "old": "SINTA 4",
@@ -24937,13 +24903,6 @@
      "field": "Catatan",
      "old": "Fokus pelayaran; relevan untuk permesinan & sistem kapal.",
      "new": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus."
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Maritim Malahayati (JUMAMA)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -24968,13 +24927,6 @@
     },
     {
      "type": "changed",
-     "journal": "Jurnal Midship",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Tidak ditemukan di portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
      "journal": "Jurnal Penelitian Transportasi Laut",
      "field": "Indeksasi",
      "old": "SINTA 2 (perlu konfirmasi)",
@@ -24986,13 +24938,6 @@
      "field": "SINTA",
      "old": "S2",
      "new": "S3"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Penelitian Transportasi Laut",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25046,13 +24991,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Riset & Teknologi Terapan Kemaritiman (JRT2K)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2027"
@@ -25101,24 +25039,10 @@
     },
     {
      "type": "changed",
-     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Tidak ditemukan di portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
      "journal": "Jurnal Sains Teknologi Transportasi Maritim (AKMI Suaka Bahari Cirebon)",
      "field": "Indeksasi",
      "old": "SINTA 2",
      "new": "SINTA 2 (berlaku s.d. 2029)"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Sains Teknologi Transportasi Maritim (AKMI Suaka Bahari Cirebon)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (SK 295/C/C3/KPT/2026; Vol 7(1) 2025 - Vol 11(2) 2029)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25140,13 +25064,6 @@
      "field": "SINTA",
      "old": "S5",
      "new": "S4"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Teknik ITS",
-     "field": "Status SINTA",
-     "old": "Terverifikasi per Okt 2022 (daftar ITS)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25178,24 +25095,10 @@
     },
     {
      "type": "changed",
-     "journal": "Jurnal Teknik Perkapalan (Undip)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Tidak ditemukan di portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
      "journal": "Jurnal Teknik Perkapalan Universitas Hang Tuah (e-jurnal)",
      "field": "Indeksasi",
      "old": "SINTA (level perlu cek)",
      "new": "Belum ada di portal SINTA"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Teknik Perkapalan Universitas Hang Tuah (e-jurnal)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Tidak ditemukan di portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25210,13 +25113,6 @@
      "field": "SINTA",
      "old": "-",
      "new": "S5"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Teknologi Maritim (PPNS)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25249,13 +25145,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Teknologi Perikanan dan Kelautan (IPB)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Teknologi Perikanan dan Kelautan (IPB)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2026"
@@ -25266,13 +25155,6 @@
      "field": "Indeksasi",
      "old": "SINTA 2, DOAJ",
      "new": "SINTA 2 (berlaku s.d. 2029), DOAJ"
-    },
-    {
-     "type": "changed",
-     "journal": "Kapal: Jurnal Ilmu Pengetahuan dan Teknologi Kelautan",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (pengumuman jurnal)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25305,13 +25187,6 @@
     {
      "type": "changed",
      "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Marine Fisheries: Journal of Marine Fisheries Technology and Management",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2027"
@@ -25329,13 +25204,6 @@
      "field": "Indeksasi",
      "old": "SINTA 3",
      "new": "SINTA 3 (berlaku s.d. 2027)"
-    },
-    {
-     "type": "changed",
-     "journal": "Maritime Park: Journal of Maritime Technology and Society",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25382,13 +25250,6 @@
     {
      "type": "changed",
      "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (S5: Vol 2 No 2 2023 s.d. Vol 7 No 1 2028)",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Ocean Engineering: Jurnal Ilmu Teknik dan Teknologi Maritim",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
@@ -25399,13 +25260,6 @@
      "field": "Indeksasi",
      "old": "SINTA 4",
      "new": "SINTA 4 (berlaku s.d. 2026)"
-    },
-    {
-     "type": "changed",
-     "journal": "Saintara: Jurnal Ilmiah Ilmu-Ilmu Maritim",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25424,13 +25278,6 @@
     {
      "type": "changed",
      "journal": "Warta Penelitian Perhubungan",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Warta Penelitian Perhubungan",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2027"
@@ -25441,13 +25288,6 @@
      "field": "Indeksasi",
      "old": "SINTA 4",
      "new": "SINTA 4 (berlaku s.d. 2026)"
-    },
-    {
-     "type": "changed",
-     "journal": "Wave: Jurnal Ilmiah Teknologi Maritim",
-     "field": "Status SINTA",
-     "old": "Terverifikasi (pencarian SINTA, 8 Okt 2026)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25469,13 +25309,6 @@
      "field": "SINTA",
      "old": "-",
      "new": "S3"
-    },
-    {
-     "type": "changed",
-     "journal": "Zona Laut: Journal of Ocean Science and Technology Innovation",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25515,13 +25348,6 @@
     {
      "type": "changed",
      "journal": "IPTEK The Journal of Engineering (ITS)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "IPTEK The Journal of Engineering (ITS)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
@@ -25539,13 +25365,6 @@
      "field": "Indeksasi",
      "old": "SINTA 3",
      "new": "SINTA 3 (berlaku s.d. 2027)"
-    },
-    {
-     "type": "changed",
-     "journal": "JMES - The International Journal of Mechanical Engineering and Sciences (ITS)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25574,13 +25393,6 @@
      "field": "SINTA",
      "old": "-",
      "new": "S5"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Nasional Aplikasi Mekatronika, Otomasi dan Robot Industri (AMORI)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25641,13 +25453,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Polimesin",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Polimesin",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2029"
@@ -25669,13 +25474,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Rekayasa Mesin (Universitas Brawijaya)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Rekayasa Mesin (Universitas Brawijaya)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2029"
@@ -25693,13 +25491,6 @@
      "field": "SINTA",
      "old": "-",
      "new": "S3"
-    },
-    {
-     "type": "changed",
-     "journal": "Majalah Ilmiah Pengkajian Industri (BRIN)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25735,13 +25526,6 @@
      "field": "Indeksasi",
      "old": "SINTA 2 (perlu konfirmasi)",
      "new": "SINTA 2 (berlaku s.d. 2029)"
-    },
-    {
-     "type": "changed",
-     "journal": "Mekanika: Majalah Ilmiah Mekanika",
-     "field": "Status SINTA",
-     "old": "Situs jurnal (SK 295/C/C3/KPT/2026)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25788,13 +25572,6 @@
     {
      "type": "changed",
      "journal": "Rotasi (Teknik Mesin Undip)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Rotasi (Teknik Mesin Undip)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2025"
@@ -25812,13 +25589,6 @@
      "field": "SINTA",
      "old": "S2",
      "new": "S3"
-    },
-    {
-     "type": "changed",
-     "journal": "Teknik (Universitas Diponegoro)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -25872,13 +25642,6 @@
     {
      "type": "changed",
      "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Buletin Ilmiah Sarjana Teknik Elektro (BISTE)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2029"
@@ -25907,13 +25670,6 @@
     {
      "type": "changed",
      "journal": "ELKHA: Jurnal Teknik Elektro",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "ELKHA: Jurnal Teknik Elektro",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
@@ -25935,13 +25691,6 @@
     {
      "type": "changed",
      "journal": "EMITTER International Journal of Engineering Technology",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "EMITTER International Journal of Engineering Technology",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2025"
@@ -25959,13 +25708,6 @@
      "field": "SINTA",
      "old": "S2",
      "new": "S3"
-    },
-    {
-     "type": "changed",
-     "journal": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -26005,13 +25747,6 @@
     {
      "type": "changed",
      "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
-     "field": "Status SINTA",
-     "old": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "JAREE (Journal on Advanced Research in Electrical Engineering)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2026"
@@ -26036,13 +25771,6 @@
      "field": "SINTA",
      "old": "S2",
      "new": "S3"
-    },
-    {
-     "type": "changed",
-     "journal": "JITEKI (Jurnal Ilmiah Teknik Elektro Komputer dan Informatika)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -26075,13 +25803,6 @@
     {
      "type": "changed",
      "journal": "JNTETI (Jurnal Nasional Teknik Elektro dan Teknologi Informasi)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "JNTETI (Jurnal Nasional Teknik Elektro dan Teknologi Informasi)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2027"
@@ -26103,13 +25824,6 @@
     {
      "type": "changed",
      "journal": "JTIIK (Jurnal Teknologi Informasi dan Ilmu Komputer)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "JTIIK (Jurnal Teknologi Informasi dan Ilmu Komputer)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
@@ -26127,13 +25841,6 @@
      "field": "ISSN",
      "old": "1412-6389",
      "new": "1412-6389, 2406-8535"
-    },
-    {
-     "type": "changed",
-     "journal": "JUTI: Jurnal Ilmiah Teknologi Informasi",
-     "field": "Status SINTA",
-     "old": "Terverifikasi per Okt 2022 (daftar ITS) - cek perpanjangan",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -26166,13 +25873,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Elektronika dan Telekomunikasi (JET)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Elektronika dan Telekomunikasi (JET)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2029"
@@ -26194,13 +25894,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Infotel",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Infotel",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2029"
@@ -26218,13 +25911,6 @@
      "field": "SINTA",
      "old": "S2",
      "new": "S1"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Nasional Teknik Elektro (JNTE)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -26271,13 +25957,6 @@
     {
      "type": "changed",
      "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2026"
@@ -26288,13 +25967,6 @@
      "field": "Indeksasi",
      "old": "SINTA 2 (perlu konfirmasi)",
      "new": "SINTA 2 (berlaku s.d. 2029)"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Rekayasa Elektrika",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -26334,13 +26006,6 @@
     {
      "type": "changed",
      "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
-     "field": "Status SINTA",
-     "old": "Perlu konfirmasi",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2024"
@@ -26358,13 +26023,6 @@
      "field": "Indeksasi",
      "old": "SINTA 2",
      "new": "SINTA 2 (berlaku s.d. 2028)"
-    },
-    {
-     "type": "changed",
-     "journal": "Jurnal Teknik Elektro (Universitas Negeri Semarang)",
-     "field": "Status SINTA",
-     "old": "Situs jurnal (SK 10/C/C3/DT.05.00/2025, berlaku 2024-2028)",
-     "new": "Portal SINTA, 2026-12-24"
     },
     {
      "type": "changed",
@@ -26390,13 +26048,6 @@
     {
      "type": "changed",
      "journal": "Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control",
-     "field": "Status SINTA",
-     "old": "Situs jurnal (logo SINTA 1)",
-     "new": "Portal SINTA, 2026-12-24"
-    },
-    {
-     "type": "changed",
-     "journal": "Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control",
      "field": "Akreditasi SINTA berlaku sampai",
      "old": "-",
      "new": "2028"
@@ -26407,5 +26058,5 @@
    ]
   }
  ],
- "hash": "e262ae99a80c9069"
+ "hash": "2a529aa0186b410a"
 }

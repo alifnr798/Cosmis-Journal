@@ -143,9 +143,10 @@ def main():
     ok(any("tier 'Q5'" in e for e in finalize_db.validate(bad)), "validasi menangkap tier yang salah")
 
     # portal SINTA dan gerbang data (potongan HTML asli portal)
-    hit = update_sinta.parse('<div class="affil-name mb-3"> <a href="https://x/journals/profile/4399">IPTEK A &amp; B</a> P-ISSN : 08534098 <span>|</span> E-ISSN : 20882033 '
-                             '<span class="num-stat accredited"><i class="zmdi"></i> S2 Accredited</span>')
-    ok(hit == [{"id": "4399", "name": "IPTEK A & B", "issn": {"08534098", "20882033"}, "level": "S2"}], "hasil pencarian portal SINTA terbaca")
+    ok(update_sinta.parse_profile('<div class="stat-num">Sinta 2</div> <div class="stat-text">Current Acreditation</div> <small>History Accreditation</small>'
+                                  '<table><td><small> 2023</small></td><td><small> 2024</small></td></table><small> 2031</small>') == ("S2", 2024)
+       and update_sinta.parse_profile("Sinta 1\n\nCurrent Acreditation\n\nHistory Accreditation\n\n|  |  |\n| --- | --- |\n| 2025 | 2026 |\n|  |  |") == ("S1", 2026),
+       "level dan masa berlaku terbaca dari HTML portal maupun markdown Firecrawl")
     ok(update_sinta.valid_until("<small> 2030</small> History Accreditation <table><small> 2023</small><small> 2024</small></table><small> 2031</small>") == 2024,
        "batas akreditasi dibaca dari tabel riwayat saja")
     real = json.loads((ROOT / "docs/data/journals.json").read_text(encoding="utf-8"))

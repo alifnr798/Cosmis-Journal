@@ -6,6 +6,8 @@ Nominal masih tertulis -> tanggal cek (fee_checked) diperbarui.
 Berbeda                -> dilaporkan untuk dilihat manusia. Biaya TIDAK pernah diubah otomatis.
 
   python scripts/check_fees.py [--dry-run] [--report laporan.md]
+  python scripts/check_fees.py --todo                daftar halaman yang belum dicek 25 hari terakhir
+  python scripts/check_fees.py --pages '/x/*.json'   pakai halaman yang sudah diunduh lewat Firecrawl, tanpa internet
 """
 import argparse
 import concurrent.futures as cf
@@ -18,7 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_links import hacked  # noqa: E402
-from dbtools import WIB, bump, finalize_files, load_db  # noqa: E402
+from dbtools import WIB, bump, finalize_files, load_db, load_pages  # noqa: E402
 
 UA = "CosmisJournal/1.0 (+https://github.com/alifnr798/Cosmis-Journal)"
 CUR = r"(?:IDR|Rp\.?|USD|US\$|\$|EUR|€|euros?|CHF|MYR|RM)"
@@ -104,12 +106,24 @@ def main():
     ap.add_argument("--db", default="docs/data/journals.json")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--report")
+    ap.add_argument("--todo", action="store_true")
+    ap.add_argument("--pages")
     a = ap.parse_args()
     db = load_db(a.db)
     js = [j for j in db["journals"] if j["fee_status"].startswith("Terverifikasi (situs") and j["fee_amount"] is not None]
+    now = dt.datetime.now(WIB).date()
+    if a.todo:
+        limit = (now - dt.timedelta(days=25)).isoformat()
+        print("\n".join(f'{j["id"]}\t{pages(j)[0]}' for j in js if (j.get("fee_checked") or "") < limit))
+        return
+    if a.pages:
+        global get
+        saved = load_pages(a.pages)
+        get = lambda u: saved[u.rstrip("/")]  # noqa: E731
+        js = [j for j in js if any(u.rstrip("/") in saved for u in pages(j))]
     with cf.ThreadPoolExecutor(8) as ex:
         res = list(zip(js, ex.map(check, js)))
-    today = dt.datetime.now(WIB).date().isoformat()
+    today = now.isoformat()
     by = lambda s: [(j, i, u) for j, (st, i, u, _) in res if st == s]  # noqa: E731
     for j, (s, _, u, near) in res:
         if s != "cocok":
@@ -128,7 +142,7 @@ def main():
     if a.report:
         Path(a.report).write_text("\n".join(out) + "\n", encoding="utf-8")
     if n and not a.dry_run:
-        bump(db, [], f"Pengecekan bulanan: halaman biaya {n} jurnal dibuka ulang dan masih sesuai.")
+        bump(db, [], f"Pengecekan biaya: halaman {n} jurnal dibuka ulang dan masih sesuai.")
         finalize_files(Path(a.db).parent, db)
 
 
