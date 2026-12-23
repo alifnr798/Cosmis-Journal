@@ -2,9 +2,9 @@
  "schema": 1,
  "seq": 19,
  "version": "2026.12.24",
- "generated": "2026-12-24T05:11:37+07:00",
+ "generated": "2026-12-24T05:22:00+07:00",
  "count": 207,
- "hash": "7e958a57870538a3",
+ "hash": "e262ae99a80c9069",
  "summary": "Semua level SINTA dan masa berlakunya disamakan dengan portal SINTA resmi. Biaya 40 jurnal dibaca ulang di situs jurnalnya; 27 yang keliru atau kosong diperbaiki.",
- "changes": 367
+ "changes": 370
 }

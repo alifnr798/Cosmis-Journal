@@ -2,7 +2,7 @@
  "schema": 1,
  "seq": 19,
  "version": "2026.12.24",
- "generated": "2026-12-24T05:11:37+07:00",
+ "generated": "2026-12-24T05:22:00+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -3239,7 +3239,7 @@
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": null,
    "sources": null,
-   "note": null,
+   "note": "PERINGATAN (24 Des 2026): Situs thejot.net tidak bisa dibuka (404) saat dicek 24 Desember 2026.",
    "sjr_hist": [
     [
      2018,
@@ -5278,7 +5278,7 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210228226",
    "sources": "https://semarakilmu.com.my/journals/index.php/CFD_Letters/about/submissions",
-   "note": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus.",
+   "note": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus. Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal.",
    "sjr_hist": [
     [
      2019,
@@ -15743,7 +15743,7 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S7407079644",
    "sources": "https://cot.unhas.ac.id/journals/index.php/jrtp/navigationMenu/view/Charge",
-   "note": null,
+   "note": "Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal.",
    "fee_checked": "2026-12-24"
   },
   {
@@ -23841,6 +23841,13 @@
     },
     {
      "type": "changed",
+     "journal": "Journal of Ocean Technology",
+     "field": "Catatan",
+     "old": "-",
+     "new": "PERINGATAN (24 Des 2026): Situs thejot.net tidak bisa dibuka (404) saat dicek 24 Desember 2026."
+    },
+    {
+     "type": "changed",
      "journal": "Maritime Transport Research",
      "field": "Nominal biaya",
      "old": "2370",
@@ -23929,6 +23936,13 @@
      "field": "Biaya",
      "old": "APC berlaku (MYR/USD; cek situs)",
      "new": "APC RM3.000 (sekitar USD 700) setelah diterima"
+    },
+    {
+     "type": "changed",
+     "journal": "CFD Letters",
+     "field": "Catatan",
+     "old": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus.",
+     "new": "PERINGATAN Scopus: Scopus berhenti mengindeks jurnal ini (cakupan terakhir 2025). Artikel baru tidak dihitung sebagai publikasi Scopus. Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal."
     },
     {
      "type": "changed",
@@ -25077,6 +25091,13 @@
      "field": "Indeksasi",
      "old": "SINTA (level perlu cek)",
      "new": "Belum ada di portal SINTA"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Riset Teknologi Perkapalan (JRTP)",
+     "field": "Catatan",
+     "old": "-",
+     "new": "Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal."
     },
     {
      "type": "changed",
@@ -26386,5 +26407,5 @@
    ]
   }
  ],
- "hash": "7e958a57870538a3"
+ "hash": "e262ae99a80c9069"
 }

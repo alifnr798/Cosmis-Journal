@@ -17,7 +17,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_links import GAMBLING  # noqa: E402
+from check_links import hacked  # noqa: E402
 from dbtools import WIB, bump, finalize_files, load_db  # noqa: E402
 
 UA = "CosmisJournal/1.0 (+https://github.com/alifnr798/Cosmis-Journal)"
@@ -85,7 +85,7 @@ def check(j):
     for u in pages(j):
         try:
             body = get(u)
-            if GAMBLING.search(body):
+            if hacked(body) == "judi":
                 return "judi", "", u, None
             s, info, near = verdict(j, body)
             if s == "beda" and u == j["url"]:  # beranda memuat judul artikel dan iklan, bukan halaman biaya
