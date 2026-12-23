@@ -79,6 +79,9 @@ def main():
                   "2;2;Ships and Offshore Structures;journal;17445302, 1754212X;0,6;Q1\n"
                   "3;3;Marine Hull Dynamics Review;journal;99999999;0,4;Q2\n", encoding="utf-8")
     before = json.loads(dbp.read_text(encoding="utf-8"))
+    # uji pengaman teks "berbayar" secara terpisah dari pengaman "sudah dicek manual"
+    by_name(before, JAREE)["fee_status"] = "Perlu cek"
+    dbp.write_text(json.dumps(before, ensure_ascii=False, indent=1), encoding="utf-8")
     up = update_db.main(["--db", str(dbp), "--report", str(tmp / "r.md"), "--scimago", str(sc), "--scimago-year", "2025"],
                         http=FakeHttp())
     after = json.loads(dbp.read_text(encoding="utf-8"))
