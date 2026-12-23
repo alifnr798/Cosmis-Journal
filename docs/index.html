@@ -164,6 +164,10 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
 .score { text-align: right; display: grid; gap: 4px; justify-items: end; align-content: start; }
 .score b { font: 700 1.6rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .score small { font-size: .68rem; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.audit { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .84rem; }
+.audit li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 8px; color: var(--muted); }
+.audit b { font-weight: 600; color: var(--ink); }
+.audit .ok span { color: var(--good); }
 .meter { width: 64px; height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .meter i { display: block; height: 100%; background: var(--accent); }
 .card-actions { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -341,7 +345,7 @@ dialog.wide { width: min(1100px, calc(100vw - 32px)); }
         <label><input type="checkbox" name="tier" value="S12" checked> SINTA 1-2</label>
         <label><input type="checkbox" name="tier" value="S34" checked> SINTA 3-4</label>
         <label><input type="checkbox" name="tier" value="S56" checked> SINTA 5-6</label>
-        <label><input type="checkbox" name="tier" value="S?" checked> Level belum pasti</label>
+        <label><input type="checkbox" name="tier" value="S?" checked> Akreditasi habis atau belum ada</label>
         <label><input type="checkbox" name="tier" value="X"> Belum terindeks atau keluar dari Scopus</label>
       </div>
     </fieldset>

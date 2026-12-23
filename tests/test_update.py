@@ -7,6 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import update_db  # noqa: E402
 import finalize_db  # noqa: E402
+import update_sinta  # noqa: E402
+import validate_db  # noqa: E402
 
 
 JAREE = "JAREE (Journal on Advanced Research in Electrical Engineering)"
@@ -81,6 +83,7 @@ def main():
     before = json.loads(dbp.read_text(encoding="utf-8"))
     # uji pengaman teks "berbayar" secara terpisah dari pengaman "sudah dicek manual"
     by_name(before, JAREE)["fee_status"] = "Perlu cek"
+    by_name(before, "Journal of Ocean Engineering and Science")["fee_status"] = "Perlu cek"
     dbp.write_text(json.dumps(before, ensure_ascii=False, indent=1), encoding="utf-8")
     up = update_db.main(["--db", str(dbp), "--report", str(tmp / "r.md"), "--scimago", str(sc), "--scimago-year", "2025"],
                         http=FakeHttp())
@@ -137,6 +140,22 @@ def main():
     bad = json.loads(dbp.read_text(encoding="utf-8"))
     bad["journals"][0]["tier"] = "Q5"
     ok(any("tier 'Q5'" in e for e in finalize_db.validate(bad)), "validasi menangkap tier yang salah")
+
+    # portal SINTA dan gerbang data (potongan HTML asli portal)
+    hit = update_sinta.parse('<div class="affil-name mb-3"> <a href="https://x/journals/profile/4399">IPTEK A &amp; B</a> P-ISSN : 08534098 <span>|</span> E-ISSN : 20882033 '
+                             '<span class="num-stat accredited"><i class="zmdi"></i> S2 Accredited</span>')
+    ok(hit == [{"id": "4399", "name": "IPTEK A & B", "issn": {"08534098", "20882033"}, "level": "S2"}], "hasil pencarian portal SINTA terbaca")
+    ok(update_sinta.valid_until("<small> 2030</small> History Accreditation <table><small> 2023</small><small> 2024</small></table><small> 2031</small>") == 2024,
+       "batas akreditasi dibaca dari tabel riwayat saja")
+    real = json.loads((ROOT / "docs/data/journals.json").read_text(encoding="utf-8"))
+    fx, good = real["fx_per_usd"], by_name(real, "Zona Laut: Journal of Ocean Science and Technology Innovation")
+    ok(validate_db.check(good, fx) == [] and validate_db.check_new(good) == [], "jurnal bersumber lengkap lolos gerbang")
+    for change, why in [({"sinta_status": "Perlu konfirmasi"}, "portal SINTA"), ({"sinta_until": None}, "masa berlaku"), ({"issn": ["2549-1327"]}, "ISSN tidak sah"),
+                        ({"fee_amount": 6000}, "janggal"), ({"tier": "S12"}, "tidak cocok")]:
+        ok(any(why in e for e in validate_db.check({**good, **change}, fx)), f"gerbang menolak data salah: {why}")
+    ok(any("biaya belum dibaca" in e for e in validate_db.check_new({**good, "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-01)"})),
+       "jurnal baru yang biayanya hanya dari DOAJ ditolak")
+    ok(any("sources" in e for e in validate_db.check_new({**good, "sources": None})), "jurnal baru tanpa alamat sumber ditolak")
 
     for passed, msg in checks:
         print(("LULUS " if passed else "GAGAL ") + msg)

@@ -13,7 +13,7 @@ FIELD_LABELS = {
     "fee_currency": "Mata uang", "fee_status": "Status data biaya", "oa_optional_usd": "OA opsional (USD)",
     "first_decision": "Keputusan awal", "accept_months": "Waktu submit-accept (bln)", "acceptance": "Acceptance rate",
     "review_status": "Status data review", "url": "Link", "issn": "ISSN", "fields": "Bidang", "tags": "Kata kunci",
-    "lang": "Bahasa", "note": "Catatan", "sinta_status": "Status SINTA", "quartile_src": "Sumber kuartil",
+    "lang": "Bahasa", "note": "Catatan", "sinta_status": "Status SINTA", "sinta_until": "Akreditasi SINTA berlaku sampai", "quartile_src": "Sumber kuartil",
 }
 IGNORE_FIELDS = {"sjr_hist", "scopus_stop", "openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
 

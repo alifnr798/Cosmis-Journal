@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -22,8 +24,15 @@ jobs:
         run: |
           python tools/build_app.py
           git diff --exit-code -- docs || { echo "docs/ berbeda dari src/. Edit di src/, lalu jalankan python tools/build_app.py"; exit 1; }
+      - name: Pemeriksaan wajib data jurnal (jurnal baru harus bersumber lengkap)
+        run: |
+          git show "${{ github.event_name == 'pull_request' && 'origin/main' || 'HEAD^' }}:docs/data/journals.json" > /tmp/lama.json
+          python scripts/validate_db.py --base /tmp/lama.json
       - name: Logika pembaruan database
         run: python tests/test_update.py
+      - name: SEMENTARA uji akses portal SINTA
+        continue-on-error: true
+        run: python scripts/update_sinta.py --dry-run
       - name: Alur aplikasi di browser
         run: |
           pip install -q playwright

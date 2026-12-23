@@ -101,21 +101,28 @@
       case "X": return j.scopus_stop ? "Keluar dari Scopus" : "Belum terindeks";
       case "Q?": return "Scopus";
       case "PROC": return "Prosiding Scopus";
-      case "S?": return "SINTA ?";
+      case "S?": return j.sinta ? `SINTA ${j.sinta.slice(1)}, habis ${j.sinta_until}` : "Belum ada di SINTA";
       default: return j.sinta ? "SINTA " + j.sinta.slice(1) : (j.tier === "S12" ? "SINTA 1-2" : j.tier === "S34" ? "SINTA 3-4" : "SINTA 5-6");
     }
   }
-  /** Peringkat punya sumber? "Perkiraan" dan "Perlu konfirmasi" berarti belum. */
+  /** Peringkat punya sumber resmi? Kuartil dari SJR, level SINTA dari portal SINTA. */
   function rankOk(j) {
     if (/^Q[1-4]$/.test(j.tier)) return !!j.quartile_src && !/^perkiraan/i.test(j.quartile_src);
-    if (j.tier.startsWith("S")) return j.tier !== "S?" && !/perlu konfirmasi/i.test(j.sinta_status || "");
+    if (j.tier.startsWith("S")) return j.tier !== "S?" && /^Portal SINTA/.test(j.sinta_status || "");
     return j.tier === "PROC";
+  }
+  /** Akreditasi SINTA punya batas tahun. Lewat batas = levelnya tidak dihitung lagi. */
+  function useDb(d) {
+    const year = new Date().getFullYear();
+    d.journals.forEach((j) => { if (j.tier.startsWith("S") && j.sinta_until && j.sinta_until < year) j.tier = "S?"; });
+    return d;
   }
   const hasRank = (j) => j.tier !== "Q?" && j.tier !== "S?" && j.tier !== "X";
   function tierBadge(j) {
     const est = hasRank(j) && !rankOk(j);
     const extra = j.quartile && !j.tier.startsWith("Q") ? `<span class="tier ${j.quartile.toLowerCase()}">Scopus ${j.quartile}</span>` : "";
-    return `<span class="${tierClass(j)}${est ? " est" : ""}">${esc(tierLabel(j))}</span>${est ? '<span class="est-note">peringkat perkiraan, cek dulu</span>' : ""}${extra}`;
+    const ends = j.tier !== "S?" && j.tier.startsWith("S") && j.sinta_until === new Date().getFullYear() ? `<span class="est-note">akreditasi habis akhir ${j.sinta_until}</span>` : "";
+    return `<span class="${tierClass(j)}${est ? " est" : ""}">${esc(tierLabel(j))}</span>${est ? '<span class="est-note">peringkat perkiraan, cek dulu</span>' : ""}${ends}${extra}`;
   }
   /** Riwayat kuartil: membandingkan data terbaru dengan 3 tahun sebelumnya. */
   function trend(j) {
@@ -159,7 +166,8 @@
     if (j.fee_amount == null) return { v: SAYS_PAID.test(j.fee_text || "") ? "Berbayar, nominal belum pasti" : "Belum pasti", s: "" };
     if (j.fee_amount === 0) {
       const hyb = /hybrid|langganan/i.test(j.access);
-      return { v: hyb ? "Gratis (jalur langganan)" : "Gratis", s: hyb && j.oa_optional_usd ? "OA opsional USD " + nf0.format(j.oa_optional_usd) : "" };
+      const cap = /sampai \d+ halaman/.exec(j.fee_text || "");
+      return { v: hyb ? "Gratis (jalur langganan)" : cap ? "Gratis " + cap[0] : "Gratis", s: hyb && j.oa_optional_usd ? "OA opsional USD " + nf0.format(j.oa_optional_usd) : "" };
     }
     const usd = feeUSD(j);
     const orig = money(j.fee_amount, j.fee_currency);
@@ -171,13 +179,13 @@
     return { v: orig, s: conv };
   }
   const verified = (s) => /^Terverifikasi/i.test(s || "");
-  /** "Gratis" hanya dipercaya bila dibaca di situs jurnal; DOAJ sering ketinggalan (contoh: Kapal Undip, JAREE). */
-  const feeOk = (j) => verified(j.fee_status) && !(j.fee_amount === 0 && /DOAJ/.test(j.fee_status));
+  /** Biaya hanya dipercaya bila dibaca di situs jurnal; DOAJ sering ketinggalan (contoh: Kapal Undip, JAREE, RESTI). */
+  const feeOk = (j) => verified(j.fee_status) && !/DOAJ/.test(j.fee_status);
   const SAYS_PAID = /tidak gratis|author pays|apc berlaku|\bada\b.{0,20}biaya|berbayar/i;
   function feeSource(j) {
     if (j.tier === "PROC") return "";
-    if (j.fee_amount === 0 && /DOAJ/.test(j.fee_status || "")) return "kata DOAJ, belum dicek di situs jurnal";
-    if (verified(j.fee_status)) return /DOAJ/.test(j.fee_status) ? "✓ menurut DOAJ" : "✓ dicek di situs jurnal";
+    if (/DOAJ/.test(j.fee_status || "")) return "kata DOAJ, belum dicek di situs jurnal";
+    if (feeOk(j)) return "✓ dicek di situs jurnal";
     if (j.fee_amount == null) return "cek situs jurnal";
     return /^indikatif/i.test(j.fee_status || "") ? "indikatif, cek situs jurnal" : "belum dicek di situs jurnal";
   }
@@ -398,10 +406,21 @@
   function checkLinks(j) {
     const issn = (j.issn || [])[0], L = [];
     if (issn && (j.tier.startsWith("Q") || j.tier === "X")) L.push(["Kuartil di Scimago", "https://www.scimagojr.com/journalsearch.php?q=" + issn.replace("-", "")]);
-    if (j.tier.startsWith("S") || j.sinta) L.push(["Peringkat di SINTA", "https://sinta.kemdiktisaintek.go.id/journals?q=" + encodeURIComponent(j.name.replace(/\(.*?\)/g, "").trim())]);
+    if (j.tier.startsWith("S") || j.sinta) L.push(["Peringkat di SINTA", "https://sinta.kemdiktisaintek.go.id/journals?q=" + encodeURIComponent(issn ? issn.replace("-", "") : j.name.replace(/\(.*?\)/g, "").trim())]);
     if (issn && /OA|open/i.test(j.access || "")) L.push(["Biaya di DOAJ", "https://doaj.org/toc/" + issn]);
     if (issn) L.push(["Identitas di ISSN Portal", "https://portal.issn.org/resource/ISSN/" + issn]);
     return L.map(([t, u]) => `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`).join("");
+  }
+
+  /** Empat hal yang harus punya sumber. Yang belum, disebut terang-terangan. */
+  function audit(j) {
+    const rv = reviewInfo(j), rank = hasRank(j) && rankOk(j);
+    return [
+      ["Identitas", !!(j.issn && j.issn.length), "ISSN " + (j.issn || []).join(", "), "ISSN belum tercatat"],
+      ["Peringkat", rank, j.tier === "PROC" ? "prosiding terindeks Scopus" : j.tier.startsWith("S") ? `${tierLabel(j)}, berlaku sampai ${j.sinta_until}` : `${tierLabel(j)}, ${j.quartile_src}`, tierLabel(j)],
+      ["Biaya", feeOk(j), "dibaca di situs jurnal", "belum dibaca di situs jurnal"],
+      ["Waktu review", rv.ok, rv.s.replace("✓ ", ""), rv.s || "tidak diketahui"],
+    ].map(([k, ok, yes, no]) => `<li class="${ok ? "ok" : ""}"><b>${k}</b> <span>${ok ? "✓ " + esc(yes) : esc(no)}</span></li>`).join("");
   }
 
   function detailHTML(r) {
@@ -410,7 +429,7 @@
       `<div class="bar"><span>${t}</span><span class="meter"><i style="width:${Math.round(r.parts[k] * 100)}%"></i></span><span class="mono">${Math.round(r.parts[k] * 100)}</span><small>bobot ${Math.round(S.weights[k] * 100)}%</small></div>`).join("");
     const rows = [
       ["Indeksasi", j.index], ["Kuartil Scopus", j.quartile ? `${j.quartile} (${j.quartile_src || "sumber belum dicatat"})` : null],
-      ["Status SINTA", j.sinta_status], ["Negara", j.country], ["Bahasa naskah", j.lang],
+      ["Sumber level SINTA", j.sinta_status], ["Negara", j.country], ["Bahasa naskah", j.lang],
       ["Model akses", j.access], ["Biaya", j.fee_text], ["Sumber data biaya", j.fee_status],
       ["Keputusan awal", j.first_decision], ["Sumber data review", j.review_status], ["Terbit setahun terakhir", S.act[j.id] ? `${nf0.format(S.act[j.id])} artikel (Crossref)` : null],
       ["ISSN", j.issn && j.issn.length ? j.issn.join(", ") : null],
@@ -420,6 +439,7 @@
     return `<h4>Asal skor ${r.score}</h4><div class="bars">${bars}</div>
       ${r.terms.length && j.issn && j.issn.length ? `<h4>Artikel serupa di jurnal ini</h4><div class="similar"><button class="btn small" type="button" data-act="similar">Cari artikel serupa</button><p class="hint">Butuh internet. Yang dikirim ke Crossref hanya istilah kunci, bukan naskah Anda.</p></div>` : ""}
       ${(j.sjr_hist || []).length > 1 ? `<h4>Riwayat kuartil Scopus</h4>${quartileChart(j.sjr_hist)}` : ""}
+      <h4>Hasil pemeriksaan data</h4><ul class="audit">${audit(j)}</ul>
       <h4>Cek sendiri di sumber resmi</h4><div class="row">${checkLinks(j)}</div>
       <h4>Data lengkap</h4><dl>${rows.map((x) => `<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>
       <button class="btn small" type="button" data-act="report">Laporkan data yang salah</button>`;
@@ -496,7 +516,7 @@
     return out;
   }
   function value(j, med) {
-    if (j.fee_amount === 0) return "Masih gratis" + (/langganan/.test(feeLabel(j, "USD").v) ? " di jalur langganan" : feeOk(j) ? "" : ", tetapi belum dicek di situsnya");
+    if (j.fee_amount === 0) return "Masih gratis" + (/sampai/.test(feeLabel(j, "USD").v) ? feeLabel(j, "USD").v.slice(6) : /langganan/.test(feeLabel(j, "USD").v) ? " di jalur langganan" : feeOk(j) ? "" : ", tetapi belum dicek di situsnya");
     const u = feeUSD(j), m = med[j.quartile];
     return u != null && m && u < m ? `APC ${Math.round((1 - u / m) * 100)}% di bawah median ${j.quartile} (USD ${nf0.format(m)})` : "";
   }
@@ -621,7 +641,7 @@
 
   async function adopt(d, source) {
     const prevSeq = S.db ? S.db.seq : 0;
-    S.db = d; S.source = source;
+    S.db = useDb(d); S.source = source;
     await store.set("db", d);
     await store.set("dbSource", source);
     requestPersist();
@@ -723,7 +743,7 @@
 
   async function resetDb() {
     await store.del("db"); await store.del("dbSource");
-    S.db = window.__KJP_BUNDLED__; S.source = "bawaan";
+    S.db = useDb(window.__KJP_BUNDLED__); S.source = "bawaan";
     buildRegex(); fillDatalist(); renderStatus(); compute();
     closeDlg("#dlg-data"); toast("Kembali ke database bawaan v" + S.db.version + ".");
   }
@@ -926,8 +946,8 @@
     const bundled = window.__KJP_BUNDLED__;
     let saved = null, savedSource = null;
     try { saved = await store.get("db"); savedSource = await store.get("dbSource"); } catch (e) { saved = null; }
-    if (validDb(saved) && (!validDb(bundled) || saved.seq >= bundled.seq)) { S.db = saved; S.source = (savedSource || "tersimpan") + " (tersimpan di perangkat)"; }
-    else if (validDb(bundled)) { S.db = bundled; S.source = "bawaan aplikasi"; }
+    if (validDb(saved) && (!validDb(bundled) || saved.seq >= bundled.seq)) { S.db = useDb(saved); S.source = (savedSource || "tersimpan") + " (tersimpan di perangkat)"; }
+    else if (validDb(bundled)) { S.db = useDb(bundled); S.source = "bawaan aplikasi"; }
     else { $("#res-summary").textContent = "Database tidak ditemukan. Pastikan file data/journals.js ada di samping aplikasi."; return; }
     buildRegex(); fillDatalist(); loadPrefs(); syncCost(); bind(); renderStatus();
     try { if (window.matchMedia("(max-width: 860px)").matches) $("#adv").open = false; } catch (e) { /* abaikan */ }
