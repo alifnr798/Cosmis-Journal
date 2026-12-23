@@ -172,3 +172,15 @@ majalah-ilmiah-pengkajian-industri-brin: 262 judul, 0 artikel/thn, terakhir 2023
 mekanika-majalah-ilmiah-mekanika: 130 judul, 16 artikel/thn, terakhir 2026-11
 rotasi-teknik-mesin-undip: 327 judul, 16 artikel/thn, terakhir 2026-07
 buletin-ilmiah-sarjana-teknik-elektro-biste: 176 judul, 0 artikel/thn, terakhir 2025-04
+emitter-international-journal-of-engineering-technology: 279 judul, 12 artikel/thn, terakhir 2026-06
+ijeis-indonesian-journal-of-electronics-and-instrumentation: 213 judul, 0 artikel/thn, terakhir 2025-07
+jaree-journal-on-advanced-research-in-electrical-engineering: 176 judul, 24 artikel/thn, terakhir 2026-10
+juti-jurnal-ilmiah-teknologi-informasi: 356 judul, 21 artikel/thn, terakhir 2026-07
+jurnal-elektronika-dan-telekomunikasi-jet: 200 judul, 24 artikel/thn, terakhir 2026-08
+jurnal-infotel: 339 judul, 37 artikel/thn, terakhir 2026-10
+jurnal-nasional-teknik-elektro-jnte: 362 judul, 21 artikel/thn, terakhir 2026-11
+jurnal-resti-rekayasa-sistem-dan-teknologi-informasi: 384 judul, 187 artikel/thn, terakhir 2026-12
+jurnal-rekayasa-elektrika: 319 judul, 10 artikel/thn, terakhir 2026-10
+kinetik-game-technology-information-system-computer-network: 368 judul, 79 artikel/thn, terakhir 2026-11
+galat: []
+184 profil, 14010 istilah, 606 KB
