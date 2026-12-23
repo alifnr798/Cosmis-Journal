@@ -34,6 +34,7 @@ jobs:
         id: upd
         env:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           ARGS=""
           if [ -f data-sources/scimago.csv ]; then ARGS="$ARGS --scimago data-sources/scimago.csv"; fi

@@ -39,16 +39,26 @@ DATE = TODAY.strftime("%Y-%m-%d")
 DISCOVERY_QUERIES = ["naval architecture", "ship", "shipbuilding", "marine engineering", "ocean engineering",
                      "maritime", "offshore", "marine technology", "perkapalan", "kelautan", "kemaritiman"]
 MANUAL_VERIFIED = re.compile(r"^Terverifikasi \((situs|daftar|pencarian)", re.I)
+# keterangan biaya yang menyatakan jurnal berbayar walau nominalnya belum diketahui
+SAYS_PAID = re.compile(r"tidak gratis|author pays|apc berlaku|\bada\b.{0,20}biaya|berbayar", re.I)
 
 
 # ---------------------------------------------------------------- HTTP
 class Http:
-    def __init__(self, email="", pause=0.15):
+    def __init__(self, email="", pause=0.15, openalex_key=""):
         self.email = email
+        self.openalex_key = openalex_key
         self.pause = pause
         self.errors = []
 
+    @staticmethod
+    def safe(url):
+        """Laporan masuk ke PR publik: buang email dan kunci API dari URL."""
+        return re.sub(r"(api_key|mailto)=[^&]*", r"\1=***", url)[:120]
+
     def get_json(self, url, params=None):
+        if self.openalex_key and url.startswith("https://api.openalex.org/"):
+            params = {**(params or {}), "api_key": self.openalex_key}
         if params:
             url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
         ua = "KompasJurnalPerkapalan/1.0" + (f" (mailto:{self.email})" if self.email else "")
@@ -65,13 +75,13 @@ class Http:
                 if e.code in (429, 500, 502, 503, 504) and attempt < 3:
                     time.sleep(2 ** attempt * 2)
                     continue
-                self.errors.append(f"{e.code} {url[:120]}")
+                self.errors.append(f"{e.code} {self.safe(url)}")
                 return None
             except Exception as e:  # jaringan, JSON rusak
                 if attempt < 3:
                     time.sleep(2 ** attempt)
                     continue
-                self.errors.append(f"{type(e).__name__} {url[:120]}")
+                self.errors.append(f"{type(e).__name__} {self.safe(url)}")
                 return None
 
 
@@ -215,6 +225,10 @@ class Updater:
                 self.review.append(f'**Biaya berbeda** - {j["name"]}: database (dicek manual) {old}, DOAJ {new_cur} {new_amount}. '
                                    f'Cek halaman biaya di {j.get("url")}.')
                 continue
+            if new_amount == 0 and j.get("fee_amount") is None and SAYS_PAID.search(j.get("fee_text") or ""):
+                self.review.append(f'**DOAJ bilang gratis, database bilang berbayar** - {j["name"]}: "{j["fee_text"][:140]}". '
+                                   f'Tidak diubah otomatis; cek halaman biaya di {j.get("url")}.')
+                continue
             if new_cur not in self.fx:
                 self.review.append(f'**Mata uang baru** - {j["name"]}: DOAJ mencatat {new_cur} {new_amount}; tambahkan kurs {new_cur} di fx_per_usd.')
                 continue
@@ -267,6 +281,11 @@ class Updater:
             lo, hi = round(q[0] / 30.44, 1), round(q[2] / 30.44, 1)
             new = [max(0.3, lo), max(lo + 0.1, hi)]
             old = j.get("accept_months") or [0, 0]
+            ratio = (sum(new) / sum(old)) if sum(old) else 1
+            if len(days) < 30 and not 0.5 <= ratio <= 2:
+                self.review.append(f'**Waktu review berubah drastis, sampel kecil** - {j["name"]}: {fmt(old)} bln -> {fmt(new)} bln '
+                                   f'(Crossref, n={len(days)}). Tidak diubah otomatis.')
+                continue
             if abs(old[0] - new[0]) >= 0.5 or abs(old[1] - new[1]) >= 0.5 or not (j.get("review_status") or "").startswith("Terverifikasi"):
                 self.set(j, "accept_months", new, f"Crossref (median {med:.0f} hari, n={len(days)})")
                 j["review_status"] = f"Terverifikasi otomatis (Crossref: median {med:.0f} hari, kuartil {q[0]:.0f}-{q[2]:.0f} hari, n={len(days)}, {DATE})"
@@ -306,6 +325,13 @@ class Updater:
             if any(w in title.lower() for w in ("ship", "naval", "marine", "maritime", "ocean", "offshore", "hydro")):
                 self.candidates.append({"name": title, "issn": r.get("Issn"), "detail": f'Scimago {r.get("SJR Best Quartile")}',
                                         "url": ""})
+
+    # ------------------------------------------------ link situs jurnal yang mati
+    def links(self):
+        from check_links import check
+        for j, status, info in check(self.db):
+            if status == "mati":
+                self.review.append(f'**Link mati** - {j["name"]}: {j["url"]} ({info}).')
 
     # ------------------------------------------------ OpenAlex: kandidat jurnal baru
     def discover(self, max_candidates=20):
@@ -375,11 +401,13 @@ def main(argv=None, http=None):
     ap.add_argument("--no-crossref", action="store_true")
     ap.add_argument("--crossref-limit", type=int)
     ap.add_argument("--no-discover", action="store_true")
+    ap.add_argument("--no-links", action="store_true", help="Lewati pemeriksaan link mati")
     ap.add_argument("--dry-run", action="store_true", help="Hanya buat laporan, jangan ubah database")
     a = ap.parse_args(argv)
 
     db = load_db(a.db)
-    http = http or Http(email=os.environ.get("CONTACT_EMAIL", ""))
+    live = http is None
+    http = http or Http(email=os.environ.get("CONTACT_EMAIL", ""), openalex_key=os.environ.get("OPENALEX_API_KEY", ""))
     up = Updater(db, http, db.get("fx_per_usd", {}))
     sources = ["OpenAlex", "DOAJ"]
     up.openalex_verify()
@@ -392,6 +420,8 @@ def main(argv=None, http=None):
     if a.scimago and Path(a.scimago).exists():
         sources.append(f"Scimago {a.scimago_year}")
         up.scimago(a.scimago, a.scimago_year)
+    if live and not a.no_links:
+        up.links()
     if not a.no_discover:
         up.discover()
 

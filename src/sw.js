@@ -1,12 +1,12 @@
 /* Service worker: membuat aplikasi tetap jalan tanpa internet.
  * Naikkan nomor versi SHELL setiap kali index.html / app.js diubah. */
-const SHELL = "kjp-shell-v1";
+const SHELL = "kjp-shell-v2";
 const RUNTIME = "kjp-runtime-v1";
-const ASSETS = ["./", "index.html", "app.js", "config.js", "data/journals.js", "manifest.webmanifest",
+const ASSETS = ["./", "index.html", "app.js", "match.js", "config.js", "data/journals.js", "data/profiles.js", "manifest.webmanifest",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(ASSETS)));
+  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: "reload" })))));
 });
 
 self.addEventListener("activate", (e) => {

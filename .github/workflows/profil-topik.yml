@@ -1,0 +1,35 @@
+name: Pembaruan bulanan profil topik
+
+on:
+  schedule:
+    - cron: "43 2 2 * *"   # tanggal 2 tiap bulan, 09:43 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: profil-topik
+
+jobs:
+  profil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tarik judul artikel terbaru dari Crossref dan bangun profil
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+        run: python scripts/build_profiles.py
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: pembaruan-profil
+          delete-branch: true
+          title: "Pembaruan bulanan profil topik jurnal"
+          body: "Profil topik dibangun ulang dari judul artikel terbaru di Crossref. Tidak mengubah data biaya, peringkat, atau waktu review."
+          commit-message: "Pembaruan bulanan profil topik jurnal"
+          add-paths: docs/data/profiles.js

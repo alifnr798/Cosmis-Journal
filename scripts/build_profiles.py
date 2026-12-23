@@ -25,6 +25,7 @@ from dbtools import WIB, load_db  # noqa: E402
 TODAY = dt.datetime.now(WIB).date()
 TOP_TERMS = 220
 MIN_TITLES = 25
+ROWS = 400
 SKIP_TITLE = re.compile(r"^(editorial|front ?matter|back ?matter|erratum|corrigendum|correction|retract|table of contents|"
                         r"cover|index|preface|masthead|guest editorial|issue information|daftar isi|kata pengantar)", re.I)
 # Kata umum judul ilmiah (Inggris + Indonesia); tidak membedakan topik. Harus sama dengan yang dipakai app.js (ikut diekspor).
@@ -55,37 +56,39 @@ def terms(text):
     return uni + bi
 
 
-def fetch(db, http):
-    """Judul terbaru + jumlah artikel 12 bulan terakhir + tanggal terbit terakhir per jurnal."""
+def fetch(db, http, save=None):
+    """400 judul terbaru + jumlah artikel 12 bulan terakhir + bulan terbit terakhir per jurnal. Crossref lambat: total sekitar 1 jam."""
     corpus = {}
-    year_ago = (TODAY - dt.timedelta(days=365)).isoformat()
+    until = f"until-pub-date:{TODAY.isoformat()}"
+    ago = (TODAY - dt.timedelta(days=365)).isoformat()
     mail = {"mailto": http.email} if http.email else {}
     for j in db["journals"]:
         best = None
         for issn in j.get("issn") or []:
             url = f"https://api.crossref.org/journals/{issn}/works"
-            data = http.get_json(url, {"rows": 400, "sort": "published", "order": "desc", "select": "title,published",
-                                       "filter": f"until-pub-date:{TODAY.isoformat()}", **mail})
+            data = http.get_json(url, {"rows": ROWS, "sort": "published", "order": "desc", "select": "title,published", "filter": until, **mail})
             items = ((data or {}).get("message") or {}).get("items") or []
-            if best and len(items) <= len(best["titles"]):
-                continue
-            titles, last = [], ""
+            titles, dates = [], []
             for it in items:
                 parts = ((it.get("published") or {}).get("date-parts") or [[]])[0]
-                last = max(last, "-".join(f"{p:02d}" for p in parts[:2]))
+                dates.append("-".join(f"{p:02d}" for p in parts))
                 t = (it.get("title") or [""])[0].strip()
                 if t and not SKIP_TITLE.match(t):
                     titles.append(t)
-            best = {"titles": titles, "last": last, "issn": issn}
-            if len(titles) >= 300:
+            got = {"titles": titles, "last": max(dates, default="")[:7], "year": sum(d >= ago for d in dates), "issn": issn}
+            if titles and (not best or (got["year"] > 0, len(titles)) > (best["year"] > 0, len(best["titles"]))):
+                best = got
+            if best and best["year"] and len(best["titles"]) >= 200:
                 break
-        if not best or not best["titles"]:
+        if not best:
             continue
-        cnt = http.get_json(f'https://api.crossref.org/journals/{best["issn"]}/works',
-                            {"rows": 0, "filter": f"from-pub-date:{year_ago},until-pub-date:{TODAY.isoformat()}", **mail})
-        best["year"] = ((cnt or {}).get("message") or {}).get("total-results")
+        if best["year"] == ROWS:  # lebih dari satu halaman: minta jumlah pastinya
+            cnt = http.get_json(f'https://api.crossref.org/journals/{best["issn"]}/works', {"rows": 0, "filter": f"from-pub-date:{ago},{until}", **mail})
+            best["year"] = ((cnt or {}).get("message") or {}).get("total-results") or ROWS
         corpus[j["id"]] = best
         print(f'{j["id"]}: {len(best["titles"])} judul, {best["year"]} artikel/thn, terakhir {best["last"]}', flush=True)
+        if save:
+            Path(save).write_text(json.dumps(corpus, ensure_ascii=False), encoding="utf-8")
     return corpus
 
 
@@ -115,7 +118,7 @@ def build(corpus):
         "generated": TODAY.isoformat(), "source": "Crossref", "stop": sorted(STOP),
         "vocab": vocab, "idf": [round(idf[w], 2) for w in vocab],
         "j": {k: {"i": [ix[w] for w, _ in p], "w": [round(x * 1000) for _, x in p], "n": len(corpus[k]["titles"])} for k, p in prof.items()},
-        "act": {k: [c["year"], c["last"]] for k, c in corpus.items()},
+        "act": {k: c["year"] for k, c in corpus.items() if c["year"]},
     }
 
 
@@ -136,12 +139,10 @@ def main(argv=None):
     else:
         from update_db import Http
         http = Http(email=os.environ.get("CONTACT_EMAIL", ""))
-        corpus = fetch(load_db(a.db), http)
+        corpus = fetch(load_db(a.db), http, a.save_corpus)
         print("galat:", http.errors[:20])
         if len(corpus) < 100:  # Crossref sedang bermasalah: jangan timpa profil lama yang baik
             sys.exit(f"Hanya {len(corpus)} jurnal terambil; profil lama dipertahankan.")
-    if a.save_corpus:
-        Path(a.save_corpus).write_text(json.dumps(corpus, ensure_ascii=False), encoding="utf-8")
     prof = build(corpus)
     write(a.out, prof)
     print(f'{len(prof["j"])} profil, {len(prof["vocab"])} istilah, {Path(a.out).stat().st_size // 1024} KB')

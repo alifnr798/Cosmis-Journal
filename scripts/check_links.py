@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Cari link jurnal yang mati. Hanya melaporkan yang pasti rusak; situs yang menolak bot (403/429) tidak dihitung."""
+"""Cari link jurnal yang mati. Hanya melaporkan yang pasti rusak. Situs yang menolak bot (403/429) atau tak terjangkau dari server GitHub
+(banyak kampus Indonesia, mis. its.ac.id) tidak dihitung."""
 import argparse
 import concurrent.futures as cf
 import re
-import socket
 import sys
 import urllib.error
 import urllib.request
@@ -34,7 +34,7 @@ def probe(url, tries=2):
                 return "blokir", f"HTTP {e.code}"
             err = f"HTTP {e.code}"
         except urllib.error.URLError as e:
-            err = "domain tidak ditemukan" if isinstance(e.reason, socket.gaierror) else str(e.reason)[:80]
+            err = str(e.reason)[:80]
         except Exception as e:
             err = type(e).__name__
     return "gagal", err

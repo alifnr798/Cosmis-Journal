@@ -2,7 +2,7 @@
 """Uji alur lengkap di browser: rekomendasi, filter, offline (service worker), pembaruan, ekspor/impor, laporan.
 Jalankan: python tests/ui_flow.py <folder-screenshot>
 """
-import functools, http.server, json, shutil, socketserver, sys, tempfile, threading, time
+import functools, http.server, json, os, shutil, socketserver, sys, tempfile, threading, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -36,7 +36,7 @@ def ok(c, m):
 
 
 with sync_playwright() as p:
-    b = p.chromium.launch()
+    b = p.chromium.launch(executable_path=os.environ.get("CHROME") or None)
     ctx = b.new_context(viewport={"width": 1366, "height": 900}, accept_downloads=True)
     pg = ctx.new_page()
     errs = []
@@ -45,6 +45,7 @@ with sync_playwright() as p:
     pg.wait_for_selector(".card")
 
     # --- rekomendasi kendali & IoT
+    pg.wait_for_function("window.__KJP_PROFILES__")
     pg.fill("#q", "Sistem kendali autopilot USV berbasis IoT dengan sensor GPS untuk monitoring kapal")
     time.sleep(0.6)
     chips = pg.locator("#detected .chip").all_inner_texts()
@@ -71,8 +72,50 @@ with sync_playwright() as p:
     pg.click(".card >> nth=0 >> [data-act=report]")
     prev = pg.inner_text("#rp-preview")
     ok("Jurnal:" in prev and "Versi database" in prev, "formulir laporan terisi otomatis")
-    ok(pg.locator("#rp-github").is_hidden(), "tombol GitHub tersembunyi selama repo belum diatur")
+    ok("github.com/" in (pg.get_attribute("#rp-github", "href") or ""), "tombol laporan mengarah ke GitHub")
     pg.click("#dlg-report [data-close]")
+
+    # --- pencocokan dengan artikel terbitan
+    pg.fill("#q", "Fatigue crack growth in welded joints of ship hull steel")
+    time.sleep(0.5)
+    ok(pg.locator(".why .ev").count() > 0, "alasan 'sering terbit di sini' muncul: " + pg.locator(".why .ev").first.inner_text())
+    seen = []
+    pg.route("https://api.crossref.org/**", lambda r: (seen.append(r.request.url), r.fulfill(
+        status=200, content_type="application/json", headers={"access-control-allow-origin": "*"},
+        body=json.dumps({"message": {"items": [{"title": ["Judul <i>uji</i>"], "DOI": "10.1/x", "published": {"date-parts": [[2026]]}}]}}))))
+    top1 = pg.locator("#list .card", has=pg.locator(".ev")).first
+    if not top1.locator(".details").is_visible():
+        top1.locator("[data-act=detail]").click()
+    ok(top1.locator(".bar").count() == 4, "detail menampilkan asal skor")
+    top1.locator("[data-act=similar]").click()
+    top1.locator(".similar li").wait_for()
+    ok("Judul uji" in top1.locator(".similar").inner_text() and "joints of ship" not in seen[0].replace("+", " "),
+       "artikel serupa tampil, naskah lengkap tidak dikirim ke Crossref")
+
+    # --- cari nama jurnal mengabaikan filter
+    pg.click("text=Gratis saja")
+    pg.fill("#find", "ijmeir"); time.sleep(0.4)
+    ok(pg.locator("#list .card").count() == 1 and "Marine Engineering Innovation" in pg.locator("#list .card h3").inner_text(), "cari nama IJMEIR ketemu walau berbayar")
+    ok(not pg.locator("#list .card .stat .v").first.inner_text().startswith("Gratis"), "IJMEIR tidak ditampilkan gratis")
+    pg.fill("#find", ""); pg.click("#btn-reset"); time.sleep(0.4)
+
+    # --- label peringkat perkiraan dan penyaringnya
+    ok(pg.locator(".tier.est").count() > 0, "peringkat tanpa sumber diberi tanda perkiraan")
+    pg.check("#rank-ok"); time.sleep(0.3)
+    ok(pg.locator("#list .card").count() > 0 and pg.locator("#list .tier.est").count() == 0, "filter peringkat bersumber dihormati")
+    pg.click("#btn-reset"); time.sleep(0.3)
+
+    # --- daftar saya & pembanding
+    for i in range(2):
+        pg.locator("#list .card").nth(i).locator("[data-act=save]").click()
+    pg.click("[data-view=saved]")
+    pg.locator("#saved-list select").first.select_option("Disubmit")
+    ok(pg.locator("#saved-list [data-f=date]").first.input_value() != "" and "Hari ke-0" in pg.locator("#saved-list .wait").first.inner_text(), "status submit tercatat dan dihitung harinya")
+    pg.click("#btn-compare")
+    ok(pg.locator("#compare-table thead th").count() == 2, "pembanding menampilkan 2 jurnal")
+    pg.click("#dlg-compare [data-close]")
+    pg.reload(); pg.wait_for_selector("#list .card")
+    ok(pg.inner_text("#saved-count") == "2", "daftar saya bertahan setelah dimuat ulang")
 
     # --- service worker & offline
     pg.evaluate("navigator.serviceWorker.ready.then(() => true)")
@@ -93,9 +136,10 @@ with sync_playwright() as p:
     finalize_files(SITE / "data", db)
     new_ver = db["version"]
 
+    pg.evaluate("localStorage.setItem('kjp-pref:autoUpdate', 'false')")
     pg.reload(); pg.wait_for_selector(".card")
     pg.wait_for_selector("#update-banner:not([hidden])", timeout=8000)
-    ok(True, "banner 'Database baru tersedia' muncul otomatis")
+    ok(True, "banner muncul bila pembaruan otomatis dimatikan")
     pg.screenshot(path=str(OUT / "update-banner.png"))
     pg.click("#btn-apply-update")
     pg.wait_for_function(f"document.querySelector('#db-label').textContent.includes('{new_ver}')", timeout=8000)
@@ -110,6 +154,15 @@ with sync_playwright() as p:
     ok(new_ver in pg.inner_text("#db-label"), "setelah ditutup & dibuka offline, data terbaru tetap dipakai")
     ctx.set_offline(False)
 
+    # --- pembaruan otomatis (bawaan: aktif)
+    pg.evaluate("localStorage.removeItem('kjp-pref:autoUpdate')")
+    bump(db, [], "Uji pembaruan otomatis."); finalize_files(SITE / "data", db)
+    new_ver = db["version"]
+    pg.reload()
+    pg.wait_for_function(f"document.querySelector('#db-label').textContent.includes('{new_ver}')", timeout=8000)
+    ok(True, "database diperbarui sendiri tanpa menekan tombol")
+    pg.evaluate("localStorage.setItem('kjp-pref:autoUpdate', 'false')")
+
     # --- ekspor / impor / CSV
     pg.click("#btn-data")
     with pg.expect_download() as d:
@@ -122,7 +175,7 @@ with sync_playwright() as p:
     ok("lebih lama" in pg.inner_text("#import-confirm"), "impor versi lama memberi peringatan")
     pg.click("#imp-yes")
     time.sleep(0.4)
-    ok("v2026.10.08 " in pg.inner_text("#db-label") + " ", "impor file database berhasil dipakai")
+    ok("v" + json.loads((ROOT / "docs/data/version.json").read_text())["version"] + " " in pg.inner_text("#db-label"), "impor file database berhasil dipakai")
     with pg.expect_download() as d2:
         pg.click("#btn-csv")
     csvp = OUT / "hasil.csv"; d2.value.save_as(str(csvp))
