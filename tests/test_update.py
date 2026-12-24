@@ -171,6 +171,8 @@ def main():
     ok(fee(500000, "Rp500.000", "<b>Article Processing Charge:</b> IDR 500K") == "cocok" and fee(2500000, "Rp2,5 juta", "Biaya publikasi Rp 2,5 juta") == "cocok", "500K dan 2,5 juta terbaca")
     ok(check_fees.hacked("<title>NATSU88 : Situs Slot Gacor Resmi</title>") == "judi" and check_fees.hacked("<title>CFD Letters</title><a>slot maxwin</a>") == "disisipi"
        and check_fees.hacked("<title>Slotted propeller, time slot allocation</title>") is None, "situs judi dikenali tanpa salah tuduh istilah teknik")
+    ok(all(fee(0, "Gratis", t) == "cocok" for t in ("Publishing of papers is free of any costs for the authors.", "in world databases, free of publication fee, open access")),
+       "pernyataan gratis dari Technische Mechanik dan Trans. Transport Sciences dikenali")
     ok(fee(0, "Gratis", "Jurnal ini tidak mengenakan biaya pemrosesan dan publikasi") == "cocok", "pernyataan gratis untuk penulis dikenali")
 
     for passed, msg in checks:

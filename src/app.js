@@ -168,7 +168,7 @@
     if (j.fee_amount === 0) {
       const hyb = /hybrid|langganan/i.test(j.access);
       const cap = /sampai \d+ halaman/.exec(j.fee_text || "");
-      return { v: hyb ? "Gratis (jalur langganan)" : cap ? "Gratis " + cap[0] : "Gratis", s: hyb && j.oa_optional_usd ? "OA opsional USD " + nf0.format(j.oa_optional_usd) : "" };
+      return { v: hyb ? "Gratis (jalur langganan)" : cap ? "Gratis " + cap[0] : "Gratis", s: hyb ? "asal pilih Subscription, bukan Open Access" + (j.oa_optional_usd ? ` (USD ${nf0.format(j.oa_optional_usd)})` : "") : "" };
     }
     const usd = feeUSD(j);
     const orig = money(j.fee_amount, j.fee_currency);
@@ -448,6 +448,7 @@
     return `<h4>Asal skor ${r.score}</h4><div class="bars">${bars}</div>
       ${r.terms.length && j.issn && j.issn.length ? `<h4>Artikel serupa di jurnal ini</h4><div class="similar"><button class="btn small" type="button" data-act="similar">Cari artikel serupa</button><p class="hint">Butuh internet. Yang dikirim ke Crossref hanya istilah kunci, bukan naskah Anda.</p></div>` : ""}
       ${(j.sjr_hist || []).length > 1 ? `<h4>Riwayat kuartil Scopus</h4>${quartileChart(j.sjr_hist)}` : ""}
+      ${feeLabel(j, "USD").v === "Gratis (jalur langganan)" ? `<h4>Arti gratis jalur langganan</h4><p class="hint">Setelah naskah diterima, penerbit menanyakan cara terbit. Pilih Subscription (Traditional): penulis tidak membayar, dan pembaca atau kampusnya yang berlangganan. Jangan pilih Open Access, karena itu berbayar. Biaya lain seperti halaman tambahan atau gambar berwarna di versi cetak tetap mungkin ada.</p>` : ""}
       <h4>Hasil pemeriksaan data</h4><ul class="audit">${audit(j)}</ul>
       <h4>Cek sendiri di sumber resmi</h4><div class="row">${checkLinks(j)}</div>
       <h4>Data lengkap</h4><dl>${rows.map((x) => `<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>
