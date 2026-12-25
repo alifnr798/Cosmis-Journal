@@ -30,6 +30,7 @@ FEE = re.compile(r"charge|\bfees?\b|\bAPC\b|biaya", re.I)
 FREE = re.compile(
     r"(?:not|n't) (?:charge|require|impose)[^.]{0,60}(?:fee|author|submission|publication|processing)|not charge any fee"
     r"|\bno (?:\w+ ){0,4}(?:fees?|charges?|APCs?)\b"
+    r"|free of (?:any )?(?:publication fee|costs? for (?:the )?authors)|without any publication fee"
     r"|free of charge for (?:submi|author|publi)|publication in this journal is free|free of article processing"
     r"|(?:publication|publishing|submission|processing)[^.]{0,40}free of charge"
     r"|tidak (?:mengenakan|memungut|dikenakan|membebankan|ada)[^.]{0,40}biaya|tanpa biaya|bebas biaya"

@@ -118,6 +118,10 @@ with sync_playwright() as p:
     pg.fill("#find", "Kapal: Jurnal"); time.sleep(0.4)
     ok("Rp750.000" in pg.locator("#list .card .stat .v").first.inner_text(), "Kapal (Undip) tertulis Rp750.000, bukan gratis")
     # --- SINTA: kedaluwarsa dan masa berlaku disebut jelas, tidak ada lagi tanda tanya
+    pg.fill("#find", "journal of hydrodynamics"); time.sleep(0.4)
+    card = pg.locator("#list .card").first; card.locator("[data-act=detail]").click()
+    ok("asal pilih Subscription" in card.inner_text() and "Arti gratis jalur langganan" in card.inner_text(), "syarat gratis jalur langganan dijelaskan")
+    card.locator("[data-act=detail]").click()
     pg.fill("#find", "iptek"); time.sleep(0.4)
     tiers = pg.locator("#list .card .tier").all_inner_texts()
     ok(sorted(tiers) == ["SINTA 2, habis 2024", "SINTA 3"], f"kedua IPTEK punya status jelas: {tiers}")

@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "seq": 19,
- "version": "2026.12.24",
- "generated": "2026-12-24T05:27:41+07:00",
+ "seq": 20,
+ "version": "2026.12.25",
+ "generated": "2026-12-25T05:53:30+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -1227,7 +1227,7 @@
     100
    ],
    "review_status": "Belum diverifikasi",
-   "url": "https://gup.ugal.ro/ugaljournals/index.php/fanship",
+   "url": "https://ojs.ugal.ro/index.php/fanship/en",
    "issn": [
     "1221-4620",
     "2668-3156"
@@ -3239,7 +3239,7 @@
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": null,
    "sources": null,
-   "note": "PERINGATAN (24 Des 2026): Situs thejot.net tidak bisa dibuka (404) saat dicek 24 Desember 2026.",
+   "note": "PERINGATAN (25 Des 2026): Situs thejot.net tidak bisa dibuka (404) pada 24 dan 25 Desember 2026. Jurnalnya masih mengundang naskah untuk edisi 2027; kirim pertanyaan ke info@thejot.net.",
    "sjr_hist": [
     [
      2018,
@@ -11544,7 +11544,7 @@
     35
    ],
    "review_status": "Estimasi",
-   "url": "https://engj.org/",
+   "url": "https://engj.eng.chula.ac.th/ej",
    "issn": [
     "0125-8281"
    ],
@@ -12547,7 +12547,7 @@
     35
    ],
    "review_status": "Estimasi",
-   "url": "http://www.pertanika.upm.edu.my/",
+   "url": "https://pertanika.upm.edu.my/",
    "issn": [
     "0128-7680"
    ],
@@ -15456,14 +15456,14 @@
     80
    ],
    "review_status": "Sebagian terverifikasi: review ~4 minggu (situs jurnal)",
-   "url": "https://e-journal.polnes.ac.id/index.php/maritim",
+   "url": "https://ejurnal.polnes.ac.id/index.php/maritim",
    "issn": [
     "2086-1419"
    ],
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": null,
    "sources": "e-journal.polnes.ac.id/index.php/maritim/about/editorialPolicies",
-   "note": "Pelayaran, permesinan kapal, pelabuhan; terbit 2x/tahun."
+   "note": "Situsnya pindah ke ejurnal.polnes.ac.id (dicek 25 Desember 2026). Pelayaran, permesinan kapal, pelabuhan; terbit 2x/tahun."
   },
   {
    "id": "jurnal-maritim-malahayati-jumama",
@@ -17397,7 +17397,7 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210191014",
    "sources": null,
-   "note": null,
+   "note": "PERINGATAN (25 Des 2026): Situsnya error 500 saat dicek 24 dan 25 Desember 2026. Coba lagi nanti atau hubungi redaksi UGM.",
    "sinta_until": 2027,
    "sinta_id": "1078"
   },
@@ -17972,7 +17972,7 @@
    "issn_status": "Portal SINTA",
    "openalex_id": null,
    "sources": null,
-   "note": "Situsnya hampir kosong saat dicek 24 Desember 2026. Hubungi redaksi sebelum submit.",
+   "note": "PERINGATAN (25 Des 2026): Situsnya sedang \"Under Maintenance\" (503) saat dicek 25 Desember 2026. Hubungi redaksi sebelum submit.",
    "sinta_until": 2024,
    "sinta_id": "1190"
   },
@@ -18077,6 +18077,1888 @@
    "note": null,
    "sinta_until": 2028,
    "sinta_id": "1197"
+  },
+  {
+   "id": "journal-of-eta-maritime-science-jems",
+   "name": "Journal of ETA Maritime Science (JEMS)",
+   "group": "A",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Chamber of Marine Engineers, Turki",
+   "country": "Turki",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D",
+    "K",
+    "H"
+   ],
+   "tags": [
+    "hidrodinamika",
+    "cfd",
+    "gelombang",
+    "desain_kapal",
+    "keselamatan",
+    "navigasi",
+    "operasi",
+    "permesinan",
+    "efisiensi_energi"
+   ],
+   "maritime": true,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "sekitar 8 minggu (menurut jurnal)",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://jemsjournal.org/",
+   "issn": [
+    "2147-2955",
+    "2148-9386"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://jemsjournal.org/guide-for-authors",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2023,
+     "Q3",
+     0.255
+    ],
+    [
+     2024,
+     "Q3",
+     0.22
+    ],
+    [
+     2025,
+     "Q3",
+     0.272
+    ]
+   ]
+  },
+  {
+   "id": "facta-universitatis-series-mechanical-engineering",
+   "name": "Facta Universitatis, Series: Mechanical Engineering",
+   "group": "E",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "University of Nis",
+   "country": "Serbia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "K"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "getaran",
+    "komposit",
+    "kendali"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.0,
+    1.5
+   ],
+   "acceptance": [
+    10,
+    25
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 7 minggu dari submit sampai terbit)",
+   "url": "https://casopisi.junis.ni.ac.rs/index.php/FUMechEng",
+   "issn": [
+    "0354-2025",
+    "2335-0164"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://casopisi.junis.ni.ac.rs/index.php/FUMechEng/about/submissions",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.406
+    ],
+    [
+     2019,
+     "Q1",
+     0.595
+    ],
+    [
+     2020,
+     "Q2",
+     0.483
+    ],
+    [
+     2021,
+     "Q2",
+     0.529
+    ],
+    [
+     2022,
+     "Q1",
+     0.885
+    ],
+    [
+     2023,
+     "Q1",
+     1.072
+    ],
+    [
+     2024,
+     "Q1",
+     1.301
+    ],
+    [
+     2025,
+     "Q1",
+     1.271
+    ]
+   ]
+  },
+  {
+   "id": "journal-of-traffic-and-transportation-engineering-english-ed",
+   "name": "Journal of Traffic and Transportation Engineering (English Edition)",
+   "group": "E",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Chang'an University / KeAi",
+   "country": "Tiongkok",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D",
+    "K"
+   ],
+   "tags": [
+    "operasi",
+    "keselamatan",
+    "struktur",
+    "ai",
+    "sensor"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (biaya open access ditanggung Chang'an University)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.5,
+    3.5
+   ],
+   "acceptance": [
+    15,
+    30
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 15 minggu dari submit sampai terbit)",
+   "url": "https://www.keaipublishing.com/en/journals/journal-of-traffic-and-transportation-engineering-english-edition/",
+   "issn": [
+    "2095-7564",
+    "2589-0379"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.keaipublishing.com/en/journals/journal-of-traffic-and-transportation-engineering-english-edition/guide-for-authors/",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.608
+    ],
+    [
+     2019,
+     "Q2",
+     0.593
+    ],
+    [
+     2020,
+     "Q2",
+     0.656
+    ],
+    [
+     2021,
+     "Q1",
+     0.801
+    ],
+    [
+     2022,
+     "Q1",
+     1.236
+    ],
+    [
+     2023,
+     "Q1",
+     1.386
+    ],
+    [
+     2024,
+     "Q1",
+     1.544
+    ],
+    [
+     2025,
+     "Q1",
+     1.73
+    ]
+   ]
+  },
+  {
+   "id": "journal-of-artificial-intelligence-research-jair",
+   "name": "Journal of Artificial Intelligence Research (JAIR)",
+   "group": "D",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, WoS (SCIE), DOAJ",
+   "publisher": "AI Access Foundation",
+   "country": "Amerika Serikat",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "otonom"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "2-3 bulan (menurut jurnal)",
+   "accept_months": [
+    2,
+    6
+   ],
+   "acceptance": [
+    15,
+    30
+   ],
+   "review_status": "Estimasi (putaran review 2-3 bulan menurut jurnal)",
+   "url": "https://www.jair.org/index.php/jair",
+   "issn": [
+    "1076-9757",
+    "1943-5037"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.jair.org/index.php/jair/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q1",
+     0.754
+    ],
+    [
+     2019,
+     "Q1",
+     1.069
+    ],
+    [
+     2020,
+     "Q2",
+     0.79
+    ],
+    [
+     2021,
+     "Q1",
+     1.485
+    ],
+    [
+     2022,
+     "Q2",
+     1.124
+    ],
+    [
+     2023,
+     "Q1",
+     1.614
+    ],
+    [
+     2024,
+     "Q1",
+     1.372
+    ],
+    [
+     2025,
+     "Q1",
+     1.112
+    ]
+   ]
+  },
+  {
+   "id": "fracture-and-structural-integrity-frattura-ed-integrita-stru",
+   "name": "Fracture and Structural Integrity (Frattura ed Integrita Strutturale)",
+   "group": "C",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Gruppo Italiano Frattura",
+   "country": "Italia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "keandalan",
+    "pengelasan",
+    "komposit"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "median 1 hari, termasuk penolakan awal (menurut jurnal)",
+   "accept_months": [
+    1,
+    3
+   ],
+   "acceptance": [
+    16,
+    16
+   ],
+   "review_status": "Estimasi (jurnal hanya menyebut 6 minggu dari diterima sampai terbit)",
+   "url": "https://www.fracturae.com/index.php/fis",
+   "issn": [
+    "1971-8993"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.fracturae.com/index.php/fis/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.389
+    ],
+    [
+     2019,
+     "Q3",
+     0.268
+    ],
+    [
+     2020,
+     "Q3",
+     0.368
+    ],
+    [
+     2021,
+     "Q2",
+     0.486
+    ],
+    [
+     2022,
+     "Q2",
+     0.447
+    ],
+    [
+     2023,
+     "Q2",
+     0.419
+    ],
+    [
+     2024,
+     "Q2",
+     0.398
+    ],
+    [
+     2025,
+     "Q2",
+     0.437
+    ]
+   ]
+  },
+  {
+   "id": "journal-of-computational-applied-mechanics-jcamech",
+   "name": "Journal of Computational Applied Mechanics (JCAMECH)",
+   "group": "E",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "University of Tehran Press",
+   "country": "Iran",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "cfd",
+    "getaran",
+    "komposit"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "6 hari (menurut jurnal)",
+   "accept_months": [
+    0.5,
+    2
+   ],
+   "acceptance": [
+    24,
+    24
+   ],
+   "review_status": "Terverifikasi (situs jurnal): keputusan awal 6 hari, review 15 hari",
+   "url": "https://jcamech.ut.ac.ir/",
+   "issn": [
+    "2423-6713",
+    "2423-6705"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://jcamech.ut.ac.ir/journal/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2021,
+     "Q4",
+     0.19
+    ],
+    [
+     2022,
+     "Q3",
+     0.227
+    ],
+    [
+     2023,
+     "Q3",
+     0.261
+    ],
+    [
+     2024,
+     "Q3",
+     0.294
+    ],
+    [
+     2025,
+     "Q2",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "european-journal-of-transport-and-infrastructure-research-ej",
+   "name": "European Journal of Transport and Infrastructure Research (EJTIR)",
+   "group": "E",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "TU Delft OPEN Publishing",
+   "country": "Belanda",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D"
+   ],
+   "tags": [
+    "operasi",
+    "keselamatan",
+    "navigasi",
+    "efisiensi_energi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3.5,
+    7.0
+   ],
+   "acceptance": [
+    15,
+    30
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 30 minggu dari submit sampai terbit)",
+   "url": "https://journals.open.tudelft.nl/ejtir",
+   "issn": [
+    "1567-7141",
+    "1567-7133"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://journals.open.tudelft.nl/ejtir/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q1",
+     0.717
+    ],
+    [
+     2019,
+     "Q1",
+     0.782
+    ],
+    [
+     2020,
+     "Q2",
+     0.532
+    ],
+    [
+     2021,
+     "Q2",
+     0.444
+    ],
+    [
+     2022,
+     "Q2",
+     0.583
+    ],
+    [
+     2023,
+     "Q2",
+     0.515
+    ],
+    [
+     2024,
+     "Q2",
+     0.563
+    ],
+    [
+     2025,
+     "Q2",
+     0.372
+    ]
+   ]
+  },
+  {
+   "id": "periodica-polytechnica-mechanical-engineering",
+   "name": "Periodica Polytechnica Mechanical Engineering",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Budapest University of Technology and Economics",
+   "country": "Hungaria",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "cfd",
+    "getaran",
+    "permesinan"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://pp.bme.hu/me",
+   "issn": [
+    "0324-6051",
+    "1587-379X"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://pp.bme.hu/me/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q3",
+     0.283
+    ],
+    [
+     2019,
+     "Q2",
+     0.389
+    ],
+    [
+     2020,
+     "Q3",
+     0.259
+    ],
+    [
+     2021,
+     "Q3",
+     0.326
+    ],
+    [
+     2022,
+     "Q3",
+     0.285
+    ],
+    [
+     2023,
+     "Q3",
+     0.331
+    ],
+    [
+     2024,
+     "Q3",
+     0.284
+    ],
+    [
+     2025,
+     "Q3",
+     0.257
+    ]
+   ]
+  },
+  {
+   "id": "computer-assisted-methods-in-engineering-and-science-cames",
+   "name": "Computer Assisted Methods in Engineering and Science (CAMES)",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "IPPT, Polish Academy of Sciences",
+   "country": "Polandia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "cfd",
+    "ai"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3.0,
+    6.0
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 26 minggu dari submit sampai terbit)",
+   "url": "https://cames.ippt.pan.pl/index.php/cames",
+   "issn": [
+    "2299-3649",
+    "2956-5839"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://cames.ippt.pan.pl/index.php/cames/about/submissions",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2019,
+     "Q4",
+     0.15
+    ],
+    [
+     2020,
+     "Q4",
+     0.126
+    ],
+    [
+     2021,
+     "Q3",
+     0.224
+    ],
+    [
+     2022,
+     "Q4",
+     0.158
+    ],
+    [
+     2023,
+     "Q3",
+     0.23
+    ],
+    [
+     2024,
+     "Q3",
+     0.225
+    ],
+    [
+     2025,
+     "Q3",
+     0.298
+    ]
+   ]
+  },
+  {
+   "id": "engineering-transactions",
+   "name": "Engineering Transactions",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "IPPT, Polish Academy of Sciences",
+   "country": "Polandia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "getaran",
+    "komposit"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://et.ippt.pan.pl/index.php/et",
+   "issn": [
+    "0867-888X",
+    "2450-8071"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://et.ippt.pan.pl/index.php/et/author-guidelines",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.198
+    ],
+    [
+     2019,
+     "Q2",
+     0.224
+    ],
+    [
+     2020,
+     "Q3",
+     0.211
+    ],
+    [
+     2021,
+     "Q3",
+     0.234
+    ],
+    [
+     2022,
+     "Q3",
+     0.218
+    ],
+    [
+     2023,
+     "Q3",
+     0.246
+    ],
+    [
+     2024,
+     "Q3",
+     0.21
+    ],
+    [
+     2025,
+     "Q3",
+     0.245
+    ]
+   ]
+  },
+  {
+   "id": "scientific-journal-of-silesian-university-of-technology-seri",
+   "name": "Scientific Journal of Silesian University of Technology. Series Transport",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Silesian University of Technology",
+   "country": "Polandia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D",
+    "K",
+    "S"
+   ],
+   "tags": [
+    "operasi",
+    "keselamatan",
+    "navigasi",
+    "permesinan",
+    "struktur",
+    "sensor"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://sjsutst.polsl.pl",
+   "issn": [
+    "0209-3324",
+    "2450-1549"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://sjsutst.polsl.pl/sjsutst_policy.html",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2021,
+     "Q4",
+     0.153
+    ],
+    [
+     2022,
+     "Q4",
+     0.168
+    ],
+    [
+     2023,
+     "Q4",
+     0.178
+    ],
+    [
+     2024,
+     "Q3",
+     0.264
+    ],
+    [
+     2025,
+     "Q3",
+     0.29
+    ]
+   ]
+  },
+  {
+   "id": "tribology-online",
+   "name": "Tribology Online",
+   "group": "C",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Japanese Society of Tribologists",
+   "country": "Jepang",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "permesinan",
+    "korosi",
+    "keandalan"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://www.tribology.jp/trol/",
+   "issn": [
+    "1881-2198",
+    "1881-218X"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.tribology.jp/trol/info.html",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.464
+    ],
+    [
+     2019,
+     "Q2",
+     0.381
+    ],
+    [
+     2020,
+     "Q3",
+     0.343
+    ],
+    [
+     2021,
+     "Q3",
+     0.336
+    ],
+    [
+     2022,
+     "Q2",
+     0.413
+    ],
+    [
+     2023,
+     "Q3",
+     0.275
+    ],
+    [
+     2024,
+     "Q3",
+     0.235
+    ],
+    [
+     2025,
+     "Q3",
+     0.314
+    ]
+   ]
+  },
+  {
+   "id": "ocean-and-coastal-research",
+   "name": "Ocean and Coastal Research",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Universidade de Sao Paulo",
+   "country": "Brasil",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H"
+   ],
+   "tags": [
+    "gelombang",
+    "energi_laut"
+   ],
+   "maritime": true,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "45 hari (menurut jurnal)",
+   "accept_months": [
+    1.5,
+    3
+   ],
+   "acceptance": [
+    30,
+    30
+   ],
+   "review_status": "Terverifikasi (situs jurnal): keputusan akhir 66 hari",
+   "url": "https://ocr-journal.org/",
+   "issn": [
+    "2675-2824"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://ocr-journal.org/about-ocr",
+   "note": "Fokusnya oseanografi dan ilmu kelautan, bukan teknik kapal.",
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2021,
+     "Q3",
+     0.303
+    ],
+    [
+     2022,
+     "Q3",
+     0.241
+    ],
+    [
+     2023,
+     "Q4",
+     0.207
+    ],
+    [
+     2024,
+     "Q3",
+     0.301
+    ],
+    [
+     2025,
+     "Q3",
+     0.379
+    ]
+   ]
+  },
+  {
+   "id": "civil-engineering-dimension",
+   "name": "Civil Engineering Dimension",
+   "group": "F",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Universitas Kristen Petra",
+   "country": "Indonesia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "offshore"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "63 hari (menurut jurnal)",
+   "accept_months": [
+    3,
+    6
+   ],
+   "acceptance": [
+    9,
+    9
+   ],
+   "review_status": "Estimasi (keputusan awal 63 hari menurut jurnal)",
+   "url": "https://ced.petra.ac.id/index.php/civ",
+   "issn": [
+    "1410-9530",
+    "1979-570X"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://ced.petra.ac.id/index.php/civ/apc",
+   "note": "Fokusnya teknik sipil; cocok untuk struktur lepas pantai, dermaga, dan beton laut.",
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2024,
+     "Q3",
+     0.194
+    ],
+    [
+     2025,
+     "Q3",
+     0.224
+    ]
+   ]
+  },
+  {
+   "id": "international-journal-of-automotive-science-and-technology-i",
+   "name": "International Journal of Automotive Science and Technology (IJASTECH)",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Society of Automotive Engineers Turkey",
+   "country": "Turki",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H",
+    "S",
+    "K"
+   ],
+   "tags": [
+    "cfd",
+    "permesinan",
+    "efisiensi_energi",
+    "struktur",
+    "kendali",
+    "sensor",
+    "ai"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "16 hari (menurut jurnal)",
+   "accept_months": [
+    2,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Terverifikasi (situs jurnal): keputusan awal 16 hari, keputusan akhir 101 hari",
+   "url": "https://dergipark.org.tr/en/pub/ijastech",
+   "issn": [
+    "2587-0963"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://dergipark.org.tr/en/pub/ijastech/page/4604",
+   "note": "Fokusnya otomotif: mesin, bahan bakar, baterai, kendali kendaraan.",
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2023,
+     "Q4",
+     0.159
+    ],
+    [
+     2024,
+     "Q3",
+     0.224
+    ],
+    [
+     2025,
+     "Q3",
+     0.29
+    ]
+   ]
+  },
+  {
+   "id": "transactions-on-transport-sciences",
+   "name": "Transactions on Transport Sciences",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Palacky University Olomouc",
+   "country": "Ceko",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D"
+   ],
+   "tags": [
+    "operasi",
+    "keselamatan"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.5,
+    3.0
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 13 minggu dari submit sampai terbit)",
+   "url": "https://tots.upol.cz/",
+   "issn": [
+    "1802-9876"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://tots.upol.cz/",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2019,
+     "Q3",
+     0.159
+    ],
+    [
+     2020,
+     "Q3",
+     0.191
+    ],
+    [
+     2021,
+     "Q3",
+     0.246
+    ],
+    [
+     2022,
+     "Q3",
+     0.283
+    ],
+    [
+     2023,
+     "Q3",
+     0.221
+    ],
+    [
+     2024,
+     "Q3",
+     0.262
+    ],
+    [
+     2025,
+     "Q3",
+     0.229
+    ]
+   ]
+  },
+  {
+   "id": "renewable-energy-research-and-applications-rera",
+   "name": "Renewable Energy Research and Applications (RERA)",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Shahrood University of Technology",
+   "country": "Iran",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H",
+    "K"
+   ],
+   "tags": [
+    "energi_laut",
+    "efisiensi_energi",
+    "kelistrikan"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    0.5,
+    1.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 6 minggu dari submit sampai terbit)",
+   "url": "https://rera.shahroodut.ac.ir/",
+   "issn": [
+    "2717-252X",
+    "2676-7430"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://rera.shahroodut.ac.ir/",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2025,
+     "Q3",
+     0.377
+    ]
+   ]
+  },
+  {
+   "id": "aut-journal-of-mechanical-engineering",
+   "name": "AUT Journal of Mechanical Engineering",
+   "group": "E",
+   "tier": "Q4",
+   "quartile": "Q4",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Amirkabir University of Technology",
+   "country": "Iran",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H",
+    "K"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "cfd",
+    "getaran",
+    "kendali"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3,
+    5
+   ],
+   "acceptance": [
+    23,
+    23
+   ],
+   "review_status": "Terverifikasi (situs jurnal): rata-rata review 4 bulan",
+   "url": "https://ajme.aut.ac.ir/",
+   "issn": [
+    "2588-2937",
+    "2588-2945"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://ajme.aut.ac.ir/page_29.html",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2025,
+     "Q4",
+     0.138
+    ]
+   ]
+  },
+  {
+   "id": "applied-and-computational-mechanics",
+   "name": "Applied and Computational Mechanics",
+   "group": "E",
+   "tier": "Q4",
+   "quartile": "Q4",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "University of West Bohemia",
+   "country": "Ceko",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "cfd",
+    "getaran",
+    "fsi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.0,
+    3.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 16 minggu dari submit sampai terbit)",
+   "url": "https://acm.kme.zcu.cz/",
+   "issn": [
+    "1802-680X",
+    "2336-1182"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://acm.kme.zcu.cz/acm/about/index",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q4",
+     0.155
+    ],
+    [
+     2019,
+     "Q4",
+     0.134
+    ],
+    [
+     2020,
+     "Q4",
+     0.129
+    ],
+    [
+     2021,
+     "Q4",
+     0.129
+    ],
+    [
+     2022,
+     "Q4",
+     0.155
+    ],
+    [
+     2023,
+     "Q4",
+     0.129
+    ],
+    [
+     2024,
+     "Q4",
+     0.163
+    ],
+    [
+     2025,
+     "Q4",
+     0.141
+    ]
+   ]
+  },
+  {
+   "id": "archives-of-mechanics",
+   "name": "Archives of Mechanics",
+   "group": "E",
+   "tier": "Q4",
+   "quartile": "Q4",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "IPPT, Polish Academy of Sciences",
+   "country": "Polandia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "komposit"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    5.5
+   ],
+   "acceptance": [
+    20,
+    35
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 23 minggu dari submit sampai terbit)",
+   "url": "https://am.ippt.pan.pl/index.php/am",
+   "issn": [
+    "0373-2029",
+    "2083-8514"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://am.ippt.pan.pl/index.php/am/journal-policies",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.475
+    ],
+    [
+     2019,
+     "Q2",
+     0.331
+    ],
+    [
+     2020,
+     "Q2",
+     0.393
+    ],
+    [
+     2021,
+     "Q3",
+     0.312
+    ],
+    [
+     2022,
+     "Q3",
+     0.291
+    ],
+    [
+     2023,
+     "Q3",
+     0.239
+    ],
+    [
+     2024,
+     "Q3",
+     0.259
+    ],
+    [
+     2025,
+     "Q4",
+     0.211
+    ]
+   ]
+  },
+  {
+   "id": "theoretical-and-applied-mechanics",
+   "name": "Theoretical and Applied Mechanics",
+   "group": "E",
+   "tier": "Q4",
+   "quartile": "Q4",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Serbian Society of Mechanics",
+   "country": "Serbia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "H"
+   ],
+   "tags": [
+    "hidrodinamika",
+    "struktur",
+    "fem",
+    "getaran"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3.5,
+    7.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 32 minggu dari submit sampai terbit)",
+   "url": "https://www.mi.sanu.ac.rs/tam",
+   "issn": [
+    "1450-5584",
+    "2406-0925"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.mi.sanu.ac.rs/tam/pep.php",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q4",
+     0.167
+    ],
+    [
+     2019,
+     "Q3",
+     0.295
+    ],
+    [
+     2020,
+     "Q3",
+     0.279
+    ],
+    [
+     2021,
+     "Q4",
+     0.156
+    ],
+    [
+     2022,
+     "Q3",
+     0.192
+    ],
+    [
+     2023,
+     "Q4",
+     0.17
+    ],
+    [
+     2024,
+     "Q4",
+     0.185
+    ],
+    [
+     2025,
+     "Q4",
+     0.199
+    ]
+   ]
+  },
+  {
+   "id": "technische-mechanik-european-journal-of-engineering-mechanic",
+   "name": "Technische Mechanik - European Journal of Engineering Mechanics",
+   "group": "E",
+   "tier": "Q4",
+   "quartile": "Q4",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Magdeburger Verein fur Technische Mechanik",
+   "country": "Jerman",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "getaran"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.0,
+    2.0
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 8 minggu dari submit sampai terbit)",
+   "url": "https://journals.ub.ovgu.de/index.php/techmech/index",
+   "issn": [
+    "0232-3869",
+    "2199-9244"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://journals.ub.ovgu.de/index.php/techmech/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "sjr_hist": [
+    [
+     2018,
+     "Q4",
+     0.157
+    ],
+    [
+     2019,
+     "Q3",
+     0.263
+    ],
+    [
+     2020,
+     "Q4",
+     0.149
+    ],
+    [
+     2021,
+     "Q3",
+     0.307
+    ],
+    [
+     2022,
+     "Q4",
+     0.171
+    ],
+    [
+     2023,
+     "Q4",
+     0.174
+    ],
+    [
+     2024,
+     "Q4",
+     0.214
+    ],
+    [
+     2025,
+     "Q4",
+     0.16
+    ]
+   ]
   }
  ],
  "changelog": [
@@ -26056,7 +27938,185 @@
    "sources": [
     "https://sinta.kemdiktisaintek.go.id/journals"
    ]
+  },
+  {
+   "seq": 20,
+   "version": "2026.12.25",
+   "date": "2026-12-25",
+   "summary": "22 jurnal terindeks Scopus yang gratis untuk penulis ditambahkan, semuanya dibaca di situsnya. Semua link jurnal dicek ulang.",
+   "items": [
+    {
+     "type": "changed",
+     "journal": "Annals of \"Dunărea de Jos\" University of Galați, Fascicle XI: Shipbuilding",
+     "field": "Link",
+     "old": "https://gup.ugal.ro/ugaljournals/index.php/fanship",
+     "new": "https://ojs.ugal.ro/index.php/fanship/en"
+    },
+    {
+     "type": "changed",
+     "journal": "Journal of Ocean Technology",
+     "field": "Catatan",
+     "old": "PERINGATAN (24 Des 2026): Situs thejot.net tidak bisa dibuka (404) saat dicek 24 Desember 2026.",
+     "new": "PERINGATAN (25 Des 2026): Situs thejot.net tidak bisa dibuka (404) pada 24 dan 25 Desember 2026. Jurnalnya masih mengundang naskah untuk edisi 2027; kirim pertanyaan ke info@thejot.net."
+    },
+    {
+     "type": "changed",
+     "journal": "Engineering Journal (Chulalongkorn)",
+     "field": "Link",
+     "old": "https://engj.org/",
+     "new": "https://engj.eng.chula.ac.th/ej"
+    },
+    {
+     "type": "changed",
+     "journal": "Pertanika Journal of Science & Technology",
+     "field": "Link",
+     "old": "http://www.pertanika.upm.edu.my/",
+     "new": "https://pertanika.upm.edu.my/"
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim (Politeknik Negeri Samarinda)",
+     "field": "Catatan",
+     "old": "Pelayaran, permesinan kapal, pelabuhan; terbit 2x/tahun.",
+     "new": "Situsnya pindah ke ejurnal.polnes.ac.id (dicek 25 Desember 2026). Pelayaran, permesinan kapal, pelabuhan; terbit 2x/tahun."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Maritim (Politeknik Negeri Samarinda)",
+     "field": "Link",
+     "old": "https://e-journal.polnes.ac.id/index.php/maritim",
+     "new": "https://ejurnal.polnes.ac.id/index.php/maritim"
+    },
+    {
+     "type": "changed",
+     "journal": "IJEIS (Indonesian Journal of Electronics and Instrumentation Systems)",
+     "field": "Catatan",
+     "old": "-",
+     "new": "PERINGATAN (25 Des 2026): Situsnya error 500 saat dicek 24 dan 25 Desember 2026. Coba lagi nanti atau hubungi redaksi UGM."
+    },
+    {
+     "type": "changed",
+     "journal": "Jurnal Teknologi dan Sistem Komputer (JTSiskom)",
+     "field": "Catatan",
+     "old": "Situsnya hampir kosong saat dicek 24 Desember 2026. Hubungi redaksi sebelum submit.",
+     "new": "PERINGATAN (25 Des 2026): Situsnya sedang \"Under Maintenance\" (503) saat dicek 25 Desember 2026. Hubungi redaksi sebelum submit."
+    },
+    {
+     "type": "added",
+     "journal": "Journal of ETA Maritime Science (JEMS)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Facta Universitatis, Series: Mechanical Engineering",
+     "detail": "Q1 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Journal of Traffic and Transportation Engineering (English Edition)",
+     "detail": "Q1 - Gratis (biaya open access ditanggung Chang'an University)"
+    },
+    {
+     "type": "added",
+     "journal": "Journal of Artificial Intelligence Research (JAIR)",
+     "detail": "Q1 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Fracture and Structural Integrity (Frattura ed Integrita Strutturale)",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Journal of Computational Applied Mechanics (JCAMECH)",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "European Journal of Transport and Infrastructure Research (EJTIR)",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Periodica Polytechnica Mechanical Engineering",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Computer Assisted Methods in Engineering and Science (CAMES)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Engineering Transactions",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Scientific Journal of Silesian University of Technology. Series Transport",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Tribology Online",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Ocean and Coastal Research",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Civil Engineering Dimension",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "International Journal of Automotive Science and Technology (IJASTECH)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Transactions on Transport Sciences",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Renewable Energy Research and Applications (RERA)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "AUT Journal of Mechanical Engineering",
+     "detail": "Q4 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Applied and Computational Mechanics",
+     "detail": "Q4 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Archives of Mechanics",
+     "detail": "Q4 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Theoretical and Applied Mechanics",
+     "detail": "Q4 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Technische Mechanik - European Journal of Engineering Mechanics",
+     "detail": "Q4 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    }
+   ],
+   "sources": [
+    "https://doaj.org/",
+    "https://github.com/ikashnitsky/sjrdata"
+   ]
   }
  ],
- "hash": "2a529aa0186b410a"
+ "hash": "c07e66e27edb2dc9"
 }
