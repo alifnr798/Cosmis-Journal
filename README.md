@@ -100,7 +100,7 @@ Laporan dari pengguna masuk sebagai *Issue* lewat tombol **Laporkan perubahan** 
 
 `scripts/validate_db.py` berjalan di setiap Pull Request dan sebelum bot mengajukan perubahan. Gagal berarti datanya ditolak.
 Untuk semua jurnal: ISSN sah, kuartil sama dengan SJR, level SINTA berasal dari portal SINTA, nominal biaya masuk akal.
-Untuk jurnal baru ditambah: ISSN ada, terbukti terindeks, biaya sudah dibaca di situs jurnalnya (`fee_status`), dan alamat halamannya dicatat di `sources`.
+Untuk jurnal baru ditambah: ISSN ada, terbukti terindeks, biaya sudah dibaca di situs jurnalnya (`fee_status`), alamat halamannya dicatat di `sources`, dan jumlah edisi per tahun diisi (`issues_per_year`).
 
 ### Pengecekan biaya bulanan
 
@@ -120,6 +120,7 @@ Tiap tanggal 2, `scripts/check_fees.py` membuka ulang halaman biaya tiap jurnal.
 | `fee_amount`, `fee_currency` | biaya wajib (0 = gratis, `null` = belum pasti); mata uang harus ada di `fx_per_usd` |
 | `fee_status` | mulai dengan `Terverifikasi (situs jurnal)` bila dicek manual, supaya tidak ditimpa otomatis |
 | `fee_checked`, `fee_seen` | tanggal terakhir halaman biaya dibuka, dan nominal yang terlihat di sana; diisi otomatis |
+| `issues_per_year`, `issues_src` | jumlah edisi setahun (0 = terbit terus-menerus, `null` = belum diketahui) dan asalnya: `situs jurnal` atau `Crossref 2025` |
 | `accept_months` | `[min, maks]` bulan dari submit sampai diterima |
 | `acceptance` | `[min, maks]` persen; nilai sama (mis. `[14, 14]`) ditampilkan sebagai data resmi |
 | `issn` | daftar ISSN; dipakai untuk mencocokkan data otomatis |

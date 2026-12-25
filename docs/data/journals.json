@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "seq": 20,
- "version": "2026.12.25",
- "generated": "2026-12-25T05:53:30+07:00",
+ "seq": 21,
+ "version": "2026.12.25.2",
+ "generated": "2026-12-25T16:20:39+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -914,7 +914,9 @@
    "issn_status": "OpenAlex/riset manual (indikatif, belum diverifikasi silang)",
    "openalex_id": "https://openalex.org/S4210212262",
    "sources": null,
-   "note": "Jurnal resmi asosiasi arsitek kapal Turki, aktif terbit (DergiPark). Status indeksasi Scopus BELUM diverifikasi — cek dulu sebelum submit."
+   "note": "Jurnal resmi asosiasi arsitek kapal Turki, aktif terbit (DergiPark). Status indeksasi Scopus BELUM diverifikasi — cek dulu sebelum submit.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ship-science-and-technology-cotecmar",
@@ -960,7 +962,9 @@
    "issn_status": "OpenAlex/riset manual (indikatif, belum diverifikasi silang)",
    "openalex_id": null,
    "sources": null,
-   "note": "Diterbitkan COTECMAR (Kolombia). Link asli OpenAlex tidak valid, diganti dengan situs resmi shipjournal.co. Status indeksasi Scopus BELUM diverifikasi."
+   "note": "Diterbitkan COTECMAR (Kolombia). Link asli OpenAlex tidak valid, diganti dengan situs resmi shipjournal.co. Status indeksasi Scopus BELUM diverifikasi.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-ship-mechanics-cn",
@@ -1050,7 +1054,9 @@
      "Q4",
      0.209
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "shipbuilding-of-china",
@@ -1139,7 +1145,9 @@
      "Q4",
      0.186
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "shipbuilding-and-marine-infrastructure",
@@ -1187,7 +1195,9 @@
    "issn_status": "OpenAlex/riset manual (indikatif, belum diverifikasi silang)",
    "openalex_id": "https://openalex.org/S4210173428",
    "sources": null,
-   "note": "Diterbitkan NUOS, Ukraina. Belum ditemukan alamat situs resmi jurnal yang stabil — link mengarah ke halaman ISSN sebagai referensi. Status indeksasi Scopus BELUM diverifikasi."
+   "note": "Diterbitkan NUOS, Ukraina. Belum ditemukan alamat situs resmi jurnal yang stabil — link mengarah ke halaman ISSN sebagai referensi. Status indeksasi Scopus BELUM diverifikasi.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "annals-dunarea-de-jos-fascicle-xi-shipbuilding",
@@ -1235,7 +1245,9 @@
    "issn_status": "OpenAlex/riset manual (indikatif, belum diverifikasi silang)",
    "openalex_id": null,
    "sources": null,
-   "note": "Terdaftar di DOAJ. Status indeksasi Scopus BELUM diverifikasi — cek dulu sebelum submit."
+   "note": "Terdaftar di DOAJ. Status indeksasi Scopus BELUM diverifikasi — cek dulu sebelum submit.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "automation-of-ship-technical-facilities",
@@ -1282,7 +1294,9 @@
    "issn_status": "OpenAlex/riset manual (indikatif, belum diverifikasi silang)",
    "openalex_id": "https://openalex.org/S4210223952",
    "sources": null,
-   "note": "Ditemukan lewat OpenAlex, info penerbit terbatas. Status indeksasi Scopus BELUM diverifikasi — cek dulu sebelum submit."
+   "note": "Ditemukan lewat OpenAlex, info penerbit terbatas. Status indeksasi Scopus BELUM diverifikasi — cek dulu sebelum submit.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "applied-ocean-research",
@@ -1383,7 +1397,9 @@
      "Q1",
      1.284
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "brodogradnja",
@@ -1490,7 +1506,9 @@
      "Q1",
      1.024
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "china-ocean-engineering",
@@ -1590,7 +1608,9 @@
      "Q2",
      0.635
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "chinese-journal-of-ship-research",
@@ -1689,7 +1709,9 @@
      "Q3",
      0.319
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "international-journal-of-maritime-engineering-trans-rina-par",
@@ -1795,7 +1817,9 @@
      "Q3",
      0.243
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "international-journal-of-naval-architecture-and-ocean-engine",
@@ -1909,7 +1933,9 @@
      1.001
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "international-journal-of-offshore-and-polar-engineering",
@@ -2009,7 +2035,9 @@
      "Q3",
      0.322
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-marine-energy-journal",
@@ -2088,7 +2116,9 @@
      "Q3",
      0.375
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-shipbuilding-progress",
@@ -2194,7 +2224,9 @@
      "Q3",
      0.291
     ]
-   ]
+   ],
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-international-maritime-safety-environmental-affai",
@@ -2266,7 +2298,9 @@
      "Q2",
      0.466
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-marine-engineering-technology",
@@ -2366,7 +2400,9 @@
      "Q1",
      0.747
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-marine-science-and-application",
@@ -2477,7 +2513,9 @@
      "Q2",
      0.588
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-marine-science-and-engineering-jmse",
@@ -2592,7 +2630,9 @@
      "Q2",
      0.605
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-marine-science-and-technology-jasnaoe",
@@ -2704,7 +2744,9 @@
      "Q1",
      0.744
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-marine-science-and-technology-taiwan",
@@ -2812,7 +2854,9 @@
      "Q4",
      0.215
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-naval-architecture-and-marine-engineering-jname",
@@ -2919,7 +2963,9 @@
      "Q4",
      0.223
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-ocean-engineering-and-marine-energy",
@@ -3015,7 +3061,9 @@
      "Q2",
      0.729
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-ocean-engineering-and-science",
@@ -3107,7 +3155,9 @@
      0.737
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-ocean-engineering-and-technology-ksoe",
@@ -3182,7 +3232,9 @@
      "Q2",
      0.405
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-ocean-technology",
@@ -3281,7 +3333,9 @@
      "Q4",
      0.158
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-ocean-university-of-china",
@@ -3379,7 +3433,9 @@
      "Q3",
      0.335
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-offshore-mechanics-and-arctic-engineering",
@@ -3481,7 +3537,9 @@
      "Q2",
      0.545
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-shanghai-jiaotong-university-science",
@@ -3589,7 +3647,9 @@
      "Q2",
      0.226
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-ship-production-and-design",
@@ -3684,7 +3744,9 @@
      "Q3",
      0.332
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-ship-research",
@@ -3785,7 +3847,9 @@
      "Q3",
      0.315
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-the-institution-of-engineers-india-series-c",
@@ -3882,7 +3946,9 @@
      "Q3",
      0.251
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "marine-structures",
@@ -3982,7 +4048,9 @@
      "Q1",
      1.271
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "marine-systems-ocean-technology",
@@ -4085,7 +4153,9 @@
      "Q3",
      0.347
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "marine-technology-society-journal",
@@ -4185,7 +4255,9 @@
      "Q3",
      0.292
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "maritime-technology-and-research-mtr",
@@ -4253,7 +4325,9 @@
      "Q2",
      0.594
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "maritime-transport-research",
@@ -4327,7 +4401,9 @@
      0.878
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "naval-engineers-journal",
@@ -4383,7 +4459,9 @@
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S7352588",
    "sources": null,
-   "note": "Fokus kapal perang/rekayasa naval; konfirmasi status Scopus terbaru."
+   "note": "Fokus kapal perang/rekayasa naval; konfirmasi status Scopus terbaru.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ocean-engineering",
@@ -4500,7 +4578,9 @@
      "Q1",
      1.524
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ocean-systems-engineering",
@@ -4601,7 +4681,9 @@
      0.342
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "polish-maritime-research",
@@ -4713,7 +4795,9 @@
      "Q2",
      0.549
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "proc-imeche-part-m-j-engineering-for-the-maritime-environmen",
@@ -4823,7 +4907,9 @@
      "Q2",
      0.447
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ship-technology-research-schiffstechnik",
@@ -4924,7 +5010,9 @@
      "Q3",
      0.328
     ]
-   ]
+   ],
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ships-and-offshore-structures",
@@ -5032,7 +5120,9 @@
      "Q2",
      0.493
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "underwater-technology",
@@ -5129,7 +5219,9 @@
      0.114
     ]
    ],
-   "scopus_stop": "2021"
+   "scopus_stop": "2021",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "wmu-journal-of-maritime-affairs",
@@ -5227,7 +5319,9 @@
      "Q2",
      0.473
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "cfd-letters",
@@ -5312,7 +5406,9 @@
     ]
    ],
    "scopus_stop": "2025",
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "computers-fluids",
@@ -5405,7 +5501,9 @@
      "Q1",
      0.823
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "engineering-applications-of-computational-fluid-mechanics",
@@ -5498,7 +5596,9 @@
      "Q1",
      1.053
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "european-journal-of-mechanics-b-fluids",
@@ -5591,7 +5691,9 @@
      "Q2",
      0.589
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "experiments-in-fluids",
@@ -5685,7 +5787,9 @@
      "Q1",
      0.724
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "fluids",
@@ -5774,7 +5878,9 @@
      0.406
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-for-numerical-methods-in-fluids",
@@ -5867,7 +5973,9 @@
      "Q2",
      0.575
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-advanced-research-in-fluid-mechanics-and-thermal",
@@ -5957,7 +6065,9 @@
     ]
    ],
    "scopus_stop": "2025",
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-applied-fluid-mechanics",
@@ -6050,7 +6160,9 @@
      "Q3",
      0.341
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-fluid-mechanics",
@@ -6143,7 +6255,9 @@
      "Q1",
      1.283
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-fluids-engineering",
@@ -6236,7 +6350,9 @@
      "Q2",
      0.492
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-fluids-and-structures",
@@ -6336,7 +6452,9 @@
      "Q1",
      0.89
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-hydrodynamics",
@@ -6432,7 +6550,9 @@
      "Q1",
      0.856
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "physics-of-fluids",
@@ -6527,7 +6647,9 @@
      "Q1",
      0.714
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "wseas-transactions-on-fluid-mechanics",
@@ -6622,7 +6744,9 @@
      0.216
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "composite-structures",
@@ -6714,7 +6838,9 @@
      "Q1",
      1.66
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "engineering-failure-analysis",
@@ -6807,7 +6933,9 @@
      "Q1",
      1.326
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "engineering-structures",
@@ -6898,7 +7026,9 @@
      "Q1",
      1.922
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "international-journal-of-fatigue",
@@ -6989,7 +7119,9 @@
      "Q1",
      1.666
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-impact-engineering",
@@ -7081,7 +7213,9 @@
      "Q1",
      1.662
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-mechanical-sciences",
@@ -7172,7 +7306,9 @@
      "Q1",
      2.101
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-structural-stability-and-dynamics",
@@ -7264,7 +7400,9 @@
      "Q1",
      0.703
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-constructional-steel-research",
@@ -7355,7 +7493,9 @@
      "Q1",
      1.244
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-sound-and-vibration",
@@ -7454,7 +7594,9 @@
      "Q1",
      1.331
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "latin-american-journal-of-solids-and-structures",
@@ -7547,7 +7689,9 @@
      0.286
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "mechanical-systems-and-signal-processing",
@@ -7645,7 +7789,9 @@
      "Q1",
      2.342
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "mechanics-based-design-of-structures-and-machines",
@@ -7742,7 +7888,9 @@
      "Q2",
      0.589
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "probabilistic-engineering-mechanics",
@@ -7834,7 +7982,9 @@
      "Q1",
      0.892
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "reliability-engineering-system-safety",
@@ -7932,7 +8082,9 @@
      "Q1",
      2.838
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "structure-and-infrastructure-engineering",
@@ -8024,7 +8176,9 @@
      "Q1",
      0.828
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "structures",
@@ -8115,7 +8269,9 @@
      "Q1",
      1.108
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "thin-walled-structures",
@@ -8206,7 +8362,9 @@
      "Q1",
      1.734
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "welding-in-the-world",
@@ -8304,7 +8462,9 @@
      "Q1",
      0.595
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "applied-sciences",
@@ -8412,7 +8572,9 @@
      0.555
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "asian-journal-of-control",
@@ -8502,7 +8664,9 @@
      "Q2",
      0.508
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "control-engineering-practice",
@@ -8594,7 +8758,9 @@
      "Q1",
      1.22
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "drones",
@@ -8677,7 +8843,9 @@
      1.049
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "electronics",
@@ -8771,7 +8939,9 @@
      0.623
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-access",
@@ -8882,7 +9052,9 @@
      "Q1",
      0.884
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-internet-of-things-journal",
@@ -8974,7 +9146,9 @@
      "Q1",
      2.144
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-journal-of-oceanic-engineering",
@@ -9076,7 +9250,9 @@
      "Q1",
      1.129
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ieee-open-journal-of-intelligent-transportation-systems",
@@ -9148,7 +9324,9 @@
      "Q1",
      1.151
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-open-journal-of-the-industrial-electronics-society",
@@ -9219,7 +9397,9 @@
      "Q1",
      1.231
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-robotics-and-automation-letters",
@@ -9306,7 +9486,9 @@
      "Q1",
      1.589
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-sensors-journal",
@@ -9396,7 +9578,9 @@
      "Q1",
      0.947
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ieee-transactions-on-control-systems-technology",
@@ -9488,7 +9672,9 @@
      "Q1",
      1.706
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ieee-transactions-on-industrial-electronics",
@@ -9579,7 +9765,9 @@
      "Q1",
      2.82
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ieee-transactions-on-intelligent-transportation-systems",
@@ -9672,7 +9860,9 @@
      "Q1",
      2.608
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ieee-transactions-on-transportation-electrification",
@@ -9763,7 +9953,9 @@
      "Q1",
      2.567
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "ieee-transactions-on-vehicular-technology",
@@ -9856,7 +10048,9 @@
      "Q1",
      2.052
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "isa-transactions",
@@ -9948,7 +10142,9 @@
      "Q1",
      1.458
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "intelligent-marine-technology-and-systems",
@@ -10019,7 +10215,9 @@
      "Q2",
      0.707
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-advanced-robotic-systems",
@@ -10109,7 +10307,9 @@
      "Q3",
      0.423
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-control-automation-and-systems",
@@ -10199,7 +10399,9 @@
      "Q2",
      0.528
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "international-journal-of-robust-and-nonlinear-control",
@@ -10289,7 +10491,9 @@
      "Q1",
      0.848
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "internet-of-things-elsevier",
@@ -10365,7 +10569,9 @@
      "Q1",
      1.557
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-control-automation-and-electrical-systems",
@@ -10456,7 +10662,9 @@
      "Q3",
      0.357
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-field-robotics",
@@ -10548,7 +10756,9 @@
      "Q1",
      1.141
     ]
-   ]
+   ],
+   "issues_per_year": 8,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-intelligent-robotic-systems",
@@ -10638,7 +10848,9 @@
      "Q1",
      0.72
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-navigation",
@@ -10731,7 +10943,9 @@
      "Q2",
      0.466
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-the-franklin-institute",
@@ -10821,7 +11035,9 @@
      "Q1",
      0.808
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "measurement",
@@ -10917,7 +11133,9 @@
      "Q1",
      1.145
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "nonlinear-dynamics",
@@ -11016,7 +11234,9 @@
      "Q1",
      1.104
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "robotics-and-autonomous-systems",
@@ -11108,7 +11328,9 @@
      "Q1",
      1.436
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "sensors",
@@ -11202,7 +11424,9 @@
      0.802
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "transactions-of-the-institute-of-measurement-and-control",
@@ -11292,7 +11516,9 @@
      "Q2",
      0.437
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "unmanned-systems",
@@ -11384,7 +11610,9 @@
      "Q1",
      0.626
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "asean-engineering-journal",
@@ -11486,7 +11714,9 @@
      "Q4",
      0.179
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "engineering-journal-chulalongkorn",
@@ -11593,7 +11823,9 @@
      "Q3",
      0.25
     ]
-   ]
+   ],
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "fme-transactions",
@@ -11696,7 +11928,9 @@
      "Q2",
      0.389
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-automotive-and-mechanical-engineeri",
@@ -11797,7 +12031,9 @@
      0.265
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-engineering-ije-transactions-a-b-c",
@@ -11906,7 +12142,9 @@
      0.355
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-integrated-engineering",
@@ -12014,7 +12252,9 @@
      0.21
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 9,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-engineering-science-and-technology-jestec",
@@ -12122,7 +12362,9 @@
      "Q4",
      0.202
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-maritime-research",
@@ -12215,7 +12457,9 @@
      "Q2",
      0.174
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-mechanical-engineering-and-sciences",
@@ -12283,7 +12527,9 @@
     ]
    ],
    "scopus_stop": "2020",
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-teknologi-utm",
@@ -12391,7 +12637,9 @@
      0.223
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "nase-more-our-sea",
@@ -12489,7 +12737,9 @@
      0.25
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "pertanika-journal-of-science-technology",
@@ -12597,7 +12847,9 @@
      0.238
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "pomorstvo-scientific-journal-of-maritime-research",
@@ -12695,7 +12947,9 @@
      "Q2",
      0.288
     ]
-   ]
+   ],
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "strojniski-vestnik-journal-of-mechanical-engineering",
@@ -12796,7 +13050,9 @@
      0.318
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 12,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "tehnicki-vjesnik-technical-gazette",
@@ -12904,7 +13160,9 @@
      0.283
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "transnav-int-j-on-marine-navigation-and-safety-of-sea-transp",
@@ -12989,7 +13247,9 @@
      0.233
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "transactions-of-famena",
@@ -13098,7 +13358,9 @@
      0.282
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "transactions-on-maritime-science-toms",
@@ -13197,7 +13459,9 @@
      "Q2",
      0.324
     ]
-   ]
+   ],
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "automotive-experiences",
@@ -13277,7 +13541,9 @@
      "Q2",
      0.351
     ]
-   ]
+   ],
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "bulletin-of-electrical-engineering-and-informatics-beei",
@@ -13367,7 +13633,9 @@
      "Q3",
      0.326
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "iaes-international-journal-of-artificial-intelligence-ij-ai",
@@ -13454,7 +13722,9 @@
      0.247
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "iaes-international-journal-of-robotics-and-automation-ijra",
@@ -13516,7 +13786,9 @@
      0.206
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "indonesian-journal-of-electrical-engineering-and-computer-sc",
@@ -13602,7 +13874,9 @@
      0.206
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "indonesian-journal-of-science-and-technology-ijost",
@@ -13705,7 +13979,9 @@
      1.28
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-electrical-and-computer-engineering",
@@ -13791,7 +14067,9 @@
      0.33
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-power-electronics-and-drive-systems",
@@ -13883,7 +14161,9 @@
      0.235
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-renewable-energy-development-ijred",
@@ -13978,7 +14258,9 @@
      "Q2",
      0.461
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-technology-ijtech",
@@ -14085,7 +14367,9 @@
      "Q2",
      0.38
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-on-advanced-science-engineering-and-in",
@@ -14193,7 +14477,9 @@
      0.19
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-engineering-and-technological-sciences-jets",
@@ -14300,7 +14586,9 @@
      "Q3",
      0.274
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-robotics-and-control-jrc",
@@ -14377,7 +14665,9 @@
      "Q2",
      0.432
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "mechanical-engineering-for-society-and-industry-mesi",
@@ -14449,7 +14739,9 @@
      0.322
     ]
    ],
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "telkomnika-telecommunication-computing-electronics-and-contr",
@@ -14535,7 +14827,9 @@
      0.228
     ]
    ],
-   "scopus_stop": "2025"
+   "scopus_stop": "2025",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "aip-conference-proceedings",
@@ -14600,7 +14894,9 @@
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S2764696622",
    "sources": null,
-   "note": "Prosiding, bukan jurnal; nilai kum lebih rendah."
+   "note": "Prosiding, bukan jurnal; nilai kum lebih rendah.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "e3s-web-of-conferences",
@@ -14665,7 +14961,9 @@
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210186093",
    "sources": null,
-   "note": null
+   "note": null,
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "iop-conference-series-earth-and-environmental-science",
@@ -14726,7 +15024,9 @@
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210195883",
    "sources": null,
-   "note": "Banyak dipakai konferensi maritim Indonesia; pastikan masih terindeks pada tahun terbit."
+   "note": "Banyak dipakai konferensi maritim Indonesia; pastikan masih terindeks pada tahun terbit.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-physics-conference-series",
@@ -14791,7 +15091,9 @@
    "issn_status": "Terverifikasi otomatis (OpenAlex, 2026-10-08)",
    "openalex_id": "https://openalex.org/S4210187594",
    "sources": null,
-   "note": null
+   "note": null,
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "albacore-jurnal-penelitian-perikanan-laut",
@@ -14843,7 +15145,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2027,
-   "sinta_id": "6791"
+   "sinta_id": "6791",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "iptek-the-journal-for-technology-and-science",
@@ -14912,7 +15216,9 @@
    "note": null,
    "sinta_until": 2024,
    "fee_checked": "2026-12-24",
-   "sinta_id": "4399"
+   "sinta_id": "4399",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "indonesian-journal-of-maritime-technology-ismatech",
@@ -14984,7 +15290,9 @@
    "sources": "journal.itk.ac.id/index.php/ismatech/about; .../publicationfee; .../peerreview; pencarian SINTA",
    "note": "Lingkup sangat pas: desain kapal, hidrodinamika, marine engineering, kelistrikan & kendali kapal. Terbit Juni & Desember; double-blind, min. 2 reviewer. Akreditasi baru (April 2026).",
    "sinta_until": 2027,
-   "sinta_id": "16598"
+   "sinta_id": "16598",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-marine-engineering-innovation-and-r",
@@ -15044,7 +15352,9 @@
    "sources": "iptek.its.ac.id/index.php/ijmeir/about/submissions; daftar akreditasi ITS Okt 2022",
    "note": null,
    "sinta_until": 2026,
-   "sinta_id": "3538"
+   "sinta_id": "3538",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-naval-architecture-and-marine-techn",
@@ -15107,7 +15417,9 @@
    "issn_status": null,
    "openalex_id": null,
    "sources": null,
-   "note": "Situs mencantumkan logo Scopus/SINTA tetapi ISSN masih 0000-0000; jangan anggap terindeks."
+   "note": "Situs mencantumkan logo Scopus/SINTA tetapi ISSN masih 0000-0000; jangan anggap terindeks.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "international-journal-of-offshore-and-coastal-engineering-ij",
@@ -15167,7 +15479,9 @@
    "sources": "iptek.its.ac.id/index.php/ijoce/about/submissions",
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "9313"
+   "sinta_id": "9313",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-earth-and-marine-technology-jemt",
@@ -15226,7 +15540,9 @@
    "sources": "ejurnal.itats.ac.id/jemt/pages/view/fee",
    "note": "Teknologi kelautan, rekayasa pantai & offshore.",
    "sinta_until": 2030,
-   "sinta_id": "9769"
+   "sinta_id": "9769",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-marine-earth-science-and-technology-jmest",
@@ -15284,7 +15600,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2027,
-   "sinta_id": "15071"
+   "sinta_id": "15071",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-ilmu-dan-teknologi-kelautan-tropis",
@@ -15346,7 +15664,9 @@
     ]
    ],
    "sinta_until": 2030,
-   "sinta_id": "779"
+   "sinta_id": "779",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-inovtek-polbeng",
@@ -15407,7 +15727,9 @@
    "sources": null,
    "note": "Polbeng memiliki prodi Teknik Perkapalan; link perlu dicek.",
    "sinta_until": 2028,
-   "sinta_id": "3543"
+   "sinta_id": "3543",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-maritim-politeknik-negeri-samarinda",
@@ -15463,7 +15785,9 @@
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": null,
    "sources": "e-journal.polnes.ac.id/index.php/maritim/about/editorialPolicies",
-   "note": "Situsnya pindah ke ejurnal.polnes.ac.id (dicek 25 Desember 2026). Pelayaran, permesinan kapal, pelabuhan; terbit 2x/tahun."
+   "note": "Situsnya pindah ke ejurnal.polnes.ac.id (dicek 25 Desember 2026). Pelayaran, permesinan kapal, pelabuhan; terbit 2x/tahun.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-maritim-malahayati-jumama",
@@ -15522,7 +15846,9 @@
    "sources": "https://journal.poltekpelaceh.ac.id/index.php/jumama/about/submissions",
    "note": "PERINGATAN (24 Des 2026): Situs jurnal ini (journal.poltekpelaceh.ac.id) mengalihkan pengunjung ke situs judi saat dicek 24 Desember 2026, kemungkinan diretas. Tombol Buka situs diarahkan ke halaman SINTA. Hubungi redaksi lewat email kampus.",
    "sinta_until": 2028,
-   "sinta_id": "17675"
+   "sinta_id": "17675",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-midship",
@@ -15575,7 +15901,9 @@
    "issn_status": null,
    "openalex_id": null,
    "sources": null,
-   "note": null
+   "note": null,
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-penelitian-transportasi-laut",
@@ -15632,7 +15960,9 @@
    "sources": null,
    "note": "Link perlu dicek (portal Balitbanghub dapat berpindah).",
    "sinta_until": 2029,
-   "sinta_id": "6443"
+   "sinta_id": "6443",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-riset-teknologi-terapan-kemaritiman-jrt2k",
@@ -15688,7 +16018,9 @@
    "note": null,
    "sinta_until": 2027,
    "fee_checked": "2026-12-24",
-   "sinta_id": "17220"
+   "sinta_id": "17220",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-riset-teknologi-perkapalan-jrtp",
@@ -15756,7 +16088,9 @@
    "openalex_id": "https://openalex.org/S7407079644",
    "sources": "https://cot.unhas.ac.id/journals/index.php/jrtp/navigationMenu/view/Charge",
    "note": "Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal.",
-   "fee_checked": "2026-12-24"
+   "fee_checked": "2026-12-24",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-sains-teknologi-transportasi-maritim-akmi-suaka-bahar",
@@ -15816,7 +16150,9 @@
    "sources": "sinta.kemdiktisaintek.go.id/journals?q=maritim; jurnal.akmicirebon.ac.id/index.php/akmi/publicationfee",
    "note": "KOREKSI: versi sebelumnya keliru menyebut STIP Jakarta. Lingkup: sistem permesinan, kelistrikan, desain kapal, kendali & otomasi.",
    "sinta_until": 2029,
-   "sinta_id": "10292"
+   "sinta_id": "10292",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-teknik-its",
@@ -15884,7 +16220,9 @@
    "sources": null,
    "note": "Wadah umum artikel tugas akhir ITS, termasuk perkapalan.",
    "sinta_until": 2026,
-   "sinta_id": "2017"
+   "sinta_id": "2017",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-teknik-perkapalan-undip",
@@ -15947,7 +16285,9 @@
    "issn_status": null,
    "openalex_id": null,
    "sources": null,
-   "note": "Banyak memuat artikel dari tugas akhir mahasiswa. Panduan di situsnya ditujukan untuk mahasiswa tugas akhir Undip; tanyakan ke redaksi apakah menerima penulis luar."
+   "note": "Banyak memuat artikel dari tugas akhir mahasiswa. Panduan di situsnya ditujukan untuk mahasiswa tugas akhir Undip; tanyakan ke redaksi apakah menerima penulis luar.",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-teknik-perkapalan-universitas-hang-tuah-e-jurnal",
@@ -16006,7 +16346,9 @@
    "issn_status": null,
    "openalex_id": null,
    "sources": null,
-   "note": null
+   "note": null,
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-teknologi-maritim-ppns",
@@ -16070,7 +16412,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "17529"
+   "sinta_id": "17529",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-teknologi-perikanan-dan-kelautan-ipb",
@@ -16128,7 +16472,9 @@
    "sources": "journal.ipb.ac.id/index.php/jtpk/ArticleProcessingCharge",
    "note": "Cocok untuk desain & stabilitas kapal perikanan.",
    "sinta_until": 2026,
-   "sinta_id": "123"
+   "sinta_id": "123",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "kapal-jurnal-ilmu-pengetahuan-dan-teknologi-kelautan",
@@ -16202,7 +16548,9 @@
    "sources": "https://ejournal.undip.ac.id/index.php/kapal/about/editorialPolicies",
    "note": "Pilihan SINTA kuat untuk perkapalan: S2, terbit Feb/Jun/Okt.",
    "sinta_until": 2029,
-   "sinta_id": "3860"
+   "sinta_id": "3860",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "marine-fisheries-journal-of-marine-fisheries-technology-and",
@@ -16255,7 +16603,9 @@
    "sources": "journal.ipb.ac.id/jpsp/charge",
    "note": "Kapal ikan & alat tangkap.",
    "sinta_until": 2027,
-   "sinta_id": "810"
+   "sinta_id": "810",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "maritime-park-journal-of-maritime-technology-and-society",
@@ -16320,7 +16670,9 @@
    "sources": "journal.unhas.ac.id/index.php/maritimepark/author-fees; pencarian SINTA",
    "note": "Berbahasa Inggris; terbit Februari, Juni, Oktober.",
    "sinta_until": 2027,
-   "sinta_id": "13894"
+   "sinta_id": "13894",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ocean-engineering-jurnal-ilmu-teknik-dan-teknologi-maritim",
@@ -16377,7 +16729,9 @@
    "note": "Terbit triwulanan (Mar/Jun/Sep/Des).",
    "sinta_until": 2028,
    "fee_checked": "2026-12-24",
-   "sinta_id": "16283"
+   "sinta_id": "16283",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "saintara-jurnal-ilmiah-ilmu-ilmu-maritim",
@@ -16436,7 +16790,9 @@
    "sources": null,
    "note": "Fokus kepelautan (nautika & teknika); relevan untuk permesinan & operasi kapal.",
    "sinta_until": 2026,
-   "sinta_id": "8635"
+   "sinta_id": "8635",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "warta-penelitian-perhubungan",
@@ -16493,7 +16849,9 @@
    "sources": null,
    "note": "Link perlu dicek.",
    "sinta_until": 2027,
-   "sinta_id": "3477"
+   "sinta_id": "3477",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "wave-jurnal-ilmiah-teknologi-maritim",
@@ -16564,7 +16922,9 @@
    "sources": "ejournal.brin.go.id/jurnalwave/editorialpolicies",
    "note": "Terbit 2x/tahun (Juni & Desember); batas naskah 31 Mei & 30 Nov.",
    "sinta_until": 2026,
-   "sinta_id": "6264"
+   "sinta_id": "6264",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "zona-laut-journal-of-ocean-science-and-technology-innovation",
@@ -16635,7 +16995,9 @@
    "sources": "journal.unhas.ac.id/index.php/zonalaut/Information",
    "note": "Terbit Maret/Juli/November; wajib bahasa Inggris mulai November 2026.",
    "sinta_until": 2028,
-   "sinta_id": "10705"
+   "sinta_id": "10705",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "iptek-the-journal-of-engineering-its",
@@ -16703,7 +17065,9 @@
    "sources": "journal.its.ac.id/index.php/joe/about/submissions",
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "9356"
+   "sinta_id": "9356",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jmes-the-international-journal-of-mechanical-engineering-and",
@@ -16766,7 +17130,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2027,
-   "sinta_id": "8352"
+   "sinta_id": "8352",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-nasional-aplikasi-mekatronika-otomasi-dan-robot-indus",
@@ -16818,7 +17184,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2024,
-   "sinta_id": "9884"
+   "sinta_id": "9884",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-polimesin",
@@ -16876,7 +17244,9 @@
    "note": "PERINGATAN (24 Des 2026): Beranda situs jurnal ini menampilkan iklan judi online saat dicek 24 Desember 2026. Halaman submission masih normal; hubungi redaksi lewat email sebelum login atau membayar.",
    "sinta_until": 2029,
    "fee_checked": "2026-12-24",
-   "sinta_id": "3959"
+   "sinta_id": "3959",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-rekayasa-mesin-universitas-brawijaya",
@@ -16940,7 +17310,9 @@
    "sources": "rekayasamesin.ub.ac.id/index.php/rm/authorfees",
    "note": null,
    "sinta_until": 2029,
-   "sinta_id": "1311"
+   "sinta_id": "1311",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "majalah-ilmiah-pengkajian-industri-brin",
@@ -17001,7 +17373,9 @@
    "sources": null,
    "note": "Link perlu dicek.",
    "sinta_until": 2025,
-   "sinta_id": "1978"
+   "sinta_id": "1978",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "mekanika-majalah-ilmiah-mekanika",
@@ -17061,7 +17435,9 @@
    "note": null,
    "sinta_until": 2029,
    "fee_checked": "2026-12-24",
-   "sinta_id": "5810"
+   "sinta_id": "5810",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "rotasi-teknik-mesin-undip",
@@ -17119,7 +17495,9 @@
    "note": null,
    "sinta_until": 2025,
    "fee_checked": "2026-12-24",
-   "sinta_id": "3272"
+   "sinta_id": "3272",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "teknik-universitas-diponegoro",
@@ -17187,7 +17565,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2029,
-   "sinta_id": "71"
+   "sinta_id": "71",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "buletin-ilmiah-sarjana-teknik-elektro-biste",
@@ -17246,7 +17626,9 @@
    ],
    "sinta_until": 2029,
    "fee_checked": "2026-12-24",
-   "sinta_id": "7791"
+   "sinta_id": "7791",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "elkha-jurnal-teknik-elektro",
@@ -17297,7 +17679,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "3706"
+   "sinta_id": "3706",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "emitter-international-journal-of-engineering-technology",
@@ -17348,7 +17732,9 @@
    "sources": null,
    "note": "Situs memuat halaman \"Citedness Scopus\", tetapi jurnal ini tidak ada di data SJR 2025.",
    "sinta_until": 2025,
-   "sinta_id": "1071"
+   "sinta_id": "1071",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ijeis-indonesian-journal-of-electronics-and-instrumentation",
@@ -17399,7 +17785,9 @@
    "sources": null,
    "note": "PERINGATAN (25 Des 2026): Situsnya error 500 saat dicek 24 dan 25 Desember 2026. Coba lagi nanti atau hubungi redaksi UGM.",
    "sinta_until": 2027,
-   "sinta_id": "1078"
+   "sinta_id": "1078",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jaree-journal-on-advanced-research-in-electrical-engineering",
@@ -17450,7 +17838,9 @@
    "sources": "https://jaree.its.ac.id/jaree/about",
    "note": "Link perlu dicek (tidak tercantum di portal journal.its.ac.id saat dicek).",
    "sinta_until": 2026,
-   "sinta_id": "5611"
+   "sinta_id": "5611",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jiteki-jurnal-ilmiah-teknik-elektro-komputer-dan-informatika",
@@ -17501,7 +17891,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "3473"
+   "sinta_id": "3473",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jnteti-jurnal-nasional-teknik-elektro-dan-teknologi-informas",
@@ -17552,7 +17944,9 @@
    "sources": "jurnal.ugm.ac.id/v3/JNTETI/Authorguidelines#APC",
    "note": null,
    "sinta_until": 2027,
-   "sinta_id": "831"
+   "sinta_id": "831",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jtiik-jurnal-teknologi-informasi-dan-ilmu-komputer",
@@ -17603,7 +17997,9 @@
    "sources": "jtiik.ub.ac.id/index.php/jtiik/Biaya-publikasi",
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "1093"
+   "sinta_id": "1093",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "juti-jurnal-ilmiah-teknologi-informasi",
@@ -17654,7 +18050,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2029,
-   "sinta_id": "15363"
+   "sinta_id": "15363",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-elektronika-dan-telekomunikasi-jet",
@@ -17706,7 +18104,9 @@
    "note": "Link perlu dicek (migrasi portal BRIN).",
    "sinta_until": 2029,
    "fee_checked": "2026-12-24",
-   "sinta_id": "931"
+   "sinta_id": "931",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-infotel",
@@ -17757,7 +18157,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2029,
-   "sinta_id": "1170"
+   "sinta_id": "1170",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-nasional-teknik-elektro-jnte",
@@ -17815,7 +18217,9 @@
     ]
    ],
    "sinta_until": 2029,
-   "sinta_id": "4034"
+   "sinta_id": "4034",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-resti-rekayasa-sistem-dan-teknologi-informasi",
@@ -17873,7 +18277,9 @@
    ],
    "sinta_until": 2026,
    "fee_checked": "2026-12-24",
-   "sinta_id": "3999"
+   "sinta_id": "3999",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-rekayasa-elektrika",
@@ -17924,7 +18330,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2029,
-   "sinta_id": "901"
+   "sinta_id": "901",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "jurnal-sistem-komputer-jsiskom",
@@ -17974,7 +18382,9 @@
    "sources": null,
    "note": "PERINGATAN (25 Des 2026): Situsnya sedang \"Under Maintenance\" (503) saat dicek 25 Desember 2026. Hubungi redaksi sebelum submit.",
    "sinta_until": 2024,
-   "sinta_id": "1190"
+   "sinta_id": "1190",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "jurnal-teknik-elektro-universitas-negeri-semarang",
@@ -18025,7 +18435,9 @@
    "sources": "https://journal.unnes.ac.id/journals/jte/announcement/view/34",
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "545"
+   "sinta_id": "545",
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "kinetik-game-technology-information-system-computer-network",
@@ -18076,7 +18488,9 @@
    "sources": null,
    "note": null,
    "sinta_until": 2028,
-   "sinta_id": "1197"
+   "sinta_id": "1197",
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "journal-of-eta-maritime-science-jems",
@@ -18151,7 +18565,9 @@
      "Q3",
      0.272
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "facta-universitatis-series-mechanical-engineering",
@@ -18248,7 +18664,9 @@
      "Q1",
      1.271
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-traffic-and-transportation-engineering-english-ed",
@@ -18343,7 +18761,9 @@
      "Q1",
      1.73
     ]
-   ]
+   ],
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-artificial-intelligence-research-jair",
@@ -18434,7 +18854,9 @@
      "Q1",
      1.112
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "fracture-and-structural-integrity-frattura-ed-integrita-stru",
@@ -18529,7 +18951,9 @@
      "Q2",
      0.437
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "journal-of-computational-applied-mechanics-jcamech",
@@ -18611,7 +19035,9 @@
      "Q2",
      0.4
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "european-journal-of-transport-and-infrastructure-research-ej",
@@ -18704,7 +19130,9 @@
      "Q2",
      0.372
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "periodica-polytechnica-mechanical-engineering",
@@ -18801,7 +19229,9 @@
      "Q3",
      0.257
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "computer-assisted-methods-in-engineering-and-science-cames",
@@ -18892,7 +19322,9 @@
      "Q3",
      0.298
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "engineering-transactions",
@@ -18987,7 +19419,9 @@
      "Q3",
      0.245
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "scientific-journal-of-silesian-university-of-technology-seri",
@@ -19069,7 +19503,9 @@
      "Q3",
      0.29
     ]
-   ]
+   ],
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "tribology-online",
@@ -19161,7 +19597,9 @@
      "Q3",
      0.314
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "ocean-and-coastal-research",
@@ -19236,7 +19674,9 @@
      "Q3",
      0.379
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "civil-engineering-dimension",
@@ -19300,7 +19740,9 @@
      "Q3",
      0.224
     ]
-   ]
+   ],
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "international-journal-of-automotive-science-and-technology-i",
@@ -19372,7 +19814,9 @@
      "Q3",
      0.29
     ]
-   ]
+   ],
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "transactions-on-transport-sciences",
@@ -19457,7 +19901,9 @@
      "Q3",
      0.229
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "renewable-energy-research-and-applications-rera",
@@ -19515,7 +19961,9 @@
      "Q3",
      0.377
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "aut-journal-of-mechanical-engineering",
@@ -19578,7 +20026,9 @@
      "Q4",
      0.138
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "applied-and-computational-mechanics",
@@ -19675,7 +20125,9 @@
      "Q4",
      0.141
     ]
-   ]
+   ],
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "archives-of-mechanics",
@@ -19770,7 +20222,9 @@
      "Q4",
      0.211
     ]
-   ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
   },
   {
    "id": "theoretical-and-applied-mechanics",
@@ -19864,7 +20318,9 @@
      "Q4",
      0.199
     ]
-   ]
+   ],
+   "issues_per_year": 2,
+   "issues_src": "Crossref 2025"
   },
   {
    "id": "technische-mechanik-european-journal-of-engineering-mechanic",
@@ -19957,6 +20413,1973 @@
      2025,
      "Q4",
      0.16
+    ]
+   ],
+   "issues_per_year": null,
+   "issues_src": null
+  },
+  {
+   "id": "journal-of-hydrology-and-hydromechanics",
+   "name": "Journal of Hydrology and Hydromechanics",
+   "group": "E",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Institute of Hydrology, Slovak Academy of Sciences",
+   "country": "Slovakia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H"
+   ],
+   "tags": [
+    "hidrodinamika",
+    "cfd",
+    "eksperimen"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.0,
+    2.0
+   ],
+   "acceptance": [
+    15,
+    35
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 8 minggu dari submit sampai terbit)",
+   "url": "https://reference-global.com/journal/JOHH",
+   "issn": [
+    "0042-790X",
+    "1338-4333"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://reference-global.com/journal/JOHH",
+   "note": "Fokusnya hidrologi, hidraulika, dan hidromekanika; cocok untuk aliran sungai, sedimen, dan aliran saluran terbuka, bukan hidrodinamika kapal murni.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025",
+   "sjr_hist": [
+    [
+     2018,
+     "Q1",
+     0.713
+    ],
+    [
+     2019,
+     "Q1",
+     0.674
+    ],
+    [
+     2020,
+     "Q1",
+     0.784
+    ],
+    [
+     2021,
+     "Q1",
+     0.776
+    ],
+    [
+     2022,
+     "Q2",
+     0.51
+    ],
+    [
+     2023,
+     "Q2",
+     0.524
+    ],
+    [
+     2024,
+     "Q2",
+     0.64
+    ],
+    [
+     2025,
+     "Q1",
+     0.668
+    ]
+   ]
+  },
+  {
+   "id": "oceanologia",
+   "name": "Oceanologia",
+   "group": "E",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Institute of Oceanology, Polish Academy of Sciences",
+   "country": "Polandia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H"
+   ],
+   "tags": [
+    "gelombang",
+    "energi_laut",
+    "hidrodinamika"
+   ],
+   "maritime": true,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3.0,
+    5.5
+   ],
+   "acceptance": [
+    15,
+    35
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 24 minggu dari submit sampai terbit)",
+   "url": "https://wydawnictwo.pan.pl/index.php/o",
+   "issn": [
+    "0078-3234",
+    "2300-7370"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://wydawnictwo.pan.pl/pliki/o/instrukcja.pdf",
+   "note": "Fokusnya oseanografi, terutama laut Eropa; penulis Indonesia pernah terbit di sini (Laut Banda). Naskah dibatasi 20 halaman.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.722
+    ],
+    [
+     2019,
+     "Q1",
+     0.67
+    ],
+    [
+     2020,
+     "Q1",
+     0.741
+    ],
+    [
+     2021,
+     "Q1",
+     0.699
+    ],
+    [
+     2022,
+     "Q2",
+     0.58
+    ],
+    [
+     2023,
+     "Q1",
+     0.674
+    ],
+    [
+     2024,
+     "Q1",
+     0.71
+    ],
+    [
+     2025,
+     "Q1",
+     0.733
+    ]
+   ]
+  },
+  {
+   "id": "international-journal-of-lightweight-materials-and-manufactu",
+   "name": "International Journal of Lightweight Materials and Manufacture",
+   "group": "C",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "AVIC Manufacturing Technology Institute / KeAi",
+   "country": "Tiongkok",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "D"
+   ],
+   "tags": [
+    "komposit",
+    "pengelasan",
+    "fatigue",
+    "produksi",
+    "struktur"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (biaya open access ditanggung AVIC Manufacturing Technology Institute)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.5,
+    2.5
+   ],
+   "acceptance": [
+    15,
+    30
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 11 minggu dari submit sampai terbit)",
+   "url": "https://www.keaipublishing.com/en/journals/international-journal-of-lightweight-materials-and-manufacture/",
+   "issn": [
+    "2588-8404"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.keaipublishing.com/en/journals/international-journal-of-lightweight-materials-and-manufacture/open-access/",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 6,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2020,
+     "Q1",
+     0.987
+    ],
+    [
+     2021,
+     "Q1",
+     1.191
+    ],
+    [
+     2022,
+     "Q1",
+     0.777
+    ],
+    [
+     2023,
+     "Q1",
+     1.017
+    ],
+    [
+     2024,
+     "Q1",
+     1.089
+    ],
+    [
+     2025,
+     "Q1",
+     1.039
+    ]
+   ]
+  },
+  {
+   "id": "advanced-industrial-and-engineering-polymer-research",
+   "name": "Advanced Industrial and Engineering Polymer Research",
+   "group": "C",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Kingfa / KeAi",
+   "country": "Tiongkok",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "komposit",
+    "struktur",
+    "produksi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (biaya open access ditanggung Kingfa)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.5,
+    3.5
+   ],
+   "acceptance": [
+    10,
+    25
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 15 minggu dari submit sampai terbit)",
+   "url": "https://www.keaipublishing.com/en/journals/advanced-industrial-and-engineering-polymer-research/",
+   "issn": [
+    "2542-5048"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.keaipublishing.com/en/journals/advanced-industrial-and-engineering-polymer-research/open-access-journal/",
+   "note": "Fokusnya polimer dan komposit polimer.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2021,
+     "Q1",
+     1.327
+    ],
+    [
+     2022,
+     "Q1",
+     1.528
+    ],
+    [
+     2023,
+     "Q1",
+     2.234
+    ],
+    [
+     2024,
+     "Q1",
+     2.033
+    ],
+    [
+     2025,
+     "Q1",
+     2.209
+    ]
+   ]
+  },
+  {
+   "id": "international-journal-of-extreme-manufacturing",
+   "name": "International Journal of Extreme Manufacturing",
+   "group": "C",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "IOP Publishing",
+   "country": "Britania Raya",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S",
+    "D"
+   ],
+   "tags": [
+    "produksi",
+    "komposit",
+    "pengelasan"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (biaya open access ditanggung kantor redaksi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "3 hari (menurut jurnal)",
+   "accept_months": [
+    5,
+    8
+   ],
+   "acceptance": [
+    5,
+    15
+   ],
+   "review_status": "Terverifikasi otomatis (Crossref: median 196 hari dari 276 artikel)",
+   "url": "https://iopscience.iop.org/journal/2631-7990",
+   "issn": [
+    "2631-8644",
+    "2631-7990"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://iopscience.iop.org/journal/2631-7990/page/publication-charges",
+   "note": "Seleksinya sangat ketat.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 6,
+   "issues_src": "Crossref 2025",
+   "sjr_hist": [
+    [
+     2021,
+     "Q1",
+     1.721
+    ],
+    [
+     2022,
+     "Q1",
+     2.304
+    ],
+    [
+     2023,
+     "Q1",
+     2.654
+    ],
+    [
+     2024,
+     "Q1",
+     3.38
+    ],
+    [
+     2025,
+     "Q1",
+     4.098
+    ]
+   ]
+  },
+  {
+   "id": "computational-visual-media",
+   "name": "Computational Visual Media",
+   "group": "D",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Tsinghua University Press",
+   "country": "Tiongkok",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "sensor",
+    "otonom"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (APC ditanggung penuh Tsinghua University)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "28 hari (menurut jurnal)",
+   "accept_months": [
+    2.5,
+    3.5
+   ],
+   "acceptance": [
+    10,
+    25
+   ],
+   "review_status": "Terverifikasi (situs jurnal): keputusan awal 28 hari, diterima 93 hari",
+   "url": "https://www.sciopen.com/journal/2096-0433",
+   "issn": [
+    "2096-0433",
+    "2096-0662"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.sciopen.com/journal/2096-0433",
+   "note": "Fokusnya computer vision dan grafika; cocok untuk deteksi objek laut atau citra bawah air.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 6,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.477
+    ],
+    [
+     2019,
+     "Q2",
+     0.662
+    ],
+    [
+     2020,
+     "Q1",
+     0.612
+    ],
+    [
+     2021,
+     "Q1",
+     1.579
+    ],
+    [
+     2022,
+     "Q1",
+     1.488
+    ],
+    [
+     2023,
+     "Q1",
+     4.608
+    ],
+    [
+     2024,
+     "Q1",
+     3.166
+    ],
+    [
+     2025,
+     "Q1",
+     2.965
+    ]
+   ]
+  },
+  {
+   "id": "international-journal-of-sustainable-energy-planning-and-man",
+   "name": "International Journal of Sustainable Energy Planning and Management",
+   "group": "E",
+   "tier": "Q1",
+   "quartile": "Q1",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Aalborg University Open Publishing",
+   "country": "Denmark",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D"
+   ],
+   "tags": [
+    "efisiensi_energi",
+    "energi_laut"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "30-50 hari (menurut jurnal)",
+   "accept_months": [
+    3.5,
+    7.0
+   ],
+   "acceptance": [
+    20,
+    40
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 30 minggu dari submit sampai terbit)",
+   "url": "https://journals.aau.dk/index.php/sepm",
+   "issn": [
+    "2246-2929"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://journals.aau.dk/index.php/sepm/about",
+   "note": "Fokusnya perencanaan energi terbarukan.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q1",
+     1.121
+    ],
+    [
+     2019,
+     "Q1",
+     1.342
+    ],
+    [
+     2020,
+     "Q2",
+     0.528
+    ],
+    [
+     2021,
+     "Q1",
+     0.635
+    ],
+    [
+     2022,
+     "Q1",
+     0.685
+    ],
+    [
+     2023,
+     "Q2",
+     0.551
+    ],
+    [
+     2024,
+     "Q2",
+     0.591
+    ],
+    [
+     2025,
+     "Q1",
+     0.693
+    ]
+   ]
+  },
+  {
+   "id": "journal-of-applied-and-computational-mechanics-jacm",
+   "name": "Journal of Applied and Computational Mechanics (JACM)",
+   "group": "E",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Shahid Chamran University of Ahvaz",
+   "country": "Iran",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H",
+    "S",
+    "K"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "cfd",
+    "hidrodinamika",
+    "getaran",
+    "fsi",
+    "komposit"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2,
+    3
+   ],
+   "acceptance": [
+    21,
+    21
+   ],
+   "review_status": "Terverifikasi (situs jurnal): 77 hari dari submit sampai diterima",
+   "url": "https://jacm.scu.ac.ir/",
+   "issn": [
+    "2383-4536"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://jacm.scu.ac.ir/journal/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.341
+    ],
+    [
+     2019,
+     "Q2",
+     0.394
+    ],
+    [
+     2020,
+     "Q1",
+     0.646
+    ],
+    [
+     2021,
+     "Q2",
+     0.592
+    ],
+    [
+     2022,
+     "Q2",
+     0.502
+    ],
+    [
+     2023,
+     "Q2",
+     0.468
+    ],
+    [
+     2024,
+     "Q2",
+     0.452
+    ],
+    [
+     2025,
+     "Q2",
+     0.531
+    ]
+   ]
+  },
+  {
+   "id": "nonlinear-analysis-modelling-and-control",
+   "name": "Nonlinear Analysis: Modelling and Control",
+   "group": "D",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Vilnius University Press",
+   "country": "Lituania",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "kendali",
+    "getaran",
+    "stabilitas"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1,
+    4
+   ],
+   "acceptance": [
+    15,
+    30
+   ],
+   "review_status": "Estimasi (DOAJ menulis rata-rata 4 minggu, terlalu singkat untuk dipercaya penuh)",
+   "url": "https://www.journals.vu.lt/nonlinear-analysis",
+   "issn": [
+    "1392-5113",
+    "2335-8963"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.journals.vu.lt/nonlinear-analysis/about",
+   "note": "Naskah harus kuat di pemodelan matematis nonlinier.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 6,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.573
+    ],
+    [
+     2019,
+     "Q2",
+     0.757
+    ],
+    [
+     2020,
+     "Q2",
+     0.734
+    ],
+    [
+     2021,
+     "Q2",
+     0.602
+    ],
+    [
+     2022,
+     "Q2",
+     0.503
+    ],
+    [
+     2023,
+     "Q2",
+     0.685
+    ],
+    [
+     2024,
+     "Q2",
+     0.583
+    ],
+    [
+     2025,
+     "Q2",
+     0.587
+    ]
+   ]
+  },
+  {
+   "id": "international-journal-of-industrial-engineering-and-manageme",
+   "name": "International Journal of Industrial Engineering and Management (IJIEM)",
+   "group": "E",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "University of Novi Sad",
+   "country": "Serbia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D",
+    "K"
+   ],
+   "tags": [
+    "produksi",
+    "operasi",
+    "ai",
+    "iot",
+    "keandalan"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "2 minggu (menurut jurnal)",
+   "accept_months": [
+    3,
+    6
+   ],
+   "acceptance": [
+    10,
+    25
+   ],
+   "review_status": "Estimasi (jurnal menyebut 26 minggu dari submit sampai terbit)",
+   "url": "https://sp.ftn.uns.ac.rs/index.php/ijiem",
+   "issn": [
+    "2217-2661",
+    "2683-345X"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://sp.ftn.uns.ac.rs/index.php/ijiem/information/authors",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q3",
+     0.237
+    ],
+    [
+     2019,
+     "Q2",
+     0.33
+    ],
+    [
+     2020,
+     "Q2",
+     0.33
+    ],
+    [
+     2021,
+     "Q2",
+     0.396
+    ],
+    [
+     2022,
+     "Q2",
+     0.474
+    ],
+    [
+     2023,
+     "Q2",
+     0.519
+    ],
+    [
+     2024,
+     "Q2",
+     0.595
+    ],
+    [
+     2025,
+     "Q2",
+     0.665
+    ]
+   ]
+  },
+  {
+   "id": "turkish-journal-of-electrical-engineering-and-computer-scien",
+   "name": "Turkish Journal of Electrical Engineering and Computer Sciences",
+   "group": "D",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "TUBITAK",
+   "country": "Turki",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "kendali",
+    "kelistrikan",
+    "sensor",
+    "komunikasi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3.0,
+    5.5
+   ],
+   "acceptance": [
+    10,
+    25
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 24 minggu dari submit sampai terbit)",
+   "url": "https://journals.tubitak.gov.tr/elektrik/",
+   "issn": [
+    "1300-0632",
+    "1303-6203"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://journals.tubitak.gov.tr/elektrik/policies.html",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 6,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q3",
+     0.215
+    ],
+    [
+     2019,
+     "Q3",
+     0.217
+    ],
+    [
+     2020,
+     "Q3",
+     0.225
+    ],
+    [
+     2021,
+     "Q3",
+     0.296
+    ],
+    [
+     2022,
+     "Q3",
+     0.298
+    ],
+    [
+     2023,
+     "Q3",
+     0.33
+    ],
+    [
+     2024,
+     "Q2",
+     0.36
+    ],
+    [
+     2025,
+     "Q2",
+     0.408
+    ]
+   ]
+  },
+  {
+   "id": "structural-integrity-and-life-integritet-i-vek-konstrukcija",
+   "name": "Structural Integrity and Life (Integritet i vek konstrukcija)",
+   "group": "C",
+   "tier": "Q2",
+   "quartile": "Q2",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Society for Structural Integrity and Life, Beograd",
+   "country": "Serbia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "S"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "pengelasan",
+    "keandalan",
+    "korosi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.5,
+    3.0
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 12 minggu dari submit sampai terbit)",
+   "url": "http://divk.inovacionicentar.rs/ivk/home.html",
+   "issn": [
+    "1451-3749",
+    "1820-7863"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "http://divk.inovacionicentar.rs/ivk/journal%20policy-SIL.htm",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 3,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q3",
+     0.228
+    ],
+    [
+     2019,
+     "Q3",
+     0.244
+    ],
+    [
+     2020,
+     "Q3",
+     0.299
+    ],
+    [
+     2021,
+     "Q3",
+     0.283
+    ],
+    [
+     2022,
+     "Q3",
+     0.24
+    ],
+    [
+     2023,
+     "Q2",
+     0.269
+    ],
+    [
+     2024,
+     "Q2",
+     0.292
+    ],
+    [
+     2025,
+     "Q2",
+     0.325
+    ]
+   ]
+  },
+  {
+   "id": "eai-endorsed-transactions-on-industrial-networks-and-intelli",
+   "name": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems (INIS)",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "European Alliance for Innovation",
+   "country": "Belgia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "iot",
+    "sensor",
+    "komunikasi",
+    "kendali"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.0,
+    2.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 10 minggu dari submit sampai terbit)",
+   "url": "https://publications.eai.eu/index.php/inis",
+   "issn": [
+    "2410-0218"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://publications.eai.eu/index.php/inis/about",
+   "note": "Situsnya menulis APC belum berlaku saat ini. Cek lagi sebelum submit.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2022,
+     "Q3",
+     0.357
+    ],
+    [
+     2023,
+     "Q2",
+     0.453
+    ],
+    [
+     2024,
+     "Q3",
+     0.411
+    ],
+    [
+     2025,
+     "Q3",
+     0.371
+    ]
+   ]
+  },
+  {
+   "id": "aquatic-sciences-and-engineering",
+   "name": "Aquatic Sciences and Engineering",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Istanbul University Press",
+   "country": "Turki",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H"
+   ],
+   "tags": [
+    "energi_laut"
+   ],
+   "maritime": true,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-2 bulan",
+   "accept_months": [
+    2,
+    4
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Terverifikasi otomatis (Crossref: median 83 hari dari 44 artikel)",
+   "url": "https://iupress.istanbul.edu.tr/en/journal/ase/home",
+   "issn": [
+    "2602-473X"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://iupress.istanbul.edu.tr/en/journal/ase/information/policies",
+   "note": "Fokusnya ilmu perairan dan perikanan, bukan teknik kapal.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "Crossref 2025",
+   "sjr_hist": [
+    [
+     2021,
+     "Q3",
+     0.187
+    ],
+    [
+     2022,
+     "Q4",
+     0.174
+    ],
+    [
+     2023,
+     "Q4",
+     0.199
+    ],
+    [
+     2024,
+     "Q3",
+     0.304
+    ],
+    [
+     2025,
+     "Q3",
+     0.325
+    ]
+   ]
+  },
+  {
+   "id": "ecti-transactions-on-computer-and-information-technology-ect",
+   "name": "ECTI Transactions on Computer and Information Technology (ECTI-CIT)",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "ECTI Association",
+   "country": "Thailand",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "iot",
+    "sensor",
+    "komunikasi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "6,5 minggu (menurut jurnal)",
+   "accept_months": [
+    1.5,
+    3.5
+   ],
+   "acceptance": [
+    23.75,
+    23.75
+   ],
+   "review_status": "Estimasi (jurnal menyebut review 6,5 minggu dan penerbitan 2,5 minggu)",
+   "url": "https://www.tci-thaijo.org/index.php/ecticit",
+   "issn": [
+    "2286-9131"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://www.tci-thaijo.org/index.php/ecticit",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2019,
+     "Q4",
+     0.102
+    ],
+    [
+     2020,
+     "Q4",
+     0.132
+    ],
+    [
+     2021,
+     "Q4",
+     0.156
+    ],
+    [
+     2022,
+     "Q4",
+     0.163
+    ],
+    [
+     2023,
+     "Q4",
+     0.161
+    ],
+    [
+     2024,
+     "Q4",
+     0.191
+    ],
+    [
+     2025,
+     "Q3",
+     0.213
+    ]
+   ]
+  },
+  {
+   "id": "computer-science-agh",
+   "name": "Computer Science (AGH)",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "AGH University of Krakow Press",
+   "country": "Polandia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "iot"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://journals.agh.edu.pl/csci",
+   "issn": [
+    "1508-2806",
+    "2300-7036"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://journals.agh.edu.pl/csci/about",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q4",
+     0.106
+    ],
+    [
+     2019,
+     "Q4",
+     0.125
+    ],
+    [
+     2020,
+     "Q4",
+     0.145
+    ],
+    [
+     2021,
+     "Q4",
+     0.198
+    ],
+    [
+     2022,
+     "Q4",
+     0.199
+    ],
+    [
+     2023,
+     "Q4",
+     0.208
+    ],
+    [
+     2024,
+     "Q3",
+     0.185
+    ],
+    [
+     2025,
+     "Q3",
+     0.209
+    ]
+   ]
+  },
+  {
+   "id": "inteligencia-artificial",
+   "name": "Inteligencia Artificial",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "IBERAMIA",
+   "country": "Spanyol",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "ai",
+    "otonom"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.0,
+    2.0
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 8 minggu dari submit sampai terbit)",
+   "url": "http://journal.iberamia.org/index.php/intartif",
+   "issn": [
+    "1137-3601",
+    "1988-3064"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "http://journal.iberamia.org/index.php/intartif/about",
+   "note": "Artikel langsung online begitu diterima, tanpa menunggu edisi penuh.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 2,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q4",
+     0.112
+    ],
+    [
+     2019,
+     "Q4",
+     0.176
+    ],
+    [
+     2020,
+     "Q4",
+     0.149
+    ],
+    [
+     2021,
+     "Q4",
+     0.247
+    ],
+    [
+     2022,
+     "Q4",
+     0.239
+    ],
+    [
+     2023,
+     "Q4",
+     0.218
+    ],
+    [
+     2024,
+     "Q4",
+     0.251
+    ],
+    [
+     2025,
+     "Q3",
+     0.302
+    ]
+   ]
+  },
+  {
+   "id": "comptes-rendus-mecanique",
+   "name": "Comptes Rendus. Mecanique",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Academie des sciences",
+   "country": "Prancis",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "H",
+    "S"
+   ],
+   "tags": [
+    "struktur",
+    "fem",
+    "fatigue",
+    "buckling",
+    "hidrodinamika",
+    "cfd",
+    "getaran"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    3.0,
+    5.5
+   ],
+   "acceptance": [
+    20,
+    40
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 25 minggu dari submit sampai terbit)",
+   "url": "https://comptes-rendus.academie-sciences.fr/mecanique/",
+   "issn": [
+    "1631-0721",
+    "1873-7234"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://comptes-rendus.academie-sciences.fr/mecanique/page/diamond-open-access/",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 0,
+   "issues_src": "Crossref 2025",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.417
+    ],
+    [
+     2019,
+     "Q2",
+     0.466
+    ],
+    [
+     2020,
+     "Q2",
+     0.454
+    ],
+    [
+     2021,
+     "Q2",
+     0.499
+    ],
+    [
+     2022,
+     "Q3",
+     0.383
+    ],
+    [
+     2023,
+     "Q3",
+     0.25
+    ],
+    [
+     2024,
+     "Q3",
+     0.313
+    ],
+    [
+     2025,
+     "Q3",
+     0.273
+    ]
+   ]
+  },
+  {
+   "id": "international-journal-of-aviation-aeronautics-and-aerospace",
+   "name": "International Journal of Aviation, Aeronautics, and Aerospace",
+   "group": "E",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Embry-Riddle Aeronautical University",
+   "country": "Amerika Serikat",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "D"
+   ],
+   "tags": [
+    "keselamatan",
+    "operasi",
+    "navigasi"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "maksimal 90 hari (target jurnal)",
+   "accept_months": [
+    1.5,
+    3
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (target jurnal: keputusan 90 hari, terbit 120 hari)",
+   "url": "https://commons.erau.edu/ijaaa/",
+   "issn": [
+    "2374-6793"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://commons.erau.edu/ijaaa/",
+   "note": "Fokusnya penerbangan; hanya cocok untuk topik transportasi, keselamatan, atau drone.",
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 3,
+   "issues_src": "Crossref 2025",
+   "sjr_hist": [
+    [
+     2018,
+     "Q4",
+     0.136
+    ],
+    [
+     2019,
+     "Q4",
+     0.18
+    ],
+    [
+     2020,
+     "Q4",
+     0.159
+    ],
+    [
+     2021,
+     "Q3",
+     0.317
+    ],
+    [
+     2022,
+     "Q3",
+     0.227
+    ],
+    [
+     2023,
+     "Q3",
+     0.255
+    ],
+    [
+     2024,
+     "Q4",
+     0.182
+    ],
+    [
+     2025,
+     "Q3",
+     0.253
+    ]
+   ]
+  },
+  {
+   "id": "cybernetics-and-physics",
+   "name": "Cybernetics and Physics",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "IPME RAS",
+   "country": "Rusia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "kendali",
+    "ai",
+    "otonom",
+    "autopilot"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    1.0,
+    2.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 10 minggu dari submit sampai terbit)",
+   "url": "http://cap.physcon.ru/",
+   "issn": [
+    "2223-7038",
+    "2226-4116"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "http://cap.physcon.ru/",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2018,
+     "Q2",
+     0.296
+    ],
+    [
+     2019,
+     "Q3",
+     0.27
+    ],
+    [
+     2020,
+     "Q3",
+     0.267
+    ],
+    [
+     2021,
+     "Q3",
+     0.363
+    ],
+    [
+     2022,
+     "Q3",
+     0.34
+    ],
+    [
+     2023,
+     "Q3",
+     0.265
+    ],
+    [
+     2024,
+     "Q3",
+     0.282
+    ],
+    [
+     2025,
+     "Q3",
+     0.239
+    ]
+   ]
+  },
+  {
+   "id": "facta-universitatis-series-electronics-and-energetics",
+   "name": "Facta Universitatis, Series: Electronics and Energetics",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "University of Nis",
+   "country": "Serbia",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "kelistrikan",
+    "sensor",
+    "kendali"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "1-3 bulan",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "http://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg",
+   "issn": [
+    "0353-3670",
+    "2217-5997"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "http://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/about/editorialPolicies",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 4,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2024,
+     "Q4",
+     0.157
+    ],
+    [
+     2025,
+     "Q3",
+     0.224
+    ]
+   ]
+  },
+  {
+   "id": "electrica",
+   "name": "Electrica",
+   "group": "D",
+   "tier": "Q3",
+   "quartile": "Q3",
+   "quartile_src": "SJR 2025 (Scimago)",
+   "sinta": null,
+   "sinta_status": null,
+   "index": "Scopus, DOAJ",
+   "publisher": "Istanbul University-Cerrahpasa",
+   "country": "Turki",
+   "lang": "Inggris",
+   "lang_id": false,
+   "fields": [
+    "K"
+   ],
+   "tags": [
+    "kelistrikan",
+    "kendali",
+    "ai",
+    "sensor"
+   ],
+   "maritime": false,
+   "access": "OA (diamond)",
+   "fee_text": "Gratis (tanpa biaya submit, proses, dan publikasi)",
+   "fee_amount": 0,
+   "fee_currency": "USD",
+   "fee_status": "Terverifikasi (situs jurnal)",
+   "oa_optional_usd": null,
+   "first_decision": "42 hari (menurut jurnal)",
+   "accept_months": [
+    2.5,
+    4.5
+   ],
+   "acceptance": [
+    30,
+    50
+   ],
+   "review_status": "Estimasi (DOAJ: rata-rata 20 minggu dari submit sampai terbit)",
+   "url": "https://electricajournal.org/index.php/pub",
+   "issn": [
+    "2619-9831"
+   ],
+   "issn_status": "DOAJ dan SJR 2025",
+   "openalex_id": null,
+   "sources": "https://electricajournal.org/index.php/pub/policies",
+   "note": null,
+   "fee_checked": "2026-12-25",
+   "issues_per_year": 0,
+   "issues_src": "situs jurnal",
+   "sjr_hist": [
+    [
+     2020,
+     "Q4",
+     0.148
+    ],
+    [
+     2021,
+     "Q3",
+     0.231
+    ],
+    [
+     2022,
+     "Q3",
+     0.249
+    ],
+    [
+     2023,
+     "Q3",
+     0.25
+    ],
+    [
+     2024,
+     "Q3",
+     0.21
+    ],
+    [
+     2025,
+     "Q3",
+     0.216
     ]
    ]
   }
@@ -28116,7 +30539,130 @@
     "https://doaj.org/",
     "https://github.com/ikashnitsky/sjrdata"
    ]
+  },
+  {
+   "seq": 21,
+   "version": "2026.12.25.2",
+   "date": "2026-12-25",
+   "summary": "22 jurnal Scopus gratis penuh (bukan langganan) ditambahkan setelah biayanya dibaca di situs masing-masing. Jumlah edisi per tahun kini tertulis di tiap jurnal.",
+   "items": [
+    {
+     "type": "added",
+     "journal": "Journal of Hydrology and Hydromechanics",
+     "detail": "Q1 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Oceanologia",
+     "detail": "Q1 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "International Journal of Lightweight Materials and Manufacture",
+     "detail": "Q1 - Gratis (biaya open access ditanggung AVIC Manufacturing Technology Institute)"
+    },
+    {
+     "type": "added",
+     "journal": "Advanced Industrial and Engineering Polymer Research",
+     "detail": "Q1 - Gratis (biaya open access ditanggung Kingfa)"
+    },
+    {
+     "type": "added",
+     "journal": "International Journal of Extreme Manufacturing",
+     "detail": "Q1 - Gratis (biaya open access ditanggung kantor redaksi)"
+    },
+    {
+     "type": "added",
+     "journal": "Computational Visual Media",
+     "detail": "Q1 - Gratis (APC ditanggung penuh Tsinghua University)"
+    },
+    {
+     "type": "added",
+     "journal": "International Journal of Sustainable Energy Planning and Management",
+     "detail": "Q1 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Journal of Applied and Computational Mechanics (JACM)",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Nonlinear Analysis: Modelling and Control",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "International Journal of Industrial Engineering and Management (IJIEM)",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Turkish Journal of Electrical Engineering and Computer Sciences",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Structural Integrity and Life (Integritet i vek konstrukcija)",
+     "detail": "Q2 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems (INIS)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Aquatic Sciences and Engineering",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "ECTI Transactions on Computer and Information Technology (ECTI-CIT)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Computer Science (AGH)",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Inteligencia Artificial",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Comptes Rendus. Mecanique",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "International Journal of Aviation, Aeronautics, and Aerospace",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Cybernetics and Physics",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Facta Universitatis, Series: Electronics and Energetics",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    },
+    {
+     "type": "added",
+     "journal": "Electrica",
+     "detail": "Q3 - Gratis (tanpa biaya submit, proses, dan publikasi)"
+    }
+   ],
+   "sources": [
+    "https://doaj.org/",
+    "https://www.crossref.org/",
+    "https://github.com/ikashnitsky/sjrdata"
+   ]
   }
  ],
- "hash": "c07e66e27edb2dc9"
+ "hash": "90362e6a9c1dc5b5"
 }
