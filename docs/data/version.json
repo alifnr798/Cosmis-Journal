@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "seq": 20,
- "version": "2026.12.25",
- "generated": "2026-12-25T05:53:30+07:00",
- "count": 229,
- "hash": "c07e66e27edb2dc9",
- "summary": "22 jurnal terindeks Scopus yang gratis untuk penulis ditambahkan, semuanya dibaca di situsnya. Semua link jurnal dicek ulang.",
- "changes": 30
+ "seq": 21,
+ "version": "2026.12.25.2",
+ "generated": "2026-12-25T17:30:26+07:00",
+ "count": 251,
+ "hash": "adaac9a85120a42f",
+ "summary": "22 jurnal Scopus gratis penuh (bukan langganan) ditambahkan setelah biayanya dibaca di situs masing-masing. Jumlah edisi per tahun kini tertulis di tiap jurnal.",
+ "changes": 24
 }

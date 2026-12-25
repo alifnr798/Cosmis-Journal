@@ -56,7 +56,11 @@ with sync_playwright() as p:
     ok(any("Oceanic" in t or "Ocean Engineering" == t or "Navigation" in t or "JMSE" in t for t in top), "jurnal kendali maritim muncul di 5 teratas")
 
     # --- filter gratis + waktu tunggu 4 bulan
-    pg.click("text=Gratis saja")
+    pg.click("label:has(input[name=cost][value=diamond])"); time.sleep(0.4)
+    subs = pg.locator("#list .card .stat:nth-child(1)").all_inner_texts()
+    ok(subs and all("Gratis" in x and "langganan" not in x for x in subs), f"filter gratis bukan langganan: {len(subs)} kartu, tidak ada jalur langganan")
+    ok("per tahun" in pg.locator("#list .card .stats").first.inner_text() or "Terus-menerus" in pg.locator("#list .card .stats").first.inner_text(), "jumlah edisi per tahun tampil di kartu")
+    pg.click("label:has(input[name=cost][value=free])")
     pg.click("label:has(input[name=wait][value='4'])")
     time.sleep(0.4)
     fees = pg.locator(".card .stat:nth-child(1) .v").all_inner_texts()
@@ -93,7 +97,7 @@ with sync_playwright() as p:
        "artikel serupa tampil, naskah lengkap tidak dikirim ke Crossref")
 
     # --- cari nama jurnal mengabaikan filter
-    pg.click("text=Gratis saja")
+    pg.click("label:has(input[name=cost][value=free])")
     pg.fill("#find", "ijmeir"); time.sleep(0.4)
     ok(pg.locator("#list .card").count() == 1 and "Marine Engineering Innovation" in pg.locator("#list .card h3").inner_text(), "cari nama IJMEIR ketemu walau berbayar")
     ok(not pg.locator("#list .card .stat .v").first.inner_text().startswith("Gratis"), "IJMEIR tidak ditampilkan gratis")
