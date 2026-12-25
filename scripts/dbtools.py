@@ -12,11 +12,11 @@ FIELD_LABELS = {
     "name": "Nama", "tier": "Tingkat", "quartile": "Kuartil Scopus", "sinta": "SINTA", "index": "Indeksasi",
     "publisher": "Penerbit", "access": "Model akses", "fee_text": "Biaya", "fee_amount": "Nominal biaya",
     "fee_currency": "Mata uang", "fee_status": "Status data biaya", "oa_optional_usd": "OA opsional (USD)",
-    "first_decision": "Keputusan awal", "accept_months": "Waktu submit-accept (bln)", "acceptance": "Acceptance rate",
+    "first_decision": "Keputusan awal", "issues_per_year": "Edisi per tahun", "accept_months": "Waktu submit-accept (bln)", "acceptance": "Acceptance rate",
     "review_status": "Status data review", "url": "Link", "issn": "ISSN", "fields": "Bidang", "tags": "Kata kunci",
     "lang": "Bahasa", "note": "Catatan", "sinta_status": "Status SINTA", "sinta_until": "Akreditasi SINTA berlaku sampai", "quartile_src": "Sumber kuartil",
 }
-IGNORE_FIELDS = {"sinta_id", "sinta_status", "fee_checked", "fee_seen", "sjr_hist", "scopus_stop", "openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
+IGNORE_FIELDS = {"sinta_id", "sinta_status", "fee_checked", "fee_seen", "sjr_hist", "scopus_stop", "issues_src", "openalex_id", "sources", "issn_status", "maritime", "lang_id", "id", "group", "country"}
 
 
 def load_db(path):

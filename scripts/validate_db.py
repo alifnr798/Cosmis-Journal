@@ -77,6 +77,8 @@ def check_new(j):
         e.append("biaya belum dibaca di situs jurnal")
     if not j.get("sources"):
         e.append("kolom sources wajib berisi alamat halaman yang dibaca")
+    if j["tier"] != "PROC" and not isinstance(j.get("issues_per_year"), int):
+        e.append("jumlah edisi per tahun (issues_per_year) belum diisi")
     return e
 
 

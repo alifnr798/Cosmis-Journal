@@ -151,6 +151,7 @@ def main():
        "batas akreditasi dibaca dari tabel riwayat saja")
     real = json.loads((ROOT / "docs/data/journals.json").read_text(encoding="utf-8"))
     fx, good = real["fx_per_usd"], by_name(real, "Zona Laut: Journal of Ocean Science and Technology Innovation")
+    good = {**good, "issues_per_year": 2}
     ok(validate_db.check(good, fx) == [] and validate_db.check_new(good) == [], "jurnal bersumber lengkap lolos gerbang")
     for change, why in [({"sinta_status": "Perlu konfirmasi"}, "portal SINTA"), ({"sinta_until": None}, "masa berlaku"), ({"issn": ["2549-1327"]}, "ISSN tidak sah"),
                         ({"fee_amount": 6000}, "janggal"), ({"tier": "S12"}, "tidak cocok")]:
@@ -158,6 +159,7 @@ def main():
     ok(any("biaya belum dibaca" in e for e in validate_db.check_new({**good, "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-01)"})),
        "jurnal baru yang biayanya hanya dari DOAJ ditolak")
     ok(any("sources" in e for e in validate_db.check_new({**good, "sources": None})), "jurnal baru tanpa alamat sumber ditolak")
+    ok(any("edisi" in e for e in validate_db.check_new({**good, "issues_per_year": None})), "jurnal baru tanpa jumlah edisi per tahun ditolak")
 
     # pengecekan biaya bulanan, dengan kalimat dari situs aslinya
     fee = lambda amount, txt, page, **k: check_fees.verdict({"fee_amount": amount, "fee_text": txt, **k}, page)[0]  # noqa: E731
@@ -169,10 +171,14 @@ def main():
     ok(fee(0, "Gratis", "Content is freely available without charge to the user or institution.") == "tidak terbaca",
        "gratis untuk pembaca tidak dianggap gratis untuk penulis")
     ok(fee(500000, "Rp500.000", "<b>Article Processing Charge:</b> IDR 500K") == "cocok" and fee(2500000, "Rp2,5 juta", "Biaya publikasi Rp 2,5 juta") == "cocok", "500K dan 2,5 juta terbaca")
+    ok(not check_fees.FREE.search("figures will appear in color at no additional charge") and check_fees.FREE.search("there are no article processing charges"),
+       "'tanpa biaya tambahan' untuk gambar warna tidak dibaca sebagai jurnal gratis")
     ok(check_fees.hacked("<title>NATSU88 : Situs Slot Gacor Resmi</title>") == "judi" and check_fees.hacked("<title>CFD Letters</title><a>slot maxwin</a>") == "disisipi"
        and check_fees.hacked("<title>Slotted propeller, time slot allocation</title>") is None, "situs judi dikenali tanpa salah tuduh istilah teknik")
-    ok(all(fee(0, "Gratis", t) == "cocok" for t in ("Publishing of papers is free of any costs for the authors.", "in world databases, free of publication fee, open access")),
-       "pernyataan gratis dari Technische Mechanik dan Trans. Transport Sciences dikenali")
+    ok(all(fee(0, "Gratis", t) == "cocok" for t in ("Publishing of papers is free of any costs for the authors.", "in world databases, free of publication fee, open access",
+       "Authors do not have to pay any open access publication fee permanently.", "The authors are not subject to any publication fees.",
+       "The open access fees (article-processing charges) are fully sponsored by Tsinghua University, China.")),
+       "pernyataan gratis dari Technische Mechanik, KeAi, dan lainnya dikenali")
     ok(fee(0, "Gratis", "Jurnal ini tidak mengenakan biaya pemrosesan dan publikasi") == "cocok", "pernyataan gratis untuk penulis dikenali")
 
     for passed, msg in checks:

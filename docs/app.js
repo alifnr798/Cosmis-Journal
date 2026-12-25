@@ -162,11 +162,13 @@
     if (j.tier.startsWith("S")) return "tier sinta";
     return "tier";
   }
+  /** Jurnal langganan: gratis hanya kalau penulis tidak memilih Open Access. */
+  const isHybrid = (j) => /hybrid|langganan/i.test(j.access);
   function feeLabel(j, cur) {
     if (j.tier === "PROC") return { v: "Ikut biaya konferensi", s: "" };
     if (j.fee_amount == null) return { v: SAYS_PAID.test(j.fee_text || "") ? "Berbayar, nominal belum pasti" : "Belum pasti", s: "" };
     if (j.fee_amount === 0) {
-      const hyb = /hybrid|langganan/i.test(j.access);
+      const hyb = isHybrid(j);
       const cap = /sampai \d+ halaman/.exec(j.fee_text || "");
       return { v: hyb ? "Gratis (jalur langganan)" : cap ? "Gratis " + cap[0] : "Gratis", s: hyb ? "asal pilih Subscription, bukan Open Access" + (j.oa_optional_usd ? ` (USD ${nf0.format(j.oa_optional_usd)})` : "") : "" };
     }
@@ -202,6 +204,12 @@
     const c = /Crossref: median (\d+) hari.*?n=(\d+)/.exec(j.review_status || "");
     if (c) return { v, s: `✓ dihitung dari ${c[2]} artikel`, ok: true };
     return verified(j.review_status) ? { v, s: "✓ data jurnal", ok: true } : { v, s: "perkiraan kasar", ok: false };
+  }
+  /** Berapa kali terbit setahun. */
+  function issueInfo(j) {
+    const n = j.issues_per_year;
+    if (n == null) return { v: "Belum diketahui", s: "cek situs jurnal", ok: false };
+    return { v: n === 0 ? "Terus-menerus" : `${n} edisi per tahun`, s: "✓ " + (/situs/.test(j.issues_src || "") ? "tertulis di situs jurnal" : "dihitung dari terbitan 2025"), ok: true };
   }
   function acceptInfo(j) {
     const a = j.acceptance;
@@ -296,7 +304,8 @@
         if (!tier.has(j.tier) && !(j.quartile && tier.has(j.quartile))) continue;
         if (F.fields.length && !j.fields.some((x) => F.fields.includes(x))) continue;
         const u = feeUSD(j);
-        if (F.cost === "free" && j.fee_amount !== 0) continue;
+        if ((F.cost === "free" || F.cost === "diamond") && j.fee_amount !== 0) continue;
+        if (F.cost === "diamond" && isHybrid(j)) continue;
         if (F.cost === "max") {
           if (j.fee_amount == null || j.tier === "PROC") { if (!F.incUnknown) continue; } else if (u > F.costMax) continue;
         }
@@ -347,7 +356,7 @@
     const bits = [];
     bits.push(F.fields.length ? F.fields.map((f) => names[f]).join(", ") : "semua bidang");
     bits.push(F.tiers.length === 11 ? "semua indeksasi" : F.tiers.length + " tingkat indeksasi");
-    bits.push(F.cost === "free" ? "gratis saja" : F.cost === "max" ? "biaya maks USD " + nf0.format(F.costMax) : "semua biaya");
+    bits.push(F.cost === "free" ? "gratis saja" : F.cost === "diamond" ? "gratis penuh" : F.cost === "max" ? "biaya maks USD " + nf0.format(F.costMax) : "semua biaya");
     if (F.wait) bits.push("tunggu maks " + F.wait + " bln");
     bits.push({ balanced: "seimbang", rep: "utamakan reputasi", cheap: "utamakan hemat", fast: "utamakan cepat" }[F.prio]);
     $("#adv-sum").textContent = bits.join(" · ");
@@ -384,7 +393,7 @@
 
   function card(r, i) {
     const j = r.j;
-    const fee = feeLabel(j, S.form.cur), rv = reviewInfo(j), ac = acceptInfo(j);
+    const fee = feeLabel(j, S.form.cur), rv = reviewInfo(j), ac = acceptInfo(j), is = issueInfo(j);
     return `<article class="card" data-id="${esc(j.id)}">
       <div class="rank">${i + 1}</div>
       <div class="card-main">
@@ -395,6 +404,7 @@
         <div class="stats">
           ${stat("Biaya penulis", fee.v, [fee.s, feeSource(j)].filter(Boolean).join(" · "), feeOk(j))}
           ${stat("Submit sampai diterima", rv.v, rv.s, rv.ok)}
+          ${j.tier === "PROC" ? "" : stat("Terbit", is.v, is.s, is.ok)}
           ${stat("Seleksi", ac.v, ac.s, ac.ok)}
         </div>
         <div class="why">${reasons(r)}</div>
@@ -554,6 +564,7 @@
       ["Kecocokan naskah", (j) => (rank && rank.rel[j.id] != null ? Math.round(100 * rank.rel[j.id]) + "/100" : "-"), () => ""],
       ["Biaya penulis", (j) => feeLabel(j, cur).v, (j) => [feeLabel(j, cur).s, feeSource(j)].filter(Boolean).join(" · ")],
       ["Submit sampai diterima", (j) => reviewInfo(j).v, (j) => reviewInfo(j).s],
+      ["Terbit", (j) => issueInfo(j).v, (j) => issueInfo(j).s],
       ["Seleksi", (j) => acceptInfo(j).v, (j) => acceptInfo(j).s],
       ["Artikel per tahun", (j) => (S.act[j.id] ? nf0.format(S.act[j.id]) : "-"), () => ""],
       ["Bahasa", (j) => j.lang, () => ""], ["Penerbit", (j) => j.publisher, () => ""],
