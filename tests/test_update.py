@@ -159,6 +159,9 @@ def main():
     ok(any("biaya belum dibaca" in e for e in validate_db.check_new({**good, "fee_status": "Terverifikasi otomatis (DOAJ, 2026-12-01)"})),
        "jurnal baru yang biayanya hanya dari DOAJ ditolak")
     ok(any("sources" in e for e in validate_db.check_new({**good, "sources": None})), "jurnal baru tanpa alamat sumber ditolak")
+    pub = json.loads((ROOT / "docs/data/journals.json").read_text(encoding="utf-8"))["publishers"]
+    ok(not any(validate_db.check_publisher(p) for p in pub) and validate_db.check_publisher({**pub[0], "fee_amount": 100}) and validate_db.check_publisher({**pub[0], "sources": []}),
+       "penerbit buku: data sah, 'Gratis' dengan nominal dan tanpa sumber ditolak")
     ok(any("edisi" in e for e in validate_db.check_new({**good, "issues_per_year": None})), "jurnal baru tanpa jumlah edisi per tahun ditolak")
 
     # pengecekan biaya bulanan, dengan kalimat dari situs aslinya

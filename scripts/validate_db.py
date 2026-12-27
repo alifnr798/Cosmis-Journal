@@ -82,6 +82,20 @@ def check_new(j):
     return e
 
 
+def check_publisher(p):
+    """-> kesalahan pada satu penerbit buku"""
+    e = [f"{k} kosong" for k in ("name", "org", "fit", "rating", "rating_src", "fee_text", "fee_src", "time", "freq", "needs", "checked") if not p.get(k)]
+    if p.get("origin") not in ("nasional", "internasional"):
+        e.append("origin harus nasional atau internasional")
+    if not p.get("sources") or not all(re.match(r"https?://", u) for u in [p.get("url") or "", *(p.get("sources") or [])]):
+        e.append("url dan sources wajib berupa alamat web")
+    if (p.get("fee_amount") == 0) != p.get("fee_text", "").startswith("Gratis"):
+        e.append("nominal 0 dan tulisan Gratis harus sejalan")
+    if p.get("fee_amount") is not None and not p.get("fee_ok") and not p.get("fee_src", "").startswith("disimpulkan"):
+        e.append("nominal biaya diisi padahal belum dibaca di sumbernya")
+    return e
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default="docs/data/journals.json")
@@ -91,6 +105,7 @@ def main():
     js = db["journals"]
     old = {j["id"] for j in load_db(a.base)["journals"]} if a.base else {j["id"] for j in js}
     bad = [(j["name"], m) for j in js for m in check(j, db["fx_per_usd"]) + ([] if j["id"] in old else check_new(j))]
+    bad += [(p.get("name") or p.get("id"), m) for p in db.get("publishers", []) for m in check_publisher(p)]
     if len({j["id"] for j in js}) != len(js):
         bad.append(("database", "id ganda"))
     fee = sum(bool(SITE.match(j.get("fee_status") or "")) for j in js)
