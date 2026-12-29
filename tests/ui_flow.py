@@ -222,6 +222,12 @@ with sync_playwright() as p:
     mp.click("#adv summary"); time.sleep(0.2)
     mp.locator("#adv").screenshot(path=str(OUT / "phone-filters.png"))
     mp.locator(".card >> nth=0").screenshot(path=str(OUT / "phone-card.png"))
+    top = mp.evaluate("document.querySelector('[data-view=books]').getBoundingClientRect().bottom")
+    mp.mouse.wheel(0, 1500); time.sleep(0.3)
+    stay = mp.evaluate("document.querySelector('[data-view=books]').getBoundingClientRect().bottom")
+    ok(0 < stay < 120 and top < 844, f"tab tetap terlihat di HP walau filter terbuka dan digulir (posisi {round(stay)})")
+    mp.click("[data-view=books]")
+    ok(mp.locator("#filters").is_hidden() and mp.locator("#book-list .card >> nth=0").bounding_box()["y"] < 844, "tab Buku langsung menampilkan penerbit tanpa filter naskah")
     ok(not mp.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth"), "tidak ada scroll horizontal di HP")
     b.close()
 

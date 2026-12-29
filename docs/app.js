@@ -515,6 +515,7 @@
   function setView(v) {
     S.view = v;
     $$("#views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+    $(".layout").classList.toggle("solo", v !== "rec"); // filter naskah hanya berlaku di Rekomendasi
     $("#view-rec").hidden = v !== "rec"; $("#view-saved").hidden = v !== "saved"; $("#view-trend").hidden = v !== "trend"; $("#view-books").hidden = v !== "books";
     if (v === "saved") renderSaved(); else if (v === "books") renderBooks(); else if (v === "trend") renderTrend(); else compute();
   }
@@ -908,7 +909,7 @@
         });
       });
     }).catch(() => { /* mode offline tidak tersedia; aplikasi tetap jalan */ });
-    let reloaded = false;
+    let reloaded = !navigator.serviceWorker.controller; // kunjungan pertama tidak perlu muat ulang
     navigator.serviceWorker.addEventListener("controllerchange", () => { if (!reloaded) { reloaded = true; location.reload(); } });
   }
 
@@ -955,7 +956,7 @@
       prefs.set("saved", S.saved);
       $(".wait", art).innerHTML = waiting(S.db.journals.find((j) => j.id === art.dataset.id), v);
     });
-    $("#views").addEventListener("click", (e) => { const b = e.target.closest("[data-view]"); if (b) setView(b.dataset.view); });
+    $("#views").addEventListener("click", (e) => { const b = e.target.closest("[data-view]"); if (!b) return; setView(b.dataset.view); window.scrollTo(0, Math.min(window.scrollY, $(".layout").offsetTop)); });
     $("#find").addEventListener("input", (e) => { S.find = e.target.value; S.shown = PAGE; clearTimeout(tmr); tmr = setTimeout(compute, 150); });
     $("#btn-compare").addEventListener("click", openCompare);
     ["#trend-mode", "#trend-field"].forEach((s) => $(s).addEventListener("change", renderTrend));
