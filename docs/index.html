@@ -218,7 +218,7 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
 /* ---------- tab, cari nama, label kepercayaan, daftar saya, pembanding */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .view { display: grid; gap: 12px; min-width: 0; }
-.views { display: flex; gap: 22px; border-bottom: 1px solid var(--line); }
+.views { display: flex; flex-wrap: wrap; gap: 0 22px; border-bottom: 1px solid var(--line); }
 .views button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 6px 0 8px; margin-bottom: -1px; cursor: pointer; font: 600 1.2rem/1.2 var(--font-display); color: var(--muted); }
 .views button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
 .find { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 9px 12px; }
@@ -237,7 +237,8 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
 .bar small { color: var(--muted); }
 .similar ol { margin: 0; padding-left: 20px; display: grid; gap: 5px; }
 .similar .hint { margin-top: 4px; }
-.card.saved { grid-template-columns: minmax(0, 1fr); }
+.card.saved, .card.book { grid-template-columns: minmax(0, 1fr); }
+.card.book p { margin: 0; font-size: .9rem; }
 .card.trend { grid-template-columns: minmax(0, 1fr) 210px; align-items: center; }
 .qchart { width: 100%; max-width: 230px; height: auto; display: block; }
 .qchart line { stroke: var(--line); stroke-width: 1; }
@@ -249,7 +250,7 @@ pre.report { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--s
 .tr-line .down, .tr-line .stop { color: var(--warn); }
 .why span.tr.up { background: var(--good-soft); color: var(--good); }
 .why span.tr.down { background: var(--warn-soft); color: var(--warn); }
-@media (max-width: 560px) { .card.trend { grid-template-columns: minmax(0, 1fr); } .views { gap: 16px; } .views button { font-size: 1.08rem; } }
+@media (max-width: 560px) { .card.trend { grid-template-columns: minmax(0, 1fr); } .views { gap: 0 16px; } .views button { font-size: 1.08rem; } }
 .track { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
 .track label { display: grid; gap: 3px; font-size: .78rem; color: var(--ink-2); min-width: 0; }
 .track .wide { grid-column: 1 / -1; }
@@ -410,6 +411,7 @@ dialog.wide { width: min(1100px, calc(100vw - 32px)); }
     <div class="views" id="views">
       <button type="button" data-view="rec" aria-pressed="true">Rekomendasi</button>
       <button type="button" data-view="trend" aria-pressed="false">Tren</button>
+      <button type="button" data-view="books" aria-pressed="false">Buku</button>
       <button type="button" data-view="saved" aria-pressed="false">Daftar saya <span id="saved-count" class="mono"></span></button>
     </div>
     <div class="view" id="view-rec">
@@ -435,6 +437,17 @@ dialog.wide { width: min(1100px, calc(100vw - 32px)); }
       <p class="note-line" id="trend-note"></p>
       <div class="list" id="trend-list"></div>
       <p class="note-line">Kuartil: SCImago Journal Rank 2025, terbit pertengahan 2026. Grafik menunjukkan kuartil terbaik jurnal tiap tahun.</p>
+    </div>
+    <div class="view" id="view-books" hidden>
+      <div class="track">
+        <label>Asal penerbit <select id="book-origin">
+          <option value="">Semua</option><option value="nasional">Nasional</option><option value="internasional">Internasional</option></select></label>
+        <label>Biaya penulis <select id="book-fee">
+          <option value="">Semua</option><option value="free">Gratis saja</option></select></label>
+      </div>
+      <p class="note-line" id="book-note"></p>
+      <div class="list" id="book-list"></div>
+      <p class="note-line">JUFO adalah daftar reputasi penerbit dari komunitas ilmiah Finlandia: 3 tertinggi, 1 dasar, 0 di bawah standar. LAPI-PPI adalah lembaga akreditasi penerbit ilmiah yang ditetapkan BRIN.</p>
     </div>
     <div class="view" id="view-saved" hidden>
       <div class="res-head"><p>Tersimpan di perangkat ini saja. Untuk cadangan, buka Data lalu Ekspor.</p>

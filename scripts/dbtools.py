@@ -44,7 +44,7 @@ def load_pages(pattern):
 
 
 def content_hash(db):
-    core = {k: db.get(k) for k in ("journals", "taxonomy", "fx_per_usd", "groups", "picks")}
+    core = {k: db.get(k) for k in ("journals", "taxonomy", "fx_per_usd", "groups", "picks", "publishers") if k in db}
     blob = json.dumps(core, ensure_ascii=False, sort_keys=True).encode("utf-8")
     return hashlib.sha256(blob).hexdigest()[:16]
 

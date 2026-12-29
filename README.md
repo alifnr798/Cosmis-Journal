@@ -127,6 +127,9 @@ Tiap tanggal 2, `scripts/check_fees.py` membuka ulang halaman biaya tiap jurnal.
 
 Kurs ada di `fx_per_usd` (1 USD = … mata uang lain); ubah bila perlu.
 
+### Penerbit buku
+Daftar `publishers` di `journals.json`. Reputasi diambil dari JUFO (Finlandia, level 0-3) atau akreditasi LAPI-PPI, frekuensi dari jumlah buku di Crossref. Yang tidak tertulis di situs penerbit diisi "Belum diketahui". Daftar ini belum ikut pengecekan biaya bulanan, jadi perbarui manual.
+
 ## 6. Kuartil Scopus tahunan
 
 Lihat `data-sources/README.md`. Unduh CSV dari scimagojr.com setahun sekali, unggah sebagai

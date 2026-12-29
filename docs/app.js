@@ -515,8 +515,28 @@
   function setView(v) {
     S.view = v;
     $$("#views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
-    $("#view-rec").hidden = v !== "rec"; $("#view-saved").hidden = v !== "saved"; $("#view-trend").hidden = v !== "trend";
-    if (v === "saved") renderSaved(); else if (v === "trend") renderTrend(); else compute();
+    $("#view-rec").hidden = v !== "rec"; $("#view-saved").hidden = v !== "saved"; $("#view-trend").hidden = v !== "trend"; $("#view-books").hidden = v !== "books";
+    if (v === "saved") renderSaved(); else if (v === "books") renderBooks(); else if (v === "trend") renderTrend(); else compute();
+  }
+
+  // ------------------------------------------------------------------ penerbit buku
+  /** Urutan mengikuti data: gratis dulu, lalu yang biayanya belum diketahui, lalu berbayar. */
+  function renderBooks() {
+    const o = $("#book-origin").value, free = $("#book-fee").value === "free", all = S.db.publishers || [];
+    const g = (p) => (p.fee_amount === 0 ? 0 : p.fee_amount == null ? 1 : 2);
+    const L = all.filter((p) => (!o || p.origin === o) && (!free || p.fee_amount === 0)).sort((a, b) => g(a) - g(b) || (b.maritime ? 1 : 0) - (a.maritime ? 1 : 0) || b.level - a.level);
+    const src = (t, ok) => (ok ? "✓ " : "") + t;
+    $("#book-note").textContent = L.length ? `${L.length} penerbit, ${L.filter((p) => p.fee_amount === 0).length} gratis untuk penulis. Yang gratis dan khusus maritim ditaruh paling atas.` : "";
+    $("#book-list").innerHTML = L.map((p) => `<article class="card book" data-id="${esc(p.id)}"><div class="card-main">
+      <h3>${esc(p.name)}</h3>
+      <div class="meta"><span class="tier">${p.origin === "nasional" ? "Nasional" : "Internasional"}</span>${p.maritime ? '<span class="tier q2">Maritim</span>' : ""}<span>${esc(p.org)}</span></div>
+      <div class="stats">${stat("Reputasi", p.rating, src(p.rating_src, p.rating_ok), p.rating_ok)}${stat("Biaya penulis", p.fee_text, src(p.fee_src, p.fee_ok), p.fee_ok)}
+        ${stat("Waktu proses", p.time, src(p.time_src, p.time_ok), p.time_ok)}${stat("Frekuensi terbit", p.freq, src(p.freq_src, p.freq_ok), p.freq_ok)}</div>
+      <p><b>Cakupan:</b> ${esc(p.fit)}.</p><p><b>Syarat:</b> ${esc(p.needs)}</p>
+      ${p.note ? `<p><b>Catatan:</b> ${esc(p.note)}</p>` : ""}
+      <div class="card-actions"><a class="btn small" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Buka situs ↗</a>
+        ${p.sources.filter((u) => u !== p.url).map((u, i) => `<a class="btn small" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">Sumber ${i + 1} ↗</a>`).join("")}</div>
+      </div></article>`).join("") || `<div class="empty"><p>${all.length ? "Tidak ada penerbit yang cocok dengan pilihan ini." : "Data penerbit belum ada di versi ini. Ketuk Cek pembaruan."}</p></div>`;
   }
 
   // ------------------------------------------------------------------ tren & kualitas
@@ -934,6 +954,7 @@
     $("#find").addEventListener("input", (e) => { S.find = e.target.value; S.shown = PAGE; clearTimeout(tmr); tmr = setTimeout(compute, 150); });
     $("#btn-compare").addEventListener("click", openCompare);
     ["#trend-mode", "#trend-field"].forEach((s) => $(s).addEventListener("change", renderTrend));
+    ["#book-origin", "#book-fee"].forEach((s) => $(s).addEventListener("change", renderBooks));
     $("#trend-list").addEventListener("click", (e) => {
       const b = e.target.closest("[data-act=save]"); if (!b) return;
       const j = S.db.journals.find((x) => x.id === b.closest(".card").dataset.id);
