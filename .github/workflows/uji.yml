@@ -35,6 +35,7 @@ jobs:
           pip install -q playwright
           python -m playwright install --with-deps chromium
           python tests/ui_flow.py hasil-uji
+          python tests/sw_update.py
       - if: always()
         uses: actions/upload-artifact@v4
         with:

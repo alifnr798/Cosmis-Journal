@@ -161,4 +161,4 @@ Lihat `data-sources/README.md`. Unduh CSV dari scimagojr.com setahun sekali, ung
 | `tests/` | `test_update.py` (logika pembaruan, tanpa internet), `ui_flow.py` dan `ui_smoke.py` (uji browser, Playwright), `match_eval.py` (ukur mutu pencocokan). Berjalan otomatis di tiap PR |
 
 Setiap kali mengubah isi `src/`, naikkan nomor `SHELL` di `src/sw.js` (mis. `kjp-shell-v3`).
-Dengan begitu, aplikasi yang sudah terpasang menampilkan tombol *Muat ulang* untuk versi baru.
+Dengan begitu, aplikasi yang sudah terpasang memasang versi baru sendiri saat dibuka (diuji oleh `tests/sw_update.py`).
