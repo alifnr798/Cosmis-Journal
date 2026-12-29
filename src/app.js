@@ -642,6 +642,7 @@
       return;
     }
     if (!navigator.onLine) { if (manual) toast("Sedang offline. Aplikasi memakai data tersimpan."); return; }
+    if (manual && S.sw) S.sw.update().catch(() => {});
     const btn = $("#btn-check"); btn.disabled = true; btn.textContent = "Memeriksa…";
     try {
       const r = await fetch(updateUrl("version.json") + "?t=" + Date.now(), { cache: "no-store" });
@@ -893,12 +894,16 @@
   function registerSW() {
     if (!("serviceWorker" in navigator) || location.protocol === "file:" || window.claude) return;
     navigator.serviceWorker.register("sw.js").then((reg) => {
+      S.sw = reg;
+      if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage("skipWaiting");
       reg.addEventListener("updatefound", () => {
         const nw = reg.installing;
         if (!nw) return;
         nw.addEventListener("statechange", () => {
           if (nw.state === "installed" && navigator.serviceWorker.controller) {
-            toast("Versi aplikasi baru siap.", { label: "Muat ulang", run: () => { nw.postMessage("skipWaiting"); } });
+            // Baru dibuka: langsung pasang (isian tersimpan). Sedang dipakai: tanya dulu.
+            if (performance.now() < 20000) nw.postMessage("skipWaiting");
+            else toast("Versi aplikasi baru siap.", { label: "Muat ulang", run: () => { nw.postMessage("skipWaiting"); } });
           }
         });
       });
