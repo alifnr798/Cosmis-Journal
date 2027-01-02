@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "seq": 22,
- "version": "2026.12.27",
- "generated": "2026-12-27T20:12:05+07:00",
+ "seq": 23,
+ "version": "2027.01.02",
+ "generated": "2027-01-02T16:58:55+07:00",
  "fx_per_usd": {
   "USD": 1,
   "EUR": 0.8696,
@@ -1508,7 +1508,11 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    1000
+   ]
   },
   {
    "id": "china-ocean-engineering",
@@ -2088,7 +2092,7 @@
    ],
    "issn_status": "Resurchify (daftar Scopus)",
    "openalex_id": "https://openalex.org/S4210217233",
-   "sources": null,
+   "sources": "https://marineenergyjournal.org/imej/index",
    "note": "Relevan untuk hidrodinamika energi laut (gelombang/arus).",
    "sjr_hist": [
     [
@@ -2118,7 +2122,9 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "international-shipbuilding-progress",
@@ -4327,7 +4333,11 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    290
+   ]
   },
   {
    "id": "maritime-transport-research",
@@ -4797,7 +4807,11 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    500
+   ]
   },
   {
    "id": "proc-imeche-part-m-j-engineering-for-the-maritime-environmen",
@@ -5406,9 +5420,13 @@
     ]
    ],
    "scopus_stop": "2025",
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 12,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    700,
+    3000
+   ]
   },
   {
    "id": "computers-fluids",
@@ -6065,9 +6083,13 @@
     ]
    ],
    "scopus_stop": "2025",
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": [
+    700,
+    3000
+   ]
   },
   {
    "id": "journal-of-applied-fluid-mechanics",
@@ -6744,9 +6766,14 @@
      0.216
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 0,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    60,
+    100,
+    250
+   ]
   },
   {
    "id": "composite-structures",
@@ -7689,9 +7716,13 @@
      0.286
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 12,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    600,
+    1200
+   ]
   },
   {
    "id": "mechanical-systems-and-signal-processing",
@@ -12031,9 +12062,10 @@
      0.265
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "international-journal-of-engineering-ije-transactions-a-b-c",
@@ -12252,9 +12284,15 @@
      0.21
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 9,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    140,
+    395,
+    500,
+    1500
+   ]
   },
   {
    "id": "journal-of-engineering-science-and-technology-jestec",
@@ -12527,9 +12565,10 @@
     ]
    ],
    "scopus_stop": "2020",
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "jurnal-teknologi-utm",
@@ -12737,9 +12776,10 @@
      0.25
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 3,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "pertanika-journal-of-science-technology",
@@ -12950,7 +12990,8 @@
    ],
    "issues_per_year": 3,
    "issues_src": "situs jurnal",
-   "fee_checked": "2026-12-25"
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "strojniski-vestnik-journal-of-mechanical-engineering",
@@ -13248,9 +13289,12 @@
      0.233
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    500
+   ]
   },
   {
    "id": "transactions-of-famena",
@@ -13359,9 +13403,13 @@
      0.282
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    35,
+    350
+   ]
   },
   {
    "id": "transactions-on-maritime-science-toms",
@@ -13544,7 +13592,13 @@
     ]
    ],
    "issues_per_year": 3,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    350,
+    500,
+    250000
+   ]
   },
   {
    "id": "bulletin-of-electrical-engineering-and-informatics-beei",
@@ -13636,7 +13690,14 @@
     ]
    ],
    "issues_per_year": 6,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    50,
+    100,
+    435,
+    870
+   ]
   },
   {
    "id": "iaes-international-journal-of-artificial-intelligence-ij-ai",
@@ -13723,9 +13784,15 @@
      0.247
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 6,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    50,
+    100,
+    475,
+    950
+   ]
   },
   {
    "id": "iaes-international-journal-of-robotics-and-automation-ijra",
@@ -13787,9 +13854,13 @@
      0.206
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    50,
+    395
+   ]
   },
   {
    "id": "indonesian-journal-of-electrical-engineering-and-computer-sc",
@@ -13877,7 +13948,14 @@
    ],
    "scopus_stop": "2025",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    50,
+    100,
+    225,
+    450
+   ]
   },
   {
    "id": "indonesian-journal-of-science-and-technology-ijost",
@@ -14070,7 +14148,14 @@
    ],
    "scopus_stop": "2025",
    "issues_per_year": 6,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    40,
+    80,
+    215,
+    420
+   ]
   },
   {
    "id": "international-journal-of-power-electronics-and-drive-systems",
@@ -14162,9 +14247,15 @@
      0.235
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    50,
+    100,
+    395,
+    890
+   ]
   },
   {
    "id": "international-journal-of-renewable-energy-development-ijred",
@@ -14261,7 +14352,11 @@
     ]
    ],
    "issues_per_year": 6,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    288
+   ]
   },
   {
    "id": "international-journal-of-technology-ijtech",
@@ -14370,7 +14465,11 @@
     ]
    ],
    "issues_per_year": 6,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    1000
+   ]
   },
   {
    "id": "international-journal-on-advanced-science-engineering-and-in",
@@ -14740,9 +14839,13 @@
      0.322
     ]
    ],
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    350,
+    500
+   ]
   },
   {
    "id": "telkomnika-telecommunication-computing-electronics-and-contr",
@@ -14830,7 +14933,15 @@
    ],
    "scopus_stop": "2025",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    50,
+    100,
+    149,
+    298,
+    2500000
+   ]
   },
   {
    "id": "aip-conference-proceedings",
@@ -15143,12 +15254,16 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210203007",
-   "sources": null,
+   "sources": "https://journal.ipb.ac.id/index.php/pspalbacore/about/submissions",
    "note": null,
    "sinta_until": 2027,
    "sinta_id": "6791",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    500000
+   ]
   },
   {
    "id": "iptek-the-journal-for-technology-and-science",
@@ -15216,10 +15331,11 @@
    "sources": "https://journal.its.ac.id/index.php/jts/apc",
    "note": null,
    "sinta_until": 2024,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "4399",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "indonesian-journal-of-maritime-technology-ismatech",
@@ -15417,10 +15533,15 @@
    "issn": [],
    "issn_status": null,
    "openalex_id": null,
-   "sources": null,
+   "sources": "https://journal.its.ac.id/index.php/ijnamet",
    "note": "Situs mencantumkan logo Scopus/SINTA tetapi ISSN masih 0000-0000; jangan anggap terindeks.",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    6,
+    100000
+   ]
   },
   {
    "id": "international-journal-of-offshore-and-coastal-engineering-ij",
@@ -15543,7 +15664,12 @@
    "sinta_until": 2030,
    "sinta_id": "9769",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    30,
+    500000
+   ]
   },
   {
    "id": "journal-of-marine-earth-science-and-technology-jmest",
@@ -15598,12 +15724,14 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4387287451",
-   "sources": null,
+   "sources": "https://journal.its.ac.id/index.php/jmest/about/submissions",
    "note": null,
    "sinta_until": 2027,
    "sinta_id": "15071",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "jurnal-ilmu-dan-teknologi-kelautan-tropis",
@@ -15655,7 +15783,7 @@
    ],
    "issn_status": "Dicocokkan otomatis (OpenAlex, 2026-10-08) - mohon cek",
    "openalex_id": "https://openalex.org/S4210179071",
-   "sources": null,
+   "sources": "https://journal.ipb.ac.id/index.php/jurnalikt/about/submissions",
    "note": "Pendukung: oseanografi fisik, gelombang & arus.",
    "sjr_hist": [
     [
@@ -15667,7 +15795,11 @@
    "sinta_until": 2030,
    "sinta_id": "779",
    "issues_per_year": 3,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    2000000
+   ]
   },
   {
    "id": "jurnal-inovtek-polbeng",
@@ -15849,7 +15981,11 @@
    "sinta_until": 2028,
    "sinta_id": "17675",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    200000
+   ]
   },
   {
    "id": "jurnal-midship",
@@ -16018,10 +16154,11 @@
    "sources": "https://journal.unhas.ac.id/index.php/jrt2k/en/publication-fee",
    "note": null,
    "sinta_until": 2027,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "17220",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "jurnal-riset-teknologi-perkapalan-jrtp",
@@ -16089,9 +16226,10 @@
    "openalex_id": "https://openalex.org/S7407079644",
    "sources": "https://cot.unhas.ac.id/journals/index.php/jrtp/navigationMenu/view/Charge",
    "note": "Situsnya disisipi tautan judi tersembunyi saat dicek 24 Desember 2026, tetapi isi jurnalnya tampil normal.",
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "jurnal-sains-teknologi-transportasi-maritim-akmi-suaka-bahar",
@@ -16153,7 +16291,9 @@
    "sinta_until": 2029,
    "sinta_id": "10292",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "jurnal-teknik-its",
@@ -16475,7 +16615,12 @@
    "sinta_until": 2026,
    "sinta_id": "123",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    1500000,
+    1900000
+   ]
   },
   {
    "id": "kapal-jurnal-ilmu-pengetahuan-dan-teknologi-kelautan",
@@ -16551,7 +16696,12 @@
    "sinta_until": 2029,
    "sinta_id": "3860",
    "issues_per_year": 3,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    250000,
+    750000
+   ]
   },
   {
    "id": "marine-fisheries-journal-of-marine-fisheries-technology-and",
@@ -16606,7 +16756,12 @@
    "sinta_until": 2027,
    "sinta_id": "810",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    650000,
+    1000000
+   ]
   },
   {
    "id": "maritime-park-journal-of-maritime-technology-and-society",
@@ -16998,7 +17153,11 @@
    "sinta_until": 2028,
    "sinta_id": "10705",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    500000
+   ]
   },
   {
    "id": "iptek-the-journal-of-engineering-its",
@@ -17068,7 +17227,9 @@
    "sinta_until": 2028,
    "sinta_id": "9356",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "jmes-the-international-journal-of-mechanical-engineering-and",
@@ -17128,12 +17289,14 @@
    ],
    "issn_status": "Situs jurnal / DOAJ",
    "openalex_id": "https://openalex.org/S4210209549",
-   "sources": null,
+   "sources": "https://journal.its.ac.id/index.php/jmes/about/submissions",
    "note": null,
    "sinta_until": 2027,
    "sinta_id": "8352",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "jurnal-nasional-aplikasi-mekatronika-otomasi-dan-robot-indus",
@@ -17182,12 +17345,14 @@
    ],
    "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210219526",
-   "sources": null,
+   "sources": "https://journal.its.ac.id/index.php/amori/about/submissions",
    "note": null,
    "sinta_until": 2024,
    "sinta_id": "9884",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "jurnal-polimesin",
@@ -17244,10 +17409,13 @@
    "sources": "https://e-jurnal.pnl.ac.id/polimesin/about/submissions",
    "note": "PERINGATAN (24 Des 2026): Beranda situs jurnal ini menampilkan iklan judi online saat dicek 24 Desember 2026. Halaman submission masih normal; hubungi redaksi lewat email sebelum login atau membayar.",
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "3959",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": [
+    1800000
+   ]
   },
   {
    "id": "jurnal-rekayasa-mesin-universitas-brawijaya",
@@ -17435,10 +17603,11 @@
    "sources": "https://jurnal.uns.ac.id/mekanika/about/editorialPolicies",
    "note": null,
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "5810",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "rotasi-teknik-mesin-undip",
@@ -17495,10 +17664,11 @@
    "sources": "https://ejournal.undip.ac.id/index.php/rotasi/about/editorialPolicies",
    "note": null,
    "sinta_until": 2025,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "3272",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "teknik-universitas-diponegoro",
@@ -17626,10 +17796,13 @@
     ]
    ],
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "7791",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": [
+    600
+   ]
   },
   {
    "id": "elkha-jurnal-teknik-elektro",
@@ -17947,7 +18120,14 @@
    "sinta_until": 2027,
    "sinta_id": "831",
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    20,
+    200,
+    150000,
+    1500000
+   ]
   },
   {
    "id": "jtiik-jurnal-teknologi-informasi-dan-ilmu-komputer",
@@ -18048,12 +18228,14 @@
    ],
    "issn_status": "Portal SINTA",
    "openalex_id": "https://openalex.org/S4210190126",
-   "sources": null,
+   "sources": "https://juti.if.its.ac.id/",
    "note": null,
    "sinta_until": 2029,
    "sinta_id": "15363",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": []
   },
   {
    "id": "jurnal-elektronika-dan-telekomunikasi-jet",
@@ -18104,10 +18286,14 @@
    "sources": "https://jurnalet.brin.go.id/jet/apc",
    "note": "Link perlu dicek (migrasi portal BRIN).",
    "sinta_until": 2029,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "931",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": [
+    100,
+    1500000
+   ]
   },
   {
    "id": "jurnal-infotel",
@@ -18220,7 +18406,12 @@
    "sinta_until": 2029,
    "sinta_id": "4034",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    500000,
+    1500000
+   ]
   },
   {
    "id": "jurnal-resti-rekayasa-sistem-dan-teknologi-informasi",
@@ -18277,10 +18468,18 @@
     ]
    ],
    "sinta_until": 2026,
-   "fee_checked": "2026-12-24",
+   "fee_checked": "2027-01-02",
    "sinta_id": "3999",
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": [
+    50,
+    100,
+    350,
+    500,
+    5000000,
+    8500000
+   ]
   },
   {
    "id": "jurnal-rekayasa-elektrika",
@@ -18438,7 +18637,12 @@
    "sinta_until": 2028,
    "sinta_id": "545",
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_checked": "2027-01-02",
+   "fee_seen": [
+    100,
+    1500000
+   ]
   },
   {
    "id": "kinetik-game-technology-information-system-computer-network",
@@ -18549,7 +18753,7 @@
    "openalex_id": null,
    "sources": "https://jemsjournal.org/guide-for-authors",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2023,
@@ -18568,7 +18772,8 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "facta-universitatis-series-mechanical-engineering",
@@ -18623,7 +18828,7 @@
    "openalex_id": null,
    "sources": "https://casopisi.junis.ni.ac.rs/index.php/FUMechEng/about/submissions",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -18667,7 +18872,8 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "journal-of-traffic-and-transportation-engineering-english-ed",
@@ -18813,7 +19019,7 @@
    "openalex_id": null,
    "sources": "https://www.jair.org/index.php/jair/about",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -18857,7 +19063,8 @@
     ]
    ],
    "issues_per_year": 0,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "fracture-and-structural-integrity-frattura-ed-integrita-stru",
@@ -18910,7 +19117,7 @@
    "openalex_id": null,
    "sources": "https://www.fracturae.com/index.php/fis/about",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -18954,7 +19161,8 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "journal-of-computational-applied-mechanics-jcamech",
@@ -19089,7 +19297,7 @@
    "openalex_id": null,
    "sources": "https://journals.open.tudelft.nl/ejtir/about",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -19133,7 +19341,8 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "periodica-polytechnica-mechanical-engineering",
@@ -19188,7 +19397,7 @@
    "openalex_id": null,
    "sources": "https://pp.bme.hu/me/about",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -19232,7 +19441,8 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "computer-assisted-methods-in-engineering-and-science-cames",
@@ -19286,7 +19496,7 @@
    "openalex_id": null,
    "sources": "https://cames.ippt.pan.pl/index.php/cames/about/submissions",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2019,
@@ -19325,7 +19535,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "engineering-transactions",
@@ -19378,7 +19589,7 @@
    "openalex_id": null,
    "sources": "https://et.ippt.pan.pl/index.php/et/author-guidelines",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -19422,7 +19633,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "scientific-journal-of-silesian-university-of-technology-seri",
@@ -19477,7 +19689,7 @@
    "openalex_id": null,
    "sources": "https://sjsutst.polsl.pl/sjsutst_policy.html",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2021,
@@ -19506,7 +19718,8 @@
     ]
    ],
    "issues_per_year": 0,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "tribology-online",
@@ -19556,7 +19769,7 @@
    "openalex_id": null,
    "sources": "https://www.tribology.jp/trol/info.html",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -19600,7 +19813,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "ocean-and-coastal-research",
@@ -19648,7 +19862,7 @@
    "openalex_id": null,
    "sources": "https://ocr-journal.org/about-ocr",
    "note": "Fokusnya oseanografi dan ilmu kelautan, bukan teknik kapal.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2021,
@@ -19677,7 +19891,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "civil-engineering-dimension",
@@ -19729,7 +19944,7 @@
    "openalex_id": null,
    "sources": "https://ced.petra.ac.id/index.php/civ/apc",
    "note": "Fokusnya teknik sipil; cocok untuk struktur lepas pantai, dermaga, dan beton laut.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2024,
@@ -19743,7 +19958,8 @@
     ]
    ],
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "international-journal-of-automotive-science-and-technology-i",
@@ -19798,7 +20014,7 @@
    "openalex_id": null,
    "sources": "https://dergipark.org.tr/en/pub/ijastech/page/4604",
    "note": "Fokusnya otomotif: mesin, bahan bakar, baterai, kendali kendaraan.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2023,
@@ -19817,7 +20033,8 @@
     ]
    ],
    "issues_per_year": 4,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "transactions-on-transport-sciences",
@@ -19865,7 +20082,7 @@
    "openalex_id": null,
    "sources": "https://tots.upol.cz/",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2019,
@@ -19904,7 +20121,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "renewable-energy-research-and-applications-rera",
@@ -20084,7 +20302,7 @@
    "openalex_id": null,
    "sources": "https://acm.kme.zcu.cz/acm/about/index",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -20128,7 +20346,8 @@
     ]
    ],
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "archives-of-mechanics",
@@ -20181,7 +20400,7 @@
    "openalex_id": null,
    "sources": "https://am.ippt.pan.pl/index.php/am/journal-policies",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -20225,7 +20444,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "theoretical-and-applied-mechanics",
@@ -20277,7 +20497,7 @@
    "openalex_id": null,
    "sources": "https://www.mi.sanu.ac.rs/tam/pep.php",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -20321,7 +20541,8 @@
     ]
    ],
    "issues_per_year": 2,
-   "issues_src": "Crossref 2025"
+   "issues_src": "Crossref 2025",
+   "fee_seen": []
   },
   {
    "id": "technische-mechanik-european-journal-of-engineering-mechanic",
@@ -20373,7 +20594,7 @@
    "openalex_id": null,
    "sources": "https://journals.ub.ovgu.de/index.php/techmech/about",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "sjr_hist": [
     [
      2018,
@@ -20417,7 +20638,8 @@
     ]
    ],
    "issues_per_year": null,
-   "issues_src": null
+   "issues_src": null,
+   "fee_seen": []
   },
   {
    "id": "journal-of-hydrology-and-hydromechanics",
@@ -20467,7 +20689,7 @@
    "openalex_id": null,
    "sources": "https://reference-global.com/journal/JOHH",
    "note": "Fokusnya hidrologi, hidraulika, dan hidromekanika; cocok untuk aliran sungai, sedimen, dan aliran saluran terbuka, bukan hidrodinamika kapal murni.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "Crossref 2025",
    "sjr_hist": [
@@ -20511,7 +20733,8 @@
      "Q1",
      0.668
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "oceanologia",
@@ -20657,7 +20880,7 @@
    "openalex_id": null,
    "sources": "https://www.keaipublishing.com/en/journals/international-journal-of-lightweight-materials-and-manufacture/open-access/",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 6,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -20691,7 +20914,8 @@
      "Q1",
      1.039
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "advanced-industrial-and-engineering-polymer-research",
@@ -20740,7 +20964,7 @@
    "openalex_id": null,
    "sources": "https://www.keaipublishing.com/en/journals/advanced-industrial-and-engineering-polymer-research/open-access-journal/",
    "note": "Fokusnya polimer dan komposit polimer.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -20769,7 +20993,8 @@
      "Q1",
      2.209
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "international-journal-of-extreme-manufacturing",
@@ -20820,7 +21045,7 @@
    "openalex_id": null,
    "sources": "https://iopscience.iop.org/journal/2631-7990/page/publication-charges",
    "note": "Seleksinya sangat ketat.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 6,
    "issues_src": "Crossref 2025",
    "sjr_hist": [
@@ -20849,7 +21074,8 @@
      "Q1",
      4.098
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "computational-visual-media",
@@ -20899,7 +21125,7 @@
    "openalex_id": null,
    "sources": "https://www.sciopen.com/journal/2096-0433",
    "note": "Fokusnya computer vision dan grafika; cocok untuk deteksi objek laut atau citra bawah air.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 6,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -20943,7 +21169,8 @@
      "Q1",
      2.965
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "international-journal-of-sustainable-energy-planning-and-man",
@@ -20991,7 +21218,7 @@
    "openalex_id": null,
    "sources": "https://journals.aau.dk/index.php/sepm/about",
    "note": "Fokusnya perencanaan energi terbarukan.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21035,7 +21262,8 @@
      "Q1",
      0.693
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "journal-of-applied-and-computational-mechanics-jacm",
@@ -21186,7 +21414,7 @@
    "openalex_id": null,
    "sources": "https://www.journals.vu.lt/nonlinear-analysis/about",
    "note": "Naskah harus kuat di pemodelan matematis nonlinier.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 6,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21230,7 +21458,8 @@
      "Q2",
      0.587
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "international-journal-of-industrial-engineering-and-manageme",
@@ -21283,7 +21512,7 @@
    "openalex_id": null,
    "sources": "https://sp.ftn.uns.ac.rs/index.php/ijiem/information/authors",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21327,7 +21556,8 @@
      "Q2",
      0.665
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "turkish-journal-of-electrical-engineering-and-computer-scien",
@@ -21379,7 +21609,7 @@
    "openalex_id": null,
    "sources": "https://journals.tubitak.gov.tr/elektrik/policies.html",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 6,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21423,7 +21653,8 @@
      "Q2",
      0.408
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "structural-integrity-and-life-integritet-i-vek-konstrukcija",
@@ -21477,7 +21708,7 @@
    "openalex_id": null,
    "sources": "http://divk.inovacionicentar.rs/ivk/journal%20policy-SIL.htm",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 3,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21521,7 +21752,8 @@
      "Q2",
      0.325
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "eai-endorsed-transactions-on-industrial-networks-and-intelli",
@@ -21572,7 +21804,7 @@
    "openalex_id": null,
    "sources": "https://publications.eai.eu/index.php/inis/about",
    "note": "Situsnya menulis APC belum berlaku saat ini. Cek lagi sebelum submit.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21596,7 +21828,8 @@
      "Q3",
      0.371
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "aquatic-sciences-and-engineering",
@@ -21643,7 +21876,7 @@
    "openalex_id": null,
    "sources": "https://iupress.istanbul.edu.tr/en/journal/ase/information/policies",
    "note": "Fokusnya ilmu perairan dan perikanan, bukan teknik kapal.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "Crossref 2025",
    "sjr_hist": [
@@ -21672,7 +21905,8 @@
      "Q3",
      0.325
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "ecti-transactions-on-computer-and-information-technology-ect",
@@ -21722,7 +21956,7 @@
    "openalex_id": null,
    "sources": "https://www.tci-thaijo.org/index.php/ecticit",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21761,7 +21995,8 @@
      "Q3",
      0.213
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "computer-science-agh",
@@ -21810,7 +22045,7 @@
    "openalex_id": null,
    "sources": "https://journals.agh.edu.pl/csci/about",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 4,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21854,7 +22089,8 @@
      "Q3",
      0.209
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "inteligencia-artificial",
@@ -21903,7 +22139,7 @@
    "openalex_id": null,
    "sources": "http://journal.iberamia.org/index.php/intartif/about",
    "note": "Artikel langsung online begitu diterima, tanpa menunggu edisi penuh.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 2,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -21947,7 +22183,8 @@
      "Q3",
      0.302
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "comptes-rendus-mecanique",
@@ -22002,7 +22239,7 @@
    "openalex_id": null,
    "sources": "https://comptes-rendus.academie-sciences.fr/mecanique/page/diamond-open-access/",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 0,
    "issues_src": "Crossref 2025",
    "sjr_hist": [
@@ -22046,7 +22283,8 @@
      "Q3",
      0.273
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "international-journal-of-aviation-aeronautics-and-aerospace",
@@ -22095,7 +22333,7 @@
    "openalex_id": null,
    "sources": "https://commons.erau.edu/ijaaa/",
    "note": "Fokusnya penerbangan; hanya cocok untuk topik transportasi, keselamatan, atau drone.",
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 3,
    "issues_src": "Crossref 2025",
    "sjr_hist": [
@@ -22139,7 +22377,8 @@
      "Q3",
      0.253
     ]
-   ]
+   ],
+   "fee_seen": []
   },
   {
    "id": "cybernetics-and-physics",
@@ -22348,7 +22587,7 @@
    "openalex_id": null,
    "sources": "https://electricajournal.org/index.php/pub/policies",
    "note": null,
-   "fee_checked": "2026-12-25",
+   "fee_checked": "2027-01-02",
    "issues_per_year": 0,
    "issues_src": "situs jurnal",
    "sjr_hist": [
@@ -22382,7 +22621,8 @@
      "Q3",
      0.216
     ]
-   ]
+   ],
+   "fee_seen": []
   }
  ],
  "changelog": [
@@ -30689,9 +30929,16 @@
     "https://lapi.apserisolusiprima.com/",
     "https://www.crossref.org/"
    ]
+  },
+  {
+   "seq": 23,
+   "version": "2027.01.02",
+   "date": "2027-01-02",
+   "summary": "Pengecekan biaya: halaman 89 jurnal dibuka ulang dan masih sesuai.",
+   "items": []
   }
  ],
- "hash": "fea9ef60efbb7358",
+ "hash": "731ee0b2a0890874",
  "publishers": [
   {
    "id": "brin",
